@@ -1,0 +1,107 @@
+Return-Path: <noreply.irs@secure.net>
+Received: from secure.net ([41.231.5.206])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id c9dj55cfjtbqvr92e6igbag7bmu256mbar458qg1
+ for zingerpie@kfcreview.com;
+ Wed, 02 Dec 2026 16:33:25 +0000 (UTC)
+Received-SPF: none (spfCheck: 41.231.5.206 is neither permitted nor denied by domain of secure.net) client-ip=41.231.5.206; envelope-from=noreply.irs@secure.net; helo=secure.net;
+Authentication-Results: amazonses.com;
+ spf=none (spfCheck: 41.231.5.206 is neither permitted nor denied by domain of secure.net) client-ip=41.231.5.206; envelope-from=noreply.irs@secure.net; helo=secure.net;
+ dmarc=none header.from=secure.net;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFHRU5qbzlNMC9Ka1F5MVRIeWhWeklMK2tBa1ZjYnROYm15dVJWSTdWWEdBOUdlMld3MURkVVQwdXQ5M1JBZklyYytXakVrZjIvMGFzQlhEcVE2N3AzZkxyT3M5Rkd6NWFuSXgzTmNtY0lxRU4ydmRnU1NMMzdtNkNPa2xPRi8rMk95RmRBaWY3VDJjeWJ4MEZEUUNBNWI1a3FlbUwwZ01tTTByYmVRcmwvWmdOVUIrTTZKcXBocUpWR1kxOWlodDBYQXBPdU1IenYra3RSbzBGa3hZakdWcUphYmc3MXBNekxmK3E0RExuejdDMlMxcVhKanhkTUhmVlM3dDVaSEtlQTVIYnh2cFhNUWswcHdCcjBpZ1F1R1hrMUYrSTJkVVZzd1N0SytWL1lHYXpMOGtlb1hRRWFsL3VsMFEvbFlZekU9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=L/4g5XoUABxoIRZuH5M1ihWDMh9urmpyjZbT5Rpw24/pWZlrp2/Zl98HDr8EWpzgOyNW41tdpFipNkJIMuPKlkb9/ITDRp5NW9JlSKC1dd253mVTb6f5SFGnZe8/nbiSUtECzfGwtfgpKvKiqDGFQXCMx3L16oIquhgfE2KAjg8=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1796229205; v=1; bh=6cjJELrdZP851sCRaR1nJnfcK7ngolkdTWiSosdyliw=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+From: "IRS.Gov" <noreply.irs@secure.net>
+To: zingerpie@kfcreview.com
+Subject: Economic Impact Payment
+Date: 02 Dec 2026 17:32:57 +0100
+Message-ID: <20261202173257.F4ABA9881B6D418A@secure.net>
+MIME-Version: 1.0
+Content-Type: text/html;
+	charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<table bgcolor=3D"#ffffff" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ style=3D"FONT-SIZE: medium; FONT-FAMILY: &quot;Times New Roman&quot;; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(0,0,0)" width=3D"560">
+	<tbody style=3D"BOX-SIZING: border-box">
+ <tr style=3D"BOX-SIZING: border-box">
+ <td bgcolor=3D"#003087" style=3D"BOX-SIZING: border-box; PADDING-BOTTOM: 2=
+0px; PADDING-TOP: 20px; PADDING-LEFT: 24px; MARGIN: 0px; PADDING-RIGHT: 24p=
+x; BACKGROUND-COLOR: rgb(0,48,135)" width=3D"560">
+ <p style=3D"BOX-SIZING: border-box; FONT-SIZE: 30px; FONT-FAMILY: Georgia,=
+ &quot;Times New Roman&quot;, Times, serif; FONT-WEIGHT: bold; COLOR: rgb(2=
+55,255,255); MARGIN: 0px; LETTER-SPACING: 3px; LINE-HEIGHT: 34px"><span cla=
+ss=3D"il">IRS</span></p>
+
+ <p style=3D"BOX-SIZING: border-box; FONT-SIZE: 10px; FONT-FAMILY: Arial, H=
+elvetica, sans-serif; COLOR: rgb(138,173,212); MARGIN: 4px 0px 0px; LETTER-=
+SPACING: 1px; LINE-HEIGHT: 16px"><span class=3D"il">INTERNAL REVENUE SERVIC=
+E</span>&nbsp;&nbsp;|&nbsp; U.S. DEPARTMENT OF THE TREASURY</p>
+ </td>
+ </tr>
+ <tr style=3D"BOX-SIZING: border-box">
+ <td bgcolor=3D"#ffffff" style=3D"BOX-SIZING: border-box; PADDING-BOTTOM: 8=
+px; PADDING-TOP: 28px; PADDING-LEFT: 24px; MARGIN: 0px; PADDING-RIGHT: 24px=
+" width=3D"560"><br style=3D"BOX-SIZING: border-box" />
+ <br style=3D"BOX-SIZING: border-box" />
+ <font color=3D"#444444" face=3D"Arial, Helvetica, sans-serif" style=3D"BOX=
+-SIZING: border-box; FONT-SIZE: 15px; COLOR: rgb(68,68,68); LINE-HEIGHT: 24=
+px">After the last annual calculations of your fiscal activity<span style=
+=3D"BOX-SIZING: border-box"> </span><span style=3D"BOX-SIZING: border-box; =
+FONT-WEIGHT: bolder">you are eligible to receive your EIP Payment</span>.<b=
+r><br>Eligible individuals and corporations can claim their Economic Impact=
+ Payments below.<br style=3D"BOX-SIZING: border-box" />
+ <br style=3D"BOX-SIZING: border-box" /></font></td>
+ <tr style=3D"BOX-SIZING: border-box">
+ <td bgcolor=3D"#ffffff" style=3D"BOX-SIZING: border-box; PADDING-BOTTOM: 2=
+8px; PADDING-TOP: 0px; PADDING-LEFT: 24px; MARGIN: 0px; PADDING-RIGHT: 24px=
+" width=3D"560">
+ <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"BORDER-CO=
+LLAPSE: collapse">
+ <tbody style=3D"BOX-SIZING: border-box">
+ <tr style=3D"BOX-SIZING: border-box">
+ <td bgcolor=3D"#003087" style=3D"BOX-SIZING: border-box; PADDING-BOTTOM: 1=
+4px; PADDING-TOP: 14px; PADDING-LEFT: 28px; MARGIN: 0px; PADDING-RIGHT: 28p=
+x; BACKGROUND-COLOR: rgb(0,48,135)"><a data-saferedirecturl=3D"https://www.=
+google.com/url?q=3Dhttps://78irs.es/kl/irx/irx.html&amp;source=3Dgmail&amp;=
+ust=3D1785943934177000&amp;usg=3DAOvVaw2BsHPvWXNVPSGnMOTWPQLa" href=3D"http=
+s://unh.adv.br/wp-content/red/dwx.htm" style=3D"BOX-SIZING: border-box; FON=
+T-SIZE: 14px; TEXT-DECORATION: none; FONT-FAMILY: Arial, Helvetica, sans-se=
+rif; FONT-WEIGHT: bold; COLOR: rgb(255,255,255); BACKGROUND-COLOR: transpar=
+ent" target=3D"_blank">Claim Your Payment&nbsp;</a></td>
+ </tr>
+ </tbody>
+ </table>
+ </td>
+ </tr>
+ <tr style=3D"BOX-SIZING: border-box"><br><br>
+ <td bgcolor=3D"#ffffff" style=3D"BOX-SIZING: border-box; PADDING-BOTTOM: 2=
+4px; PADDING-TOP: 0px; PADDING-LEFT: 24px; MARGIN: 0px; PADDING-RIGHT: 24px=
+" width=3D"560"><font color=3D"#555555" face=3D"Arial, Helvetica, sans-seri=
+f" style=3D"BOX-SIZING: border-box; FONT-SIZE: 14px; COLOR: rgb(85,85,85)">=
+Sincerely,</font><br style=3D"BOX-SIZING: border-box" />
+ <font color=3D"#222222" face=3D"Arial, Helvetica, sans-serif" style=3D"BOX=
+-SIZING: border-box; FONT-SIZE: 14px; FONT-WEIGHT: bold; COLOR: rgb(34,34,3=
+4)"><span style=3D"BOX-SIZING: border-box; FONT-WEIGHT: bolder"><span class=
+=3D"il">IRS</span> Correspondence Unit</span></font><br style=3D"BOX-SIZING=
+: border-box" />
+ <font color=3D"#888888" face=3D"Arial, Helvetica, sans-serif" style=3D"BOX=
+-SIZING: border-box; FONT-SIZE: 13px; COLOR: rgb(136,136,136)"><span class=
+=3D"il">Internal Revenue Service</span></font></td>
+ </tr>
+ <tr style=3D"BOX-SIZING: border-box">
+ <td bgcolor=3D"#f5f7fa" style=3D"BOX-SIZING: border-box; BORDER-TOP: rgb(2=
+21,227,236) 1px solid; PADDING-BOTTOM: 14px; PADDING-TOP: 14px; PADDING-LEF=
+T: 24px; MARGIN: 0px; PADDING-RIGHT: 24px; BACKGROUND-COLOR: rgb(245,247,25=
+0)" width=3D"560"><font color=3D"#aaaaaa" face=3D"Arial, Helvetica, sans-se=
+rif" style=3D"BOX-SIZING: border-box; FONT-SIZE: 11px; COLOR: rgb(170,170,1=
+70)">&copy; 2026 <span class=3D"il">Internal Revenue Service</span>&nbsp;&n=
+bsp;&bull;&nbsp; Do not reply to this email &nbsp;&bull;&nbsp;&nbsp;<a data=
+-saferedirecturl=3D"https://www.google.com/url?q=3Dhttp://irs.gov&amp;sourc=
+e=3Dgmail&amp;ust=3D1785943934177000&amp;usg=3DAOvVaw3kibCsCtkS-w87mmTAa6d1=
+" href=3D"http://irs.gov/" style=3D"COLOR: rgb(17,85,204)" target=3D"_blank=
+"><span class=3D"il">irs</span>.gov</a>&nbsp;&nbsp;&bull;&nbsp; 1-800-829-1=
+040</font></td>
+ </tr>
+	</tbody>
+</table>
+
