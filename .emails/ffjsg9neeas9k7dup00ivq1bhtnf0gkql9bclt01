@@ -1,0 +1,384 @@
+Return-Path: <bounces-gri468286-zingerpie=kfcreview.com@greatresultsnow.info>
+Received: from sqwf70.greatresultsnow.info (sqwf70.greatresultsnow.info [74.208.244.70])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id ffjsg9neeas9k7dup00ivq1bhtnf0gkql9bclt01
+ for zingerpie@kfcreview.com;
+ Thu, 03 Dec 2026 18:03:13 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of greatresultsnow.info designates 74.208.244.70 as permitted sender) client-ip=74.208.244.70; envelope-from=bounces-gri468286-zingerpie=kfcreview.com@greatresultsnow.info; helo=sqwf70.greatresultsnow.info;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of greatresultsnow.info designates 74.208.244.70 as permitted sender) client-ip=74.208.244.70; envelope-from=bounces-gri468286-zingerpie=kfcreview.com@greatresultsnow.info; helo=sqwf70.greatresultsnow.info;
+ dkim=pass header.i=@greatresultsnow.info;
+ dmarc=pass header.from=greatresultsnow.info;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFHcVpHL3ZuWWZ3TkhtUkkxOTY2L3kwYWtackRxWnpHVUdUSFlaMTFHNWI4VERRdUVRL0hMaldRaFUyYjFlR1U4NkpmditmVGdLbFQySkdRTmw0M3d4ak1nUFJjVlozWnQveXBkN0QvTnkzTSsyUk9ONVVDNnVFUzlNdm5FNzVaNXJYRGszRkcxdDVoeERtc0FCMGpWbjNVZzBhRlpxRkhNMDRvcUtHZnVDWVN5azB6ZytneEV5ZXRsUVpoQzVoUWZkVXBMTU1ieXVqTUdEQUk2WWdidlhqQ1ZRbXlmNFN3MlBlODZJdVg3RDFuNWdJMitKZGlpTHJUMnE3WGh5b2tPQVlCWVAzb25sdS9lZFpkV0U1QzdlRWtOa1lmNmh0WVIrOEtid3hodHZZT0tjUmNWVCt4U1lRdkwvZlFkTVBFVHhaaHVGLy9wK3dKUlluQVdMT0hnNzJqci9QRVlERDI4bUxSQzI0aW1VZG9nPT0=
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=jRAm174hq1apwQKtTd+OxgdXQHcrzGWrGscN7RhsN9I2rNQ92IY2Ix0WE+P3Apla0Jmk14ZGMGjpJQSFHB4DFNC3dUz6C2ibc5/ILzy2437DWtFiEWAuyIVFDHxGYuhj0Gdx3WmCcVpCs7HiUUgZU80McoVp/sZ9g9fhi6+RdW4=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1796320995; v=1; bh=fxnmnFSycHzTpgwCV7i0xxc8sp1ccJWjeCJljqaPc20=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=smtp; d=greatresultsnow.info;
+ h=From:To:Subject:Reply-To:Date:Message-ID:List-Unsubscribe:
+ List-Unsubscribe-Post:MIME-Version:Content-Type;
+ bh=0bjdIdICj2lD0nfi8PxXtiRubTp8QQJ/FVGqp8IrJBI=;
+ b=jz/Bg7l55sfyLusm2mmspne8v24Su2rcpnmocCA2173vMd0LFd+qhPse5lSsa676xB88Ng+Q1xP5
+   +DrMsPsxEKporNa9oDRGY88xY/mLU1tx699xs7to6DJJ6CaGOVhlkcQQq/ueL+epfOGlvtNeS/0r
+   Ti7be7G52lPtnqgP3aJlo5Qxe1RzAFyspctDXgiXubRXBHNGhmo3PPj0yq4DfdQuhe/8QoJ4HUWT
+   +oxqirYeMA6nNBX51/dD6pgLLmBK4EcYDq47NcaFXq+Rgl+RhNUQipZkB0H7MwVIKIVJGWL7CTFk
+   izdG8d6IxYBLFzXFXN+bszAwwcf75luUJct0MQ==
+From: David True <david@greatresultsnow.info>
+To: zingerpie@kfcreview.com
+Subject: Reach that grows your sales - your database work, done - worth a
+ look? - read it in a minute
+Reply-To: replies@greatresultsnow.info
+Date: Thu, 03 Dec 2026 18:02:02 +0000
+Message-ID: <fastlane-blast-20261201-gri468286-0834a596@greatresultsnow.info>
+List-Unsubscribe: <https://greatresultsnow.info/ww6x/l/gri468286>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: fastlane-blast-20261201:gri468286:nesfastlane
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4827415230627087216=="
+
+--===============4827415230627087216==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Stop Waiting on Referrals. Start Reaching Buyers.
+
+Hi there,
+
+Be honest for a second:
+  ? Are you spending on ads that reach everyone except actual buyers?
+  ? Are your competitors showing up in inboxes that you are not in?
+  ? Do you wish you could put your offer in front of thousands of people tomo=
+rrow, not next quarter?
+  ? Do you know there are buyers out there for what you sell, but have no rea=
+l way to reach them?
+
+----------------------------------------------------
+
+Here is the shortcut: instead of spending months building a list, you send to=
+ ours. We target your buyers from 108 million US consumers and 28 million US =
+businesses, write the campaign with you, and deliver it from dedicated warmed=
+ IPs - with your approval on the copy and the audience before anything leaves.
+
+----------------------------------------------------
+
+Pick the plan that fits how you want to start:
+  ADVANTAGE - $199/mo, billed annually ($2,388/yr): 100,000 emails/day, conce=
+pt/copy/database included, dedicated warmed IPs, full campaign reports, prior=
+ity campaign slots, dedicated account manager, cancel anytime.
+  LAUNCH - $499/mo, month-to-month, no contract: 100,000 emails/day, concept/=
+copy/database included, dedicated warmed IPs, full campaign reports, cancel a=
+nytime.
+Advantage is the plan most businesses choose: $199 a month billed annually - =
+$2,388 a year - including priority campaign slots and a dedicated account man=
+ager. If you would rather go month-to-month, Launch runs $499 a month with no=
+ contract. Cancel anytime on either plan.
+
+----------------------------------------------------
+
+Included with both plans:
+  - Concept, copy and database all included - done with you
+  - Full campaign reports on every send
+  - 150+ targeting filters to zero in on your buyers
+  - Dedicated warmed IPs built for volume sending
+  - 100,000 emails per day to your target audience
+  - Cancel anytime - no lock-in
+  - Audiences built from 108 million US consumers and 28 million US businesses
+
+----------------------------------------------------
+
+Here is the process:
+  1. You approve - the copy and the audience - nothing sends without your sig=
+n-off
+  2. We launch - most campaigns go live within 24 to 72 hours of approval
+  3. You see results - full campaign reports on every send
+
+See What Is Included: https://greatresultsnow.info/ww6x/g/gri468286/cta
+
+----------------------------------------------------
+
+Every day your offer is not in front of new buyers is a day someone else's is=
+. Check the specials page and choose the plan that matches your goals.
+
+Thanks for your time,
+David True
+Executive Account Manager
+National Email Service, Inc.
+Toll Free: 1 800 330 4022
+Direct: 1 480 237 9765
+Unsubscribe: https://greatresultsnow.info/ww6x/l/gri468286
+
+--===============4827415230627087216==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head><meta charset=3D"utf-8"><meta name=3D"viewport" content=3D"width=3Ddevi=
+ce-width, initial-scale=3D1.0"><title>Reach that grows your sales - your data=
+base work, done - worth a look? - read it in a minute</title></head>
+<body style=3D"margin:0;padding:0;background-color:#f6f8fb;font-family:Arial,=
+Helvetica,sans-serif;">
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" style=3D"background-color:#f6f8fb;padding:28px 0;">
+<tr><td align=3D"center">
+<table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=3D"0=
+" style=3D"background-color:#ffffff;max-width:600px;width:100%;border-top:4px=
+ solid #d74937;">
+  <!-- slim text header (no band) -->
+  <tr><td style=3D"padding:20px 40px 0 40px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0"><tr>
+      <td style=3D"font-size:13px;font-weight:bold;letter-spacing:2px;color:#=
+d74937;">NATIONAL EMAIL SERVICE</td>
+      <td align=3D"right" style=3D"font-size:11px;letter-spacing:1px;color:#8=
+a94a6;">BULK EMAIL CAMPAIGNS</td>
+    </tr></table>
+  </td></tr>
+  <!-- headline -->
+  <tr><td style=3D"padding:16px 40px 0 40px;">
+    <div style=3D"font-size:26px;font-weight:bold;color:#1e3a8a;line-height:1=
+.3;">Stop Waiting on Referrals. Start Reaching Buyers.</div>
+  </td></tr>
+  <!-- greeting -->
+  <tr><td style=3D"padding:18px 40px 0 40px;">
+    <p style=3D"font-size:15px;color:#333333;line-height:1.6;margin:0;">Hi th=
+ere,</p>
+  </td></tr>
+  <!-- problem panel -->
+  <tr><td style=3D"padding:18px 40px 0 40px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"background-color:#eef3fa;border-left:3px solid #2563eb;">
+      <tr><td style=3D"padding:16px 20px;">
+        <div style=3D"font-size:14px;font-weight:bold;color:#1e3a8a;margin-bo=
+ttom:8px;">Be honest for a second:</div>
+        <div style=3D"font-size:14px;color:#333333;line-height:1.55;padding:3=
+px 0 3px 16px;text-indent:-12px;"><span style=3D"color:#2563eb;font-weight:bo=
+ld;">?</span>&nbsp; Are you spending on ads that reach everyone except actual=
+ buyers?</div>
+<div style=3D"font-size:14px;color:#333333;line-height:1.55;padding:3px 0 3px=
+ 16px;text-indent:-12px;"><span style=3D"color:#2563eb;font-weight:bold;">?</=
+span>&nbsp; Are your competitors showing up in inboxes that you are not in?</=
+div>
+<div style=3D"font-size:14px;color:#333333;line-height:1.55;padding:3px 0 3px=
+ 16px;text-indent:-12px;"><span style=3D"color:#2563eb;font-weight:bold;">?</=
+span>&nbsp; Do you wish you could put your offer in front of thousands of peo=
+ple tomorrow, not next quarter?</div>
+<div style=3D"font-size:14px;color:#333333;line-height:1.55;padding:3px 0 3px=
+ 16px;text-indent:-12px;"><span style=3D"color:#2563eb;font-weight:bold;">?</=
+span>&nbsp; Do you know there are buyers out there for what you sell, but hav=
+e no real way to reach them?</div>
+      </td></tr>
+    </table>
+  </td></tr>
+  <!-- divider -->
+  <tr><td style=3D"padding:28px 40px 0 40px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0"><tr><td style=3D"border-top:2px solid #e3e9f2;font-size:0;line-height:=
+0;">&nbsp;</td></tr></table>
+  </td></tr>
+  <!-- solution (keywords hyperlinked by the generator) -->
+  <tr><td style=3D"padding:20px 40px 0 40px;">
+    <p style=3D"font-size:15px;color:#333333;line-height:1.65;margin:0;">Here=
+ is the shortcut: instead of spending months building a list, you send to our=
+s. We target your buyers from <a href=3D"https://greatresultsnow.info/ww6x/g/=
+gri468286/cta" style=3D"color:#2563eb;text-decoration:underline;">108 million=
+ US consumers and 28 million US businesses</a>, write the campaign with you, =
+and deliver it from <a href=3D"https://greatresultsnow.info/ww6x/g/gri468286/=
+cta" style=3D"color:#2563eb;text-decoration:underline;">dedicated warmed IPs<=
+/a> - with your approval on the copy and the audience before anything leaves.=
+</p>
+  </td></tr>
+  <!-- divider -->
+  <tr><td style=3D"padding:28px 40px 0 40px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0"><tr><td style=3D"border-top:2px solid #e3e9f2;font-size:0;line-height:=
+0;">&nbsp;</td></tr></table>
+  </td></tr>
+  <!-- offer: plan comparison -->
+  <tr><td style=3D"padding:20px 40px 0 40px;">
+    <div style=3D"font-size:16px;font-weight:bold;color:#1e3a8a;">Pick the pl=
+an that fits how you want to start:</div>
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"margin-top:12px;border:1px solid #dbe3ee;">
+      <tr>
+        <td width=3D"50%" valign=3D"top" style=3D"background-color:#2563eb;co=
+lor:#ffffff;padding:12px 16px;">
+          <div style=3D"font-size:13px;font-weight:bold;letter-spacing:1px;">=
+ADVANTAGE</div>
+          <div style=3D"font-size:22px;font-weight:bold;margin-top:4px;">$199=
+<span style=3D"font-size:13px;font-weight:normal;">/mo</span></div>
+          <div style=3D"font-size:12px;">billed annually ($2,388/yr)</div>
+        </td>
+        <td width=3D"50%" valign=3D"top" style=3D"background-color:#eef1f6;co=
+lor:#333333;padding:12px 16px;border-left:1px solid #dbe3ee;">
+          <div style=3D"font-size:13px;font-weight:bold;letter-spacing:1px;co=
+lor:#1e3a8a;">LAUNCH</div>
+          <div style=3D"font-size:22px;font-weight:bold;margin-top:4px;color:=
+#1e3a8a;">$499<span style=3D"font-size:13px;font-weight:normal;">/mo</span></=
+div>
+          <div style=3D"font-size:12px;color:#555555;">month-to-month, no con=
+tract</div>
+        </td>
+      </tr>
+      <tr>
+        <td valign=3D"top" style=3D"padding:12px 16px;font-size:13px;color:#3=
+33333;line-height:1.7;">
+          100,000 emails per day<br>
+          Concept, copy &amp; database included<br>
+          Dedicated warmed IPs<br>
+          Full campaign reports<br>
+          <strong>Priority campaign slots</strong><br>
+          <strong>Dedicated account manager</strong><br>
+          Cancel anytime
+        </td>
+        <td valign=3D"top" style=3D"padding:12px 16px;font-size:13px;color:#3=
+33333;line-height:1.7;border-left:1px solid #dbe3ee;">
+          100,000 emails per day<br>
+          Concept, copy &amp; database included<br>
+          Dedicated warmed IPs<br>
+          Full campaign reports<br>
+          Cancel anytime
+        </td>
+      </tr>
+    </table>
+    <p style=3D"font-size:15px;color:#333333;line-height:1.65;margin:14px 0 0=
+ 0;">Advantage is the plan most businesses choose: $199 a month billed annual=
+ly - $2,388 a year - including <a href=3D"https://greatresultsnow.info/ww6x/g=
+/gri468286/cta" style=3D"color:#2563eb;text-decoration:underline;">priority c=
+ampaign slots</a> and a <a href=3D"https://greatresultsnow.info/ww6x/g/gri468=
+286/cta" style=3D"color:#2563eb;text-decoration:underline;">dedicated account=
+ manager</a>. If you would rather go month-to-month, Launch runs $499 a month=
+ with no contract. Cancel anytime on either plan.</p>
+  </td></tr>
+  <!-- divider -->
+  <tr><td style=3D"padding:28px 40px 0 40px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0"><tr><td style=3D"border-top:2px solid #e3e9f2;font-size:0;line-height:=
+0;">&nbsp;</td></tr></table>
+  </td></tr>
+  <!-- included panel (keywords hyperlinked by the generator) -->
+  <tr><td style=3D"padding:20px 40px 0 40px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"background-color:#f7fafc;border:1px solid #dbe3ee;">
+      <tr><td style=3D"padding:18px 20px;">
+        <div style=3D"font-size:14px;font-weight:bold;color:#1e3a8a;">Include=
+d with both plans:</div>
+        <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspa=
+cing=3D"0" style=3D"margin-top:8px;">
+          <tr>
+            <td width=3D"50%" valign=3D"top" style=3D"font-size:13.5px;color:=
+#333333;line-height:1.55;padding-right:12px;">&#10003;&nbsp; <strong>Concept,=
+ copy and database</strong> all included - done with you<br>&#10003;&nbsp; <s=
+trong><a href=3D"https://greatresultsnow.info/ww6x/g/gri468286/cta" style=3D"=
+color:#2563eb;text-decoration:underline;">Full campaign reports</a></strong> =
+on every send<br>&#10003;&nbsp; <strong><a href=3D"https://greatresultsnow.in=
+fo/ww6x/g/gri468286/cta" style=3D"color:#2563eb;text-decoration:underline;">1=
+50+ targeting filters</a></strong> to zero in on your buyers<br>&#10003;&nbsp=
+; <strong><a href=3D"https://greatresultsnow.info/ww6x/g/gri468286/cta" style=
+=3D"color:#2563eb;text-decoration:underline;">Dedicated warmed IPs</a></stron=
+g> built for volume sending</td>
+            <td width=3D"50%" valign=3D"top" style=3D"font-size:13.5px;color:=
+#333333;line-height:1.55;">&#10003;&nbsp; <strong><a href=3D"https://greatres=
+ultsnow.info/ww6x/g/gri468286/cta" style=3D"color:#2563eb;text-decoration:und=
+erline;">100,000 emails per day</a></strong> to your target audience<br>&#100=
+03;&nbsp; <strong>Cancel anytime</strong> - no lock-in<br>&#10003;&nbsp; Audi=
+ences built from <strong><a href=3D"https://greatresultsnow.info/ww6x/g/gri46=
+8286/cta" style=3D"color:#2563eb;text-decoration:underline;">108 million US c=
+onsumers</a></strong> and <strong><a href=3D"https://greatresultsnow.info/ww6=
+x/g/gri468286/cta" style=3D"color:#2563eb;text-decoration:underline;">28 mill=
+ion US businesses</a></strong></td>
+          </tr>
+        </table>
+      </td></tr>
+    </table>
+  </td></tr>
+  <!-- divider -->
+  <tr><td style=3D"padding:28px 40px 0 40px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0"><tr><td style=3D"border-top:2px solid #e3e9f2;font-size:0;line-height:=
+0;">&nbsp;</td></tr></table>
+  </td></tr>
+  <!-- steps panel -->
+  <tr><td style=3D"padding:20px 40px 0 40px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"background-color:#fdf3f1;border:1px solid #f0d9d4;">
+      <tr><td style=3D"padding:18px 20px;">
+        <div style=3D"font-size:14px;font-weight:bold;color:#1e3a8a;">Here is=
+ the process:</div>
+        <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspa=
+cing=3D"0" style=3D"margin-top:10px;">
+          <tr>
+            <td width=3D"33%" valign=3D"top" style=3D"padding-right:10px;">
+              <div style=3D"font-size:20px;font-weight:bold;color:#d74937;">1=
+</div>
+              <div style=3D"font-size:13px;font-weight:bold;color:#333333;">Y=
+ou approve</div>
+              <div style=3D"font-size:12.5px;color:#555555;line-height:1.5;">=
+the copy and the audience - nothing sends without your sign-off</div>
+            </td>
+            <td width=3D"33%" valign=3D"top" style=3D"padding-right:10px;">
+              <div style=3D"font-size:20px;font-weight:bold;color:#d74937;">2=
+</div>
+              <div style=3D"font-size:13px;font-weight:bold;color:#333333;">W=
+e launch</div>
+              <div style=3D"font-size:12.5px;color:#555555;line-height:1.5;">=
+most campaigns go live within 24 to 72 hours of approval</div>
+            </td>
+            <td width=3D"33%" valign=3D"top">
+              <div style=3D"font-size:20px;font-weight:bold;color:#d74937;">3=
+</div>
+              <div style=3D"font-size:13px;font-weight:bold;color:#333333;">Y=
+ou see results</div>
+              <div style=3D"font-size:12.5px;color:#555555;line-height:1.5;">=
+full campaign reports on every send</div>
+            </td>
+          </tr>
+        </table>
+      </td></tr>
+    </table>
+  </td></tr>
+  <!-- the one CTA button -->
+  <tr><td align=3D"center" style=3D"padding:24px 40px 0 40px;">
+    <a href=3D"https://greatresultsnow.info/ww6x/g/gri468286/cta" style=3D"di=
+splay:inline-block;background-color:#d74937;color:#ffffff;font-size:16px;font=
+-weight:bold;text-decoration:none;padding:14px 36px;border-radius:6px;">See W=
+hat Is Included</a>
+  </td></tr>
+  <!-- divider -->
+  <tr><td style=3D"padding:28px 40px 0 40px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0"><tr><td style=3D"border-top:2px solid #e3e9f2;font-size:0;line-height:=
+0;">&nbsp;</td></tr></table>
+  </td></tr>
+  <!-- closing (specials keywords hyperlinked by the generator) -->
+  <tr><td style=3D"padding:20px 40px 0 40px;">
+    <p style=3D"font-size:15px;color:#333333;line-height:1.65;margin:0;">Ever=
+y day your offer is not in front of new buyers is a day someone else&#x27;s i=
+s. Check <a href=3D"https://greatresultsnow.info/ww6x/g/gri468286/cta" style=
+=3D"color:#2563eb;text-decoration:underline;">the specials page</a> and choos=
+e the plan that matches your goals.</p>
+    <p style=3D"font-size:15px;color:#333333;line-height:1.6;margin:16px 0 0 =
+0;">Thanks for your time,</p>
+  </td></tr>
+  <!-- signature -->
+  <tr><td style=3D"padding:10px 40px 30px 40px;">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0"><tr>
+      <td style=3D"border-left:3px solid #d74937;padding-left:14px;font-size:=
+14px;color:#333333;line-height:1.6;">
+        David True<br>
+        Executive Account Manager<br>
+        National Email Service, Inc.<br>
+        Toll Free: 1 800 330 4022<br>
+        Direct: 1 480 237 9765
+      </td>
+    </tr></table>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+<div style=3D"text-align:center;font-size:11px;color:#888888;padding:14px 40p=
+x 22px 40px;">National Email Service, Inc. &middot; <a href=3D"https://greatr=
+esultsnow.info/ww6x/l/gri468286" style=3D"color:#888888;">Unsubscribe</a></di=
+v><img src=3D"https://greatresultsnow.info/ww6x/p/gri468286.gif" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none;border:0;"></body>
+</html>
+
+--===============4827415230627087216==--
