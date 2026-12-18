@@ -1,0 +1,128 @@
+Return-Path: <karim.darwish@betainfotech.com>
+Received: from mail-pj2-f4.google.com (mail-pj2-f4.google.com [74.125.227.132])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id t9fh9odbe162fpd69o89cnanvgeo6fl4318srso1
+ for zingerpie@kfcreview.com;
+ Tue, 01 Dec 2026 15:55:42 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of betainfotech.com designates 74.125.227.132 as permitted sender) client-ip=74.125.227.132; envelope-from=karim.darwish@betainfotech.com; helo=mail-pj2-f4.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of betainfotech.com designates 74.125.227.132 as permitted sender) client-ip=74.125.227.132; envelope-from=karim.darwish@betainfotech.com; helo=mail-pj2-f4.google.com;
+ dkim=pass header.i=@betainfotech.com;
+ dmarc=none header.from=betainfotech.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFGWGFSQ282Q21GLzYyeDE0aTRPWU54ZzdSb2wvU2crd1U1VytLNmY2dUQ1V2dnTmVVUitna0lRSy81WXZXZDdHWW1rdG90dFVUTXRtRGhLSndGRWFJTFhjd0xyOEJRUFlZRXlCT2V4UjNIcWdOWHBtcFdSYm94MFpZU0tJaTRkYkFtbitRTGk3enFCenF6Y0t3TnRFN3IvWjV4aTBFT3RBRGxiem1jdGJjQTdkcmszS1ZzbEZVT0ZHclczWG16N3F6NDVGUDkwY0szQmhXSW15d3hDYjhJU0hUemx0TGxmSHVmS0FUNERTeWR1WUFNSjVkTE50WlNCMlRydEtCdGJka01XWFJaRmVQS2pkVTdDeVRDT1RJbklKUHJvR0I0SHUreUJMNlpBSW1wOGNzZ0ZYeFBvNUZBeVB3LzFXWGZRWXM9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=pHPHI08AfnhHILP7aavl1NGr0g98AydpfTHjAbyb1FjVYTKVZXp8fm/gm9mzC6aNrkspY/JnsDcq428kaWnumS0CizLHwRwAP8hFvyeGaVStGU8GP9iFNQcvLgZ7G8hV2M6GniIsMLcVSJOFD1FazLrAXzljxJ+wC2C1mNc+IAY=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1796140543; v=1; bh=D4zetxwO3r+2zp32s+HDxKFRWD9RzYBTTc6hQmHVni4=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-pj2-f4.google.com with SMTP id d9443c01a7336-2f042b6ef3aso88741965ad.1
+        for <zingerpie@kfcreview.com>; Tue, 01 Dec 2026 07:55:42 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=betainfotech.com; s=google; t=1796140542; x=1796745342; darn=kfcreview.com;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=D4zetxwO3r+2zp32s+HDxKFRWD9RzYBTTc6hQmHVni4=;
+        b=MXv22r+FdtkPCSWDhpF4FfR1jJxal4Q47MkdEChJI9NoudZkdIVAVDhwPGrqSxjyqS
+         mPvZ01NLzGBw77z0s+IwL7qK1KI+YJYMHRXqezXQpSbDZBiSVaNZT52c7LZ4FWQMxERt
+         uemblx8uW0g1ep7fGu9HtJK/Lwk8+9O8rbbWjQc8bm0ihD5LInIFETnsfLQDeeY1Tvzv
+         TXchVe5p+XZWvJS0Ke42jduoiJ/BJo3h5bNgieASNZ4zJG3LSKm6qLvEApjkjC8YFhhK
+         raLnr4YiqogAVIo8bYy8VZu9Fk3GnfxB2H5QdEUuqh1HWVN7yR7ZOHFEb0BvASFxL+gx
+         ibNg==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796140542; x=1796745342;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=D4zetxwO3r+2zp32s+HDxKFRWD9RzYBTTc6hQmHVni4=;
+        b=bStGhAP46rFci0LxTLFVJlf9r4geRCbwJA2DVMtdfkxhE5TE2U6Qgk5Sr+IQ25MKZC
+         YcJzijgNdaBc80DlBT5ywPzmC9fFA6jonRq8qY4lLJjUeTtWAJW0jqiIKFm8cV4Jl7xN
+         OaU7i/Oqi1L7wI7iweNlE9Hshl3nz/RTfvzzLhbZ+Iliy+/w6YZ2TQHRKTtqGEOB7yPa
+         JZXI2hQDKcwJ3p8vBAks1aDX2lQS5hrTfE4Y7YwXxfKMV8OJZ0+ieuSKDqVXDuSoJu+R
+         hphmS4Ydf0t/7+lDNmkNMyzMkZC3JgFSRg7YCJd3ctLxuIZicBANi2Ezm1cnePIhqKhO
+         OBEw==
+X-Gm-Message-State: APuU4Z+OAN9CNIVJveT0nA8fi5xkPPdBD5gtK1qDgUc+iiK0gnPjVli/
+	mIRfy2aROwt7sQxsQO9WcObNM/8Ocek0hKDdAyJPDsjWZLwt1+VNdoWt9SCwsUMB50aErVnsHuT
+	OmP8Zxnc=
+X-Gm-Gg: AZFdTZfuRYOYsDJRutqHziR4ViIXcjbD2ApIRM6D6o4SK6wWgivpCutpBywPGlLubPn
+	DUtqBKw1486cVgDQzqU23L113iWqQEMYnNMoNGqZhMoSHMUthunUUiGXaN3g8ec3Jk0VhoJqe9/
+	rR/psDKY61BpVx3ZoVZvcUqJJTSm7h7Nn7KQsecxFYBjuPUo0O9n3GFTnwxXFBB+1pkeOWrlfaZ
+	8xbol6PGD85kYV5MF0861FD6r71gJz5HWzrEDh2D0FAquvbHRwPOd86FJ3nTSEBGWt25LvXuM9o
+	OItKCtUBPgieWmQKquj6e4HNmp8BQS9dBB8dTtHu4BF/xknh+U4WSZRGvdenYfnsFEGBvsThZlw
+	I3cAcWC8B2XVlhrt3WyqZ+Wp6Yowf4cHeFxF4+zFk5BqEaZ03uYhcxZDDZkHidE0BvZv+dPbXZ/
+	QnpauAyV8jfna6Jkk54Syg/KSWIbQtCTstXgQDBxN7acWDFsEaZQIx9TF/jU1PH4AvPknEN7fyf
+	moRhPyXaHor4MpgWHlNDLSZOZfqp0mSL3+LvFr88O9FJWWtrkHLqBwmLZRXLPoaJM1NSsdyRWP+
+	f6zyvASeXYLSDrvMjFF3tPXqM9wH84UXLiotrDYGiQs4RnpTZqKYdxFps+MiCOliDhAV+avRmLg
+	=
+X-Received: by 2002:a05:6a20:2449:b0:3c3:a3f4:5485 with SMTP id adf61e73a8af0-401493a6677mr45770778637.6.1796140541738;
+        Tue, 01 Dec 2026 07:55:41 -0800 (PST)
+Return-Path: <karim.darwish@betainfotech.com>
+Received: from [127.0.0.1] ([122.161.53.186])
+        by smtp.gmail.com with ESMTPSA id 41be03b00d2f7-cde6d0100ccsm20176236a12.17.2026.12.01.07.55.40
+        for <zingerpie@kfcreview.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Tue, 01 Dec 2026 07:55:41 -0800 (PST)
+From: Karim <karim.darwish@betainfotech.com>
+To: zingerpie@kfcreview.com
+Reply-To: karim.darwish@betainfotech.com
+Subject: New App or App Upgrade? | www.kfcreview.com
+Message-ID: <b9a43ac6-acfc-4793-ad03-46ce4aaca30a@betainfotech.com>
+Date: Tue, 01 Dec 2026 15:55:39 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--_NmP-20b5a6be0beb0aba-Part_1"
+
+----_NmP-20b5a6be0beb0aba-Part_1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hello www.=E2=80=8Bkfcreview=E2=80=8B.com,
+
+Are you planning to build or =
+improve a mobile app? We=E2=80=99d love to learn what you have in mind.
+
+=20
+
+Could you share a few details about your project?
+
+What problem should the app solve?
+
+Who will use it?
+
+Which features are essential?
+
+Do you have a preferred platform (iOS, =
+Android, or both)?
+
+Are there any integrations, design ideas, or target =
+dates we should know about?
+
+Once we understand your requirements, =
+we=E2=80=99ll provide a precise cost and a suggested approach for your =
+project.
+
+=20
+
+Reply to this email with whatever details you have, even a =
+brief outline is a great place to start.
+
+=20
+
+Best regards,
+
+Karim
+
+If interested, please share your requirements. If not, simply reply =
+"NO"
+----_NmP-20b5a6be0beb0aba-Part_1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<p>Hello www.&#8203;kfcreview&#8203;.com,</p><p>Are you planning to build =
+or improve a mobile app? We=E2=80=99d love to learn what you have in mind.=
+</p><p>&nbsp;</p><p><strong>Could you share a few details about your =
+project?</strong></p><p>What problem should the app solve?</p><p>Who will =
+use it?</p><p>Which features are essential?</p><p>Do you have a preferred =
+platform (iOS, Android, or both)?</p><p>Are there any integrations, design =
+ideas, or target dates we should know about?</p><p>Once we understand your =
+requirements, we=E2=80=99ll provide a precise cost and a suggested approach=
+ for your project.</p><p>&nbsp;</p><p><strong>Reply to this email with =
+whatever details you have, even a brief outline is a great place to start.=
+</strong></p><p>&nbsp;</p><p><strong>Best regards,</strong></p><p>Karim</p>=
+<p>If interested, please share your requirements. If not, simply reply =
+<strong>"NO"</strong></p>
+----_NmP-20b5a6be0beb0aba-Part_1--
