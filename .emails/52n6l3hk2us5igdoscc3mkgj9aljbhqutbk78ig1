@@ -1,0 +1,125 @@
+Return-Path: <zoe.lewis@aiindiaemail.com>
+Received: from mail-pj2-f11.google.com (mail-pj2-f11.google.com [74.125.227.139])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id 52n6l3hk2us5igdoscc3mkgj9aljbhqutbk78ig1
+ for zingerpie@kfcreview.com;
+ Wed, 16 Dec 2026 05:28:17 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of aiindiaemail.com designates 74.125.227.139 as permitted sender) client-ip=74.125.227.139; envelope-from=zoe.lewis@aiindiaemail.com; helo=mail-pj2-f11.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of aiindiaemail.com designates 74.125.227.139 as permitted sender) client-ip=74.125.227.139; envelope-from=zoe.lewis@aiindiaemail.com; helo=mail-pj2-f11.google.com;
+ dkim=pass header.i=@aiindiaemail.com;
+ dmarc=pass header.from=aiindiaemail.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFHYTRPN0JYL0FhUFlpY1hodmRrNEFpckJEc3Y4MlQ0YWpUVmxRVHh0ZlNIYnEwSUR5eVpVa1Vld2dJQlBEdkJnY3ZVMjM0M29QbldxclE1YnFsVTlza2JmOHhSWGN1QzdBdEwyZ0xQNkFpVDdiMUhEb3lYdDQwRHFiUFMvaUVWb2cvNWF5QzMyYUVKLzZhLzJJSGdOM21nT09kTDNmeFZaYTk5ZmViaXhoYlJsNFhZbEVoK3pQcmRKSjVjeHJrU3NvWHpOT0pOeHY0ajlBZW94dEdoeEhPcUVwdmgxTWg2QkV3TmYva3VwZ1JDL2hIOFZZVVNtbS83NHZPVGZUNG5KakVFTVp1aXUxMDZkVElHb0pGMlNpSGhPMUlNb3hlMTJMRWNuaVg1WWpuc2UxVTZVTk9CajEyb25WcnpWNlcvQ0k9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=fVhXPvJiTMb8y6COUcU9y+y99190QgsUyzjwDUsspsQd353GlFQuGl8rs6zS263SY4gGfxuPzVcbO5ew0om2QugoOuRYyGLNp24ErUjItMKtdixCQng8RmQ93Fmaho4cihcjSnkP/5pyLT4JAHUwT23vq5YVdMnXvawICKw0Cow=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1797398898; v=1; bh=VhwTJPdS5mx+8S8UnP6O8T6XjTBUasWCaSBV7vMfGIk=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-pj2-f11.google.com with SMTP id 98e67ed59e1d1-3b468d0dbf2so430323a91.0
+        for <zingerpie@kfcreview.com>; Tue, 15 Dec 2026 21:28:17 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=aiindiaemail.com; s=google; t=1797398897; x=1798003697; darn=kfcreview.com;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=I4GuepMUwA1YimhCnOruWNxSsVDa9U69963QAf2/YWw=;
+        b=ezPnwi8jUCaLxK9yYrhWwqNzMrCNXwes1CyLYalZEDpiZ6e80IFoU02TgU96yea0CV
+         iFcHv7ny9+Tf3LJIf2auDFGJXhlSHxdAV0QPWFxY/5qXM+uC2paozRMO+2VopR/SZX/Z
+         RjhuXaJF7/YtjExTzSNCcfQUGg3XxquQQauGLEb7Dha/01+CRtoOmsOpijl01UAzqNih
+         wjDan03qT9C3wyY3PvaOK9rmYy9NxLU15dynJiiLQysegfCrAr6WKKy+dp2wJPvdRq2a
+         dxV3xUoM1b3XuUZa3aoFQ122azJpqLxVhdsdu5l7zvSP1xgPlSta0uVjEYuAZjeWDYUn
+         I0ZQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1797398897; x=1798003697;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=I4GuepMUwA1YimhCnOruWNxSsVDa9U69963QAf2/YWw=;
+        b=eB1VsCRU1GmcMMFNZQjNKa4pYQpGVeHClpjLudrMROb4pWxIb27M8+bTQEBNVytX4/
+         7jZS4+yb6A2Q7lHDUtS66A7NcuOlss0AonMEdpD9/l30gb9B/z8c6Yi0Oljp+KD+TYt7
+         wZY3DSNIe9ge6yhzHI0TzBysAwZ4qDO19QyXyrYrF+m1WM+VgVshKBvqBvdhqQxUsV5s
+         jGrJ3qt8t/5X8xX9JK/1IdQphH5tLdxw6+hyO4f6GT9rccExoPociquMB/MA5lPLdRqK
+         P4aXGBO1bbz4oO4tmRKIkz4BE/DJ68KuT2Z9sHBiueAXUtcBTfTxvlMt6qhk9wwA2/rK
+         RMeg==
+X-Gm-Message-State: AB4q+uGmqiMBGWbjkGcVfU/0ITGpoCH7VFyWeN0XPsrYPSzSOfufsaEA
+	qag4s5iVJOQT8B99jdvrnGTYxvmTWdW8retHtIwVRSr3GUkO0JBFBhFtIcsf2Zb/U/IEhoO8eD/
+	A7/4aQSk=
+X-Gm-Gg: AZFdTZfTkEYKGCQJPxWl5gTBzmUjZX0lAcT+VHjrEIj8BDrJvD6N0aECaLojHM//G7v
+	fe5QL8zLuQzgujSSnwCkcM+Nw3JLX+jbawfR/eA5br6NvB723/Q/0UAQ06wC3sZ95WWz5BGOThX
+	sKpQXLxQermpWTm8XxOoTXiA20oUjKZNTOw54c8TuBmsNUuuYY3q0koUOSq8X8hvivcszMAUMz8
+	qf0FGJ/4kwAtVAydCJ2Bl42wjl2ITqI/FZh9ixTHX2/gj5pQqDIgr10OZTPZLS1eT+PSx9UwRy+
+	j6I7+JhR4uX5pW2hKjuviNB+CvbK/kiFaZV4YaTmpLmvwIYp1wcW1ZpsoFFZkzXEz2Fg6Zjs41w
+	aYSr7P6HplogQM1aM4EisroA80hTSjEB32sgig3bDEVgqeIVpfwFaVWPJkvQyh2voA2nehttNV+
+	gaObp1mGymjWAcN5rL50KMbzlsQHSvkhNLy/ISpBomzade/e3lYfE2Ox03QHltcktNALHURU/s5
+	ZbG81Z906tF4VaBZ4nNcHEg1Kz7O3enebtI5vq951Mqowjky0UcXQC6dsoP1BfGqxzRdFqefpOP
+	+6M8/ub3Nu1uC/sxAmqSLaDqmPtaizVzq+jgtx49MBACwsCq7TrHncT5eXgxjGDz9nJz5u8QwAz
+	D+e39fNGBA3BaxAuI+So1DT18
+X-Received: by 2002:a17:90b:1648:b0:3b5:32db:12b with SMTP id 98e67ed59e1d1-3b946068571mr1497615a91.22.1797398896501;
+        Tue, 15 Dec 2026 21:28:16 -0800 (PST)
+Return-Path: <zoe.lewis@aiindiaemail.com>
+Received: from [127.0.0.1] ([122.161.76.127])
+        by smtp.gmail.com with ESMTPSA id 98e67ed59e1d1-3b94aef73c8sm910626a91.3.2026.12.15.21.28.14
+        for <zingerpie@kfcreview.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Tue, 15 Dec 2026 21:28:16 -0800 (PST)
+From: Zoe <zoe.lewis@aiindiaemail.com>
+To: zingerpie@kfcreview.com
+Reply-To: zoe.lewis@aiindiaemail.com
+Subject: Website Design & Redesignwww.kfcreview.com
+Message-ID: <94b8932c-dac0-4df7-9c24-7d25225732eb@aiindiaemail.com>
+Date: Wed, 16 Dec 2026 05:28:13 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--_NmP-feaf9d03fcb37e6e-Part_1"
+
+----_NmP-feaf9d03fcb37e6e-Part_1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hi,
+
+I hope you are doing well.
+
+We are an India-based website design and =
+development company with over 11 years of experience and a dedicated team =
+of 100+ professionals. We provide quality website solutions at competitive =
+prices.
+
+I wanted to check if you are currently:
+
+=C3=A2=E2=82=AC=C2=A2  Do=
+ you want to create a new company website?
+=C3=A2=E2=82=AC=C2=A2  Do you =
+want to redesign/revamp your websitewww.=E2=80=8Bkfcreview=E2=80=8B.com  =
+with a new, modern, and industry-standard look?
+We work with technologies =
+such as WordPress, PHP, Laravel, Node.js, React.js, Angular, Shopify, and =
+Magento.
+
+If you have any upcoming website design or development =
+requirements, I would be happy to discuss them and share relevant examples =
+and pricing.
+
+Looking forward to hearing from you.
+
+Best regards,
+
+Zoe
+
+P.S. If you=E2=80=99re interested in our website design services, simply =
+reply with your WhatsApp number and I=E2=80=99ll contact you.
+----_NmP-feaf9d03fcb37e6e-Part_1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<p>Hi,</p><p>I hope you are doing well.</p><p>We are an India-based website=
+ design and development company with over 11 years of experience and a =
+dedicated team of 100+ professionals. We provide quality website solutions =
+at competitive prices.</p><p>I wanted to check if you are =
+currently:</p><ol><li>&nbsp;Do you want to create a new company website?=
+</li><li>&nbsp;Do you want to redesign/revamp your website<strong>www.=
+&#8203;kfcreview&#8203;.com </strong> with a new, modern, and =
+industry-standard look?</li></ol><p>We work with technologies such as =
+WordPress, PHP, Laravel, Node.js, React.js, Angular, Shopify, and Magento.=
+</p><p>If you have any upcoming website design or development requirements,=
+ I would be happy to discuss them and share relevant examples and pricing.=
+</p><p>Looking forward to hearing from you.</p><p>Best regards,=
+</p><p><strong>Zoe</strong></p><p><strong>P.S.</strong> If you=E2=80=99re =
+interested in our website design services, simply reply with your WhatsApp =
+number and I=E2=80=99ll contact you.=
+</p><p>&nbsp;</p>
+----_NmP-feaf9d03fcb37e6e-Part_1--
