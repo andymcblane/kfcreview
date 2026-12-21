@@ -1,0 +1,129 @@
+Return-Path: <jaya.iyer@pmsdevelopers.com>
+Received: from mail-pj2-f5.google.com (mail-pj2-f5.google.com [74.125.227.133])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id 14q47hs8d04n94s91vve4ujsfqfg39biqh8srso1
+ for zingerpie@kfcreview.com;
+ Mon, 30 Nov 2026 06:20:31 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of pmsdevelopers.com designates 74.125.227.133 as permitted sender) client-ip=74.125.227.133; envelope-from=jaya.iyer@pmsdevelopers.com; helo=mail-pj2-f5.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of pmsdevelopers.com designates 74.125.227.133 as permitted sender) client-ip=74.125.227.133; envelope-from=jaya.iyer@pmsdevelopers.com; helo=mail-pj2-f5.google.com;
+ dkim=pass header.i=@pmsdevelopers-com.20260707.gappssmtp.com;
+ dmarc=pass header.from=pmsdevelopers.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFITkY4c1JhU0cxa3YwaWwybDI4OU1aTEZZSnBKTlpReXlJOTBhVUVZeXNIcGNvdm8yOHFoS0o3UnZiSjlqaklveGF5OVYyVnl6cTJlTzExc2ZkRExEZU54MDhEOHFPNWV5YlRMRitsNG02c2RRczlZWjF1RVVxQlc3Rlh1MEloUE45MmxSbDNBWFpjNk9HLy8zSDhwMUZUbFRRQnV1VU81eUs5Mlo2OGZJQ01jck9EaTlxMFVoeFdjVkZadU9TNGFqNThEbDJnWW54Y2h2c0h4ZDZ6Y29oSlBqeUJvOW8xVUdJckg5TEZocHAwTUpUOHAvUHRxWk1BYjNITCs4VWVDcUZ5SXYxQkN2MHA3MExXejc3a1YvRmtGQjZ4bkpCMUNJS08ranhoUDk2cklxRGNaVzRBdStjSUNTZ3kwMm9sajg9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=bdqyz/3W67zx4NRDW9zL9XHBNN40shEFQUsLCjSUFNS+hGU0sukrKusvpe7wLSzXZM9RXe7phIt2S74nYeFuCHMtwCyXQuE5STMbX1l2rqZgWibMa3r4YFL3uXG+lyB052h08OuMbZ3y6/Xeh1qaVmPvj6SBbopXo99dXv2gTlw=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1796019631; v=1; bh=8Kdg4r4ZBGcQBDspIuyImIff8rUnDIt9zgS3YLqPN9c=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-pj2-f5.google.com with SMTP id d9443c01a7336-2f04158d3cbso34336445ad.0
+        for <zingerpie@kfcreview.com>; Sun, 29 Nov 2026 22:20:31 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=pmsdevelopers-com.20260707.gappssmtp.com; s=20260707; t=1796019631; x=1796624431; darn=kfcreview.com;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=8Kdg4r4ZBGcQBDspIuyImIff8rUnDIt9zgS3YLqPN9c=;
+        b=TZLzyu2c+xpqBxsm6jwtJ9vxsUXR/uhmKYPNJeg27lkqhCTfEqVYjuDhdcEHMDZ0nL
+         skrbxZmYUc4r2XmEs3CT7h5PQtH8OrGcjylCMY+UqeBqgvCE391qsD90LVKx2UE/lBGB
+         DDaRmBqARWF5eTlq72ShmSbXxD93KRDWgBYcD3OAIw4dbu7oCHLutlwEOA9yTeGPp40d
+         oJ3G3uhF+t0xQiP9MGwHy3MMbRlxbmPcecEDjdnTa52e1iyJzhK2WbQKR0Vki6Z+CNXr
+         f4Cm0AFlob8GBivHSWtedgij8Dd77lbii2mX2eNOAiFB9OmfHizYrcSTL5z0IdIshgSD
+         yvPQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796019631; x=1796624431;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=8Kdg4r4ZBGcQBDspIuyImIff8rUnDIt9zgS3YLqPN9c=;
+        b=l1RuGDzCv6f+I9CPqGWEl07TJhfzT7aBiY5aXwPeuK9AjhJ+GYYPJZmnEo/fI9mZ6U
+         mRLfMiyaZ7G9uCVrxDms4bD06Wumk5EyTY3+0tUpehk/LGm/1+6WSZ2lRUyVYOEh0/S9
+         WZ/PqtSW7iX4rGpIMkr2YDIjSnsRGD0lFQZic3SjgVJLNWJaVsaR3UwaOqTn7snrIxLK
+         lfdPT8QHwgbpjYXXSsMZQox4u9NVvuT7H7jXQr3UXnDpG91Vnp9j8ujhoUGVbjoksarr
+         VSpIhimtsjtH9Ped8b0A6QFrkd4WvEZPI8smF+i264ZTdSAgche+3qq+1eOKFjhruM9T
+         +x8w==
+X-Gm-Message-State: APuU4Z8y6pEijCV5TsuTiIw4YlNByo+Z/i8fOxb4+L2dJ7mlDMZTRYVX
+	xiz/qKAINzFcvM6jKdH6kTvlpzIXGJ/00Hgx0nweqAy7y94kKCu9esbmQQrv9QawxInDulGNhGQ
+	tEEV0ooI=
+X-Gm-Gg: AZFdTZdcUHThY+ygLwvozvo9ePsFqAq74ngKgObKYY4MgoES/e3/gyaq2+aijOMCNh1
+	OJP/jxev7SqFciH/zHiaAuoE2L6E/MsakkyZ+PbtyczqK5UnrjR2H35wd4lxDQU/+NAu0moDMVC
+	qM7S2iGmR9/w8UUM8b0ERYr3882W4P5cHr4d3vPNsuwR7d08ZsCwaQYC047x+hg+BHsPQS/0MKu
+	NI711d5RX2hCjXNnMyx+R/SGwdrLfIkn0Vtkpx26fqh5fEEAa0sXvv/eeft6qD2QmnVnDEyQAuz
+	DdVrG5pgDWSnrsAWnsYB7g54d6EnReQ0FUi5l1mq42lrPZsNlZmpxuEbpuUgqP/+E5q3z97l6ps
+	GFy8TiBgqNWmTx2fAuB7iIw99P7dTVRzsINSyRt7ZXfuQ2a7MPdXOrHD/apwrCPB71MCMaq+nna
+	syrJSGZ8Zt+ICkG5CX2EFfy+MOZ+ciarjzFGppHd+RTgFwCRaghPLu78XkRHJmQgSJM59C6fXg4
+	QiF57iBvKzBwuusz0ouNovlSEn23ZoRe3FGirNnEmf24QUsbYa9zdHKM4oTKBgrpzVS/Sfmozyv
+	AFkvOOHNFokxtbAMb8VoHrbwJiLER4lIvOVzm2GiXxuioLaz
+X-Received: by 2002:a17:902:cf0b:b0:2f0:25ea:8fa7 with SMTP id d9443c01a7336-2f03f18a1a5mr326662085ad.38.1796019630546;
+        Sun, 29 Nov 2026 22:20:30 -0800 (PST)
+Return-Path: <jaya.iyer@pmsdevelopers.com>
+Received: from [127.0.0.1] ([122.161.72.95])
+        by smtp.gmail.com with ESMTPSA id d9443c01a7336-2f0457fd68dsm147558865ad.39.2026.11.29.22.20.29
+        for <zingerpie@kfcreview.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sun, 29 Nov 2026 22:20:30 -0800 (PST)
+From: Jaya <jaya.iyer@pmsdevelopers.com>
+To: zingerpie@kfcreview.com
+Reply-To: jaya.iyer@pmsdevelopers.com
+Subject: Modernization Ideas for www.kfcreview.com
+Message-ID: <d0e120a4-00e2-45a5-9c86-1acebbb36a21@pmsdevelopers.com>
+Date: Mon, 30 Nov 2026 06:20:26 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--_NmP-a3abf8cd81c4174f-Part_1"
+
+----_NmP-a3abf8cd81c4174f-Part_1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hi,
+
+I came across www.=E2=80=8Bkfcreview=E2=80=8B.com and wanted to reach =
+out with a few ideas for making the website easier to navigate and more =
+visually consistent.
+
+It's also worth checking whether the PHP version is =
+supported and whether any updates are needed for compatibility or security =
+maintenance.
+
+Here's how I can help:
+
+=C3=A2=E2=82=AC=C2=A2 Visual Refresh:=
+ Improve the website's overall look.
+=C3=A2=E2=82=AC=C2=A2 Branding: Make =
+logo and design elements more consistent.
+=C3=A2=E2=82=AC=C2=A2 Clear Calls=
+ to Action: Help visitors identify useful next steps.
+=C3=A2=E2=82=AC=C2=A2 Buttons and Navigation: Make the site easier to use.
+=C3=A2=E2=82=AC=C2=A2 PHP Version Assessment: Review the version in use and=
+ identify whether an upgrade may be needed.
+I focus on sensible, targeted =
+improvements that work with your existing website wherever possible.
+
+Would you be open to a few suggestions for www.=E2=80=8Bkfcreview=E2=80=8B.=
+com?
+
+Simply reply, and I'll share more information.
+
+Thanks & Regards,=20
+
+Jaya=20
+
+P.S. If this isn't relevant, reply with "No" in the subject line, =
+and I won't follow up.
+----_NmP-a3abf8cd81c4174f-Part_1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<p>Hi,</p><p>I came across www.&#8203;kfcreview&#8203;.com and wanted to =
+reach out with a few ideas for making the website easier to navigate and =
+more visually consistent.</p><p>It's also worth checking whether the PHP =
+version is supported and whether any updates are needed for compatibility =
+or security maintenance.</p><p><strong>Here's how I can =
+help:</strong></p><ul><li><strong>Visual Refresh:</strong> Improve the =
+website's overall look.</li><li><strong>Branding:</strong> Make logo and =
+design elements more consistent.</li><li><strong>Clear Calls to =
+Action:</strong> Help visitors identify useful next steps.=
+</li><li><strong>Buttons and Navigation:</strong> Make the site easier to =
+use.</li><li><strong>PHP Version Assessment:</strong> Review the version in=
+ use and identify whether an upgrade may be needed.</li></ul><p>I focus on =
+sensible, targeted improvements that work with your existing website =
+wherever possible.</p><p>Would you be open to a few suggestions for www.=
+&#8203;kfcreview&#8203;.com?</p><p>Simply reply, and I'll share more =
+information.</p><p>Thanks &amp; Regards,&nbsp;</p><p><strong>Jaya&nbsp;</st=
+rong></p><p>P.S. If this isn't relevant, reply with "No" in the subject =
+line, and I won't follow up.</p>
+----_NmP-a3abf8cd81c4174f-Part_1--
