@@ -1,0 +1,113 @@
+Return-Path: <news@gopostbro.com>
+Received: from kjll186.gopostbro.com (kjll186.gopostbro.com [108.175.1.186])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id 1c5mci8hn90k3onjl8bt1lo09aljbogka3mn2jo1
+ for zingerpie@kfcreview.com;
+ Wed, 09 Dec 2026 00:39:04 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of gopostbro.com designates 108.175.1.186 as permitted sender) client-ip=108.175.1.186; envelope-from=news@gopostbro.com; helo=kjll186.gopostbro.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of gopostbro.com designates 108.175.1.186 as permitted sender) client-ip=108.175.1.186; envelope-from=news@gopostbro.com; helo=kjll186.gopostbro.com;
+ dkim=pass header.i=@gopostbro.com;
+ dmarc=pass header.from=gopostbro.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFIMC9MV0pTSndhc0dKQWtqaGg3VFBjMHVKT3FqZFFEeFB4ZDFFSmxYcTl6Zkx6SFFaTWZKSHNySHNEeVVLSE9ybHladGtrbVRTTnJyU3IrWUFudzRLYW5nNjhRRG9yZFVTcHFkMitNMHRDbDkwazZhZ0FheG9WaTFKdiszQ3lGTUJVa045a0JYbW54WnozeWpSRXA4d2xFRDEwbHEwUkNNSVczR2JCVEZ5b2VtQVN1T2d4MU5tNmtCRkQyM3JlUFBwZ2pJZnJ2eWUrcm91bTYvaDVWR2lzbmVVR0tsVTM1WXAraXZZN3drSDJVU3FTYk1lVzNweVZjN1BLZEZBUnBmUHR5WDJQdm5DeUEwaURsaElUYlRydXFNZ0NMTVN2OFNucU9aampVYUJYbmc9PQ==
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=dfw0+eGk5HxAgxvpX2QtDPqs5Kropq6C5bGHIY/yK4BSGHYDY99uQDeKXwoB/VCKGdASoARtsbeyRuldyIsNtDOwNMvnTfmnV1VisACvA9Ya1UBDsKsOJVl/SUaxCWvDtJpSXiMRYzO6KjPRvm1jWzyTxSwQjbt/lAiDkhXJfLo=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1796776744; v=1; bh=yZeePyKstEas0dMJ2sDZttUGbcXYAZsrazb5lUoz+tQ=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by kjll186.gopostbro.com for <zingerpie@kfcreview.com>; Wed, 9 Dec 2026 00:37:23 +0000 (envelope-from <news@gopostbro.com>)
+X-Bounce-Tracker: c53-s596695-r176122
+From: Ronald James <news@gopostbro.com>
+To: zingerpie@kfcreview.com
+Reply-To: news@gopostbro.com
+Subject: Land in the inbox your customers actually read
+Date: Wed, 09 Dec 2026 00:15:26 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Message-ID: <3f642fe1a498c9a5c1301c14cc141131@gopostbro.com>
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=gopostbro.com; s=nes1; h=from:subject:date:message-id; bh=yZeePyKstEas0dMJ2sDZttUGbcXYAZsrazb5lUoz+tQ=; b=B9gm9eDaaQ71oSkQDKoF/Enyr4BB27hUiC7FlOodJ3I3GaBUZGmNHcCXqa6eOPHY5eeNV2nc1rXwd9pRR/PheHZHXmCG1bUEBXdBe7Rpd86Mc7LBh2X9xBgF2KWl752fREescMcKvDLf3PsAyaJr06hu/9kOtVvZCUMG8OeoKesU9+4q3VtuPIUzi/CZ8a+223CDFGMf2Qima6komXCH7SrBHHcToMzYMzY4Nv7SSYEn52MfEzkiyMOKCg9C75uMqzBKqfZktPxt+4yqDC0Dh6+/dNBHpmyQ3/WXCeGcH7KdKhZnaVEw/hBQoa0zAlOXIAUK1mDvC7qjYzD5CALwqg==
+
+<html><body style="margin:0;padding:0;background-color:#eef1f5;font-family:Arial,Helvetica,sans-serif;color:#1f2937;">
+<table width="100%" cellpadding="0" cellspacing="0" style="background-color:#eef1f5;"><tr><td align="center" style="padding:32px 16px;">
+<table width="600" cellpadding="0" cellspacing="0" style="background-color:#ffffff;border:1px solid #e2e6ec;">
+<!-- HEADER -->
+<tr><td style="background:linear-gradient(135deg,#ef4444,#991b1b);background-color:#b91c1c;padding:20px 36px;">
+<table width="100%" cellpadding="0" cellspacing="0"><tr>
+<td align="left" style="vertical-align:middle;">
+<table cellpadding="0" cellspacing="0"><tr>
+<td style="background-color:#ffffff;border-radius:9px;width:38px;height:38px;text-align:center;vertical-align:middle;font-size:21px;line-height:38px;color:#c0392b;">⚡</td>
+<td style="padding-left:11px;font-size:21px;font-weight:bold;color:#ffffff;letter-spacing:1px;">NES</td>
+</tr></table>
+</td>
+<td align="right" style="vertical-align:middle;font-size:11px;letter-spacing:2px;color:#fecaca;">EMAIL VERIFICATION</td>
+</tr></table>
+</td></tr>
+<!-- HEADLINE + INTRO -->
+<tr><td style="padding:30px 36px 4px;">
+<h1 style="margin:0 0 18px;font-size:23px;line-height:1.35;color:#111827;"><a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3JlZ2lzdGVyP3BsYW49ZnJlZQ==" style="color:#111827;text-decoration:none;"><span style="color:#c13a2a;">100 free verifications</span> a day. Real answers. No card.</a></h1>
+<p style="margin:0 0 14px;font-size:15px;line-height:1.65;color:#374151;">Hi there,</p>
+<p style="margin:0;font-size:15px;line-height:1.65;color:#374151;">Your list is quietly expiring — people change jobs, mailboxes close, domains disappear — and every dead address you mail costs money and reputation. Start cleaning it up free: 100 verifications a day, on us.</p>
+</td></tr>
+<!-- EARLY CTA -->
+<tr><td align="center" style="padding:22px 36px 0;">
+<table cellpadding="0" cellspacing="0"><tr>
+<td align="center" style="background-color:#b91c1c;border-radius:7px;">
+<a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3JlZ2lzdGVyP3BsYW49ZnJlZQ==" style="display:inline-block;padding:14px 34px;font-size:15.5px;font-weight:bold;color:#ffffff;text-decoration:none;">Check my list free</a>
+</td>
+</tr></table>
+<p style="margin:10px 0 0;font-size:12.5px;color:#6b7280;">100 free verifications a day — no card required.</p>
+</td></tr>
+<!-- PITCH -->
+<tr><td style="padding:20px 36px 4px;">
+<p style="margin:0;font-size:15px;line-height:1.65;color:#374151;">We don't guess from address formats. <a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3ByaWNpbmc=" style="color:#c13a2a;font-weight:bold;">Real SMTP verification</a> asks the receiving server directly and shows you its actual answer while the job runs — <a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3ByaWNpbmc=" style="color:#c13a2a;font-weight:bold;">catch-all domains flagged</a>, every result in plain language (<strong>Deliverable</strong>, <strong>Do NOT mail</strong>, <strong>Uncertain</strong>), downloads split by result in one click, and routing through our <a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3ByaWNpbmc=" style="color:#c13a2a;font-weight:bold;">Private Proxy</a> so your IPs stay out of it.</p>
+</td></tr>
+<!-- BENEFITS PANEL -->
+<tr><td style="padding:20px 36px 4px;">
+<table width="100%" cellpadding="0" cellspacing="0" style="background-color:#f8fafc;border:1px solid #e5e7eb;"><tr><td style="padding:18px 22px;">
+<p style="margin:0 0 8px;font-size:15px;font-weight:bold;color:#111827;">Here's what's included:</p><ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.75;color:#374151;"><li><strong>A free daily 100</strong> — real verifications every day, no card required</li><li><strong>The server's own verdict</strong> — real SMTP checks, never a format guess</li><li><strong>Catch-alls, flagged honestly</strong> — accept-all domains are marked, not waved through</li><li><strong>Answers in plain language</strong> — Deliverable, Do NOT mail, or Uncertain, each with the reason why</li><li><strong>Downloads that are ready to send</strong> — your list split by result in one click</li><li><strong>Your IPs stay out of it</strong> — every check routes through our Private Proxy pool</li></ul>
+</td></tr></table>
+</td></tr>
+<!-- CLOSING + PRICING INTRO -->
+<tr><td style="padding:20px 36px 0;">
+<p style="margin:0 0 18px;font-size:15px;line-height:1.65;color:#374151;">Start with the list you're worried about — the first 100 checks today are free. <a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3JlZ2lzdGVyP3BsYW49ZnJlZQ==" style="color:#c13a2a;font-weight:bold;">Create your free account</a> and see every address answered for.</p>
+<p style="margin:0;font-size:16px;font-weight:bold;color:#111827;">Simple pricing — start free</p>
+</td></tr>
+<!-- PRICING -->
+<tr><td style="padding:14px 36px 2px;">
+<table width="100%" cellpadding="0" cellspacing="0" style="border:2px solid #c13a2a;margin:0 0 12px;"><tr><td style="padding:16px 20px;">
+<p style="margin:0 0 3px;font-size:15px;color:#111827;"><a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3JlZ2lzdGVyP3BsYW49ZnJlZQ==" style="color:#111827;text-decoration:none;"><strong>Free</strong></a> <span style="float:right;font-size:19px;font-weight:bold;color:#111827;">$0</span></p>
+<p style="margin:0;font-size:13.5px;line-height:1.6;color:#4b5563;"><strong>100 verifications every day.</strong> Real SMTP checks, catch-all detection, and split-by-result exports. No card required — <a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3JlZ2lzdGVyP3BsYW49ZnJlZQ==" style="color:#c13a2a;font-weight:bold;">claim your free account</a>.</p>
+</td></tr></table>
+<table width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #e5e7eb;margin:0 0 12px;"><tr><td style="padding:16px 20px;">
+<p style="margin:0 0 3px;font-size:15px;color:#111827;"><a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3JlZ2lzdGVyP3BsYW49c3RhcnRlcg==" style="color:#111827;text-decoration:none;"><strong>Starter</strong></a> <span style="float:right;font-size:19px;font-weight:bold;color:#111827;">$49 <span style="font-size:12px;font-weight:normal;color:#6b7280;">/ month</span></span></p>
+<p style="margin:0;font-size:13.5px;line-height:1.6;color:#4b5563;">For regular list hygiene before every send, when 100 a day isn't enough.</p>
+</td></tr></table>
+<table width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #e5e7eb;margin:0 0 12px;"><tr><td style="padding:16px 20px;">
+<p style="margin:0 0 6px;"><span style="display:inline-block;background-color:#c13a2a;color:#ffffff;font-size:10px;font-weight:bold;letter-spacing:1px;padding:3px 9px;border-radius:999px;">MOST POPULAR</span></p>
+<p style="margin:0 0 3px;font-size:15px;color:#111827;"><a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3JlZ2lzdGVyP3BsYW49cHJvZmVzc2lvbmFs" style="color:#111827;text-decoration:none;"><strong>Professional</strong></a> <span style="float:right;font-size:19px;font-weight:bold;color:#111827;">$99 <span style="font-size:12px;font-weight:normal;color:#6b7280;">/ month</span></span></p>
+<p style="margin:0;font-size:13.5px;line-height:1.6;color:#4b5563;">Higher volume, API access, and priority processing for teams that mail every week.</p>
+</td></tr></table>
+<table width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #e5e7eb;"><tr><td style="padding:16px 20px;">
+<p style="margin:0 0 3px;font-size:15px;color:#111827;"><a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL2NvbnRhY3Q=" style="color:#111827;text-decoration:none;"><strong>Enterprise</strong></a> <span style="float:right;font-size:19px;font-weight:bold;color:#111827;">$999 <span style="font-size:12px;font-weight:normal;color:#6b7280;">/ month</span></span></p>
+<p style="margin:0;font-size:13.5px;line-height:1.6;color:#4b5563;">High-volume senders: <a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL2NvbnRhY3Q=" style="color:#c13a2a;font-weight:bold;">talk to a rep</a> and we'll tailor it to your operation.</p>
+</td></tr></table>
+</td></tr>
+<!-- FINAL CTA -->
+<tr><td align="center" style="padding:24px 36px 2px;">
+<table cellpadding="0" cellspacing="0"><tr>
+<td align="center" style="background-color:#b91c1c;border-radius:7px;">
+<a href="https://go.gopostbro.com/track/click/a627ae0a-a621-4bd9-b2e3-32c1233eabbf?url=aHR0cHM6Ly92ZXJpZnkubmF0aW9uYWxlbWFpbHMuY29tL3JlZ2lzdGVyP3BsYW49ZnJlZQ==" style="display:inline-block;padding:14px 34px;font-size:15.5px;font-weight:bold;color:#ffffff;text-decoration:none;">Check my list free</a>
+</td>
+</tr></table>
+<p style="margin:10px 0 0;font-size:12.5px;color:#6b7280;">Free plan — no card required.</p>
+</td></tr>
+<!-- SIGN-OFF -->
+<tr><td style="padding:20px 36px 26px;">
+<p style="margin:0 0 4px;font-size:15px;line-height:1.6;color:#374151;">Thank you,</p>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#111827;"><strong>NES Team</strong></p>
+</td></tr>
+<!-- FOOTER -->
+<tr><td style="padding:18px 36px;background-color:#f8fafc;border-top:1px solid #e5e7eb;">
+<p style="margin:0;font-size:12px;line-height:1.6;color:#64748b;">You received this email because you previously requested information from NES. To opt out of future emails, simply reply to this message and let us know.</p>
+<p style="margin:8px 0 0;font-size:12px;line-height:1.6;color:#64748b;"><a href="https://go.gopostbro.com/unsubscribe/a627ae0a-a621-4bd9-b2e3-32c1233eabbf" style="color:#64748b;text-decoration:underline;">Unsubscribe</a></p>
+<p style="margin:10px 0 0;font-size:11px;letter-spacing:1px;color:#94a3b8;">NES · EMAIL VERIFICATION</p>
+</td></tr>
+</table>
+</td></tr></table>
+</body></html>
+<img src="https://go.gopostbro.com/track/open/a627ae0a-a621-4bd9-b2e3-32c1233eabbf" width="1" height="1" alt="" />
