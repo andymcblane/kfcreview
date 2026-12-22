@@ -1,0 +1,120 @@
+Return-Path: <Squarepayment@secure.net>
+Received: from secure.net ([94.124.167.53])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id hltsjv5poef3bhi5ohjjqn41l95tbja6om714b01
+ for zingerpie@kfcreview.com;
+ Mon, 21 Dec 2026 06:18:41 +0000 (UTC)
+Received-SPF: none (spfCheck: 94.124.167.53 is neither permitted nor denied by domain of secure.net) client-ip=94.124.167.53; envelope-from=Squarepayment@secure.net; helo=secure.net;
+Authentication-Results: amazonses.com;
+ spf=none (spfCheck: 94.124.167.53 is neither permitted nor denied by domain of secure.net) client-ip=94.124.167.53; envelope-from=Squarepayment@secure.net; helo=secure.net;
+ dmarc=none header.from=secure.net;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFIUzBGeVQ0S3hKVTJya3RETGxqekNvN21KRlNnaUwvU1hMU3JzZG90VUNicVc5QUw2Z3JPVm1oMUJJYUZ2ckVXTkpqeEVnSG1Ubkt4dFR2VC9hMndLOG95YTFCU3MzT3o1anpyY2R0WHAxU3dadkZIcEFqTVgrdktCekl0RXFmRlg3eGNpaG9lN1J0cHJCZGhGUVJaa2orMFNrOWpvWFIxUnZ6LzBwWFExNFZqMXQ2S1U5UmVreTYyVWNYdXY0QjZDTzRaOHNiMGgydEx2ZmdVTVc2NXZ4dDh4UzVJTGxTd2laK2h2MFVmZ1I0OWt1Ukl4bThqbHQ0NTU0cHppV2gvV0ovM2NKb1I5ckFGV04zaFhuS2Y1clNrQ0RGeEloMkJPN3lVbnJzMWYwVEsyeWM1RXVMMHh6aGlyQ3UvTmxhcWs9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=eCw/ZQFX/NXkGIA6UOX08hP2V/6iArotLv8CFGrwGJGipqZyy9bJ9Wjk0BjQHjzLtnRsVDhLMAzV03F/Yxe888BVip+/OuNzPRs7lw4mxhOl4D3zBi1R8QPI/JeqeL8jiCdFWS/gXwbBLQzhIH60tcbDUFNU31q30af7xnoUEmc=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1797833921; v=1; bh=wBoI9QZgCJ+2o85nZQ11feQrudCY1VR1ALp2R7WFwYQ=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+From: "Square" <Squarepayment@secure.net>
+To: zingerpie@kfcreview.com
+Subject: New Payment Deposit
+Date: 21 Dec 2026 08:18:36 +0200
+Message-ID: <20261221081836.16A579942FDA0630@secure.net>
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	boundary="----=_NextPart_000_0012_4EAF31F6.19BCC7CE"
+
+
+------=_NextPart_000_0012_4EAF31F6.19BCC7CE
+Content-Type: text/html;
+	charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<HTML><HEAD><TITLE></TITLE>
+<META name=3DGENERATOR content=3D"MSHTML 11.00.10570.1001"></HEAD>
+<BODY>
+<P><img style=3D"HEIGHT: 144px; WIDTH: 213px" alt=3D"The Best Merchant Serv=
+ices" src=3D"cid:images" width=3D"420" height=3D"318"><BR><BR>zingerpie@kfc=
+review.com,<BR><BR>Deposits should be in your account in 1-2 business days,=
+ depending on your bank.<BR><BR>Please categorize deposits.<BR><BR>Date 21.=
+12.2026 8:18:36<BR><BR><BR>
+<A class=3Dwebfont style=3D"TEXT-DECORATION: none; BORDER-TOP: medium none;=
+ BORDER-RIGHT: medium none; WIDTH: 300px; MIN-WIDTH: 300px; BORDER-BOTTOM: =
+medium none; COLOR: rgb(255,255,255); TEXT-ALIGN: center; FONT: 20px/48px a=
+rial, helvetica, sans-serif; BORDER-LEFT: medium none; DISPLAY: inline-bloc=
+k; BACKGROUND-COLOR: rgb(37,129,14)" href=3D"https://bookxstoreonline.com/d=
+i.html" target=3D_blank><STRONG style=3D"FONT-WEIGHT: normal; COLOR: rgb(25=
+5,255,255)">Payment Deposit</STRONG></A><BR><BR><BR>
+Thank You,<BR>Square&nbsp;Team</P></BODY></HTML>
+------=_NextPart_000_0012_4EAF31F6.19BCC7CE
+Content-Type: application/octet-stream; name="images"
+Content-Transfer-Encoding: base64
+Content-ID: <images>
+
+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
+
+------=_NextPart_000_0012_4EAF31F6.19BCC7CE--
+

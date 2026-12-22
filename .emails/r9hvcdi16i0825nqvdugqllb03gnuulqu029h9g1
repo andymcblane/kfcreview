@@ -1,0 +1,240 @@
+Return-Path: <us-f019+bncBDILHZ7T64FRB5OESXMQMGQEWS33BHI@krishnaortho.com>
+Received: from mail-ua1-f71.google.com (mail-ua1-f71.google.com [209.85.222.71])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id r9hvcdi16i0825nqvdugqllb03gnuulqu029h9g1
+ for zingerpie@kfcreview.com;
+ Fri, 18 Dec 2026 16:45:29 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of krishnaortho.com designates 209.85.222.71 as permitted sender) client-ip=209.85.222.71; envelope-from=us-f019+bncBDILHZ7T64FRB5OESXMQMGQEWS33BHI@krishnaortho.com; helo=mail-ua1-f71.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of krishnaortho.com designates 209.85.222.71 as permitted sender) client-ip=209.85.222.71; envelope-from=us-f019+bncBDILHZ7T64FRB5OESXMQMGQEWS33BHI@krishnaortho.com; helo=mail-ua1-f71.google.com;
+ dkim=pass header.i=@krishnaortho.com;
+ dmarc=fail header.from=outlook.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFGSy8wNTNEU3A1MzRtK2V5aEphMlBjeEVucUlNV1UzREZVK0NpU1FtT0FBejI4ZFFhNFU5Wm5kbHhGbVcyWThNRTRqVEd1Z2V6RDJWczJYRmlPOFliVEtWSm1iMHd5aTU0RTlVWEdSZi92REhHd3ZKNUtGUmZMdVNKMDdkSk80UTdpekJDRFRTTkZ6SDN0K2lqaUVPUVJiZ3pvVTgyaDZiTk56OGZNV3ZyYTZvSXEzb1BlQm9hU3h4V1RIQThhTlU3eE1aaUNocEZvTXFWbGp4a2Y4TGFCWVhBa3NjQ2J2OVJYa3N0YTFHbEVlTUZlRkhMTHdwMHZjT2JiYVZFSG1kR2tFZTBrMnB6TlZibHlDcnJJcjlRK0N5ZXRSdEt1Qzd2QmZWRVVHMlFNbzN3dEJOU1VPYXI3TUNyMVE0TzFLMGpPejFMMXhNZVpZTzBPVnpyTXBQb3dhd1o5TlVXbGJUSHhma1lWOXUyV2JnPT0=
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=mgNSxnpiz5mks0WwEeNjNgNX0ICdQQtLIB/D465cA+2VHA+xwnAh6nR7+nO5PWWn+vd/2JeS2LMQbe1XSiIlkYIhPpPilcmS/nK6EPTGsIr3g6g5p3+oERyYPxrY03BEYxTEJdLd5J9ganMbDr5NU1gEwUR05H4uWBmCHk+oOEI=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1797612329; v=1; bh=ey9qiQRaTS9ujfUFSHLH72Z6UVa/XZTt+V6CZyS5WsQ=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-ua1-f71.google.com with SMTP id a1e0cc1a2514c-9a1861bbd49sf322269241.0
+        for <zingerpie@kfcreview.com>; Fri, 18 Dec 2026 08:45:29 -0800 (PST)
+ARC-Seal: i=3; a=rsa-sha256; t=1797612329; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=S0VB6+XG1gT4LF6SosV2FUz1+emmDpo0PNf7tkG4FXt6c/bZhYDZwa1dZ2Z6R2fBse
+         aBZTo6HErwVhnwHnG6q0kQu2DFte/Cs3GsdDQnTxsyR2jG2gb+7YYcAj7XqdT19jyjHo
+         MyHfT1CtOes2FlMSA+neE+Q0JEMS/W5YLj2LLRaEvyP/KCXgMdh0brgg/87tvb0FK2PN
+         Y6Syeb0Loz2Qc49+Kq3hXZxaDTzbs0cfVvLc3yt0eMHiTVL7vSAZLukmBFmt5aokrH1f
+         6J01tICR3N/QgF2/xGVVdPssWCVX93U8mVqrFV57lICLfZUwkIbGNjsjrXNbMafo8Dr6
+         X/Bg==
+ARC-Message-Signature: i=3; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=list-unsubscribe:list-subscribe:list-archive:list-help:list-post
+         :list-id:mailing-list:precedence:reply-to:mime-version:msip_labels
+         :content-language:accept-language:message-id:date:thread-index
+         :thread-topic:subject:to:from:sender:dkim-signature;
+        bh=ey9qiQRaTS9ujfUFSHLH72Z6UVa/XZTt+V6CZyS5WsQ=;
+        fh=Vjdab9d7f/jE2JxXvqj0YAVG8QHOK3ovQ5PNxDI6MNg=;
+        b=AMJCn+nGN+wAGcgDhfCC4IgyBAaoLrMFnRvMOgvIyTaCAJ3e8HTEbkgL2OhqSiYujd
+         iqUUDS+Qakb2VycUNl3Xirmpu0PEk/mj6QPN8cXkh+KyRfc++ufP9ZyVmSHYjnK+hy6e
+         eA2IllXEck23uF4li8eoVcKiXO8zBOddIAcpsOWs09daRz3vsZ1rM5zxFdvrmVESkOCG
+         rTOizSwX78q0Hl4mbc/f90CgvtPtKmde1zTlm4XVG3yuXKTmBNkKQm0SWR06tTkO21Ls
+         lI6wC08YN5tciSHeQm53WCyT7bUTeSRs3Xv2asWrHRSQG44/WuZqFwjqazqAIQhwBZzV
+         pChA==;
+        darn=kfcreview.com
+ARC-Authentication-Results: i=3; mx.google.com;
+       dkim=pass header.i=@outlook.com header.s=selector1 header.b=Vh8WvFe3;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of jaymariebellina8825@outlook.com designates 2a01:111:f403:d107:: as permitted sender) smtp.mailfrom=jaymariebellina8825@outlook.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=outlook.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=krishnaortho.com; s=google; t=1797612329; x=1798217129; darn=kfcreview.com;
+        h=list-unsubscribe:list-subscribe:list-archive:list-help:list-post
+         :list-id:mailing-list:precedence:reply-to
+         :x-original-authentication-results:x-original-sender:mime-version
+         :content-type:msip_labels:content-language:accept-language
+         :message-id:date:thread-index:thread-topic:subject:to:from:sender
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=ey9qiQRaTS9ujfUFSHLH72Z6UVa/XZTt+V6CZyS5WsQ=;
+        b=hM0M+p8zVLjs5A+x1XKELRyJLihSA7/ekcx7o0W1toGCTC4YfvpH51DVnyBibkd45Q
+         SS9suL0InLVD07riY+rAh9IuFUOzh+/zNkY30DaT6kIhCwL+Ua4N91jySaVhDJMBChoF
+         tSO5cSPlowX/8XbMMR3fcQsDCkdzH14oLpwSA=
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1797612329; x=1798217129;
+        h=list-unsubscribe:list-subscribe:list-archive:list-help:list-post
+         :x-spam-checked-in-group:list-id:mailing-list:precedence:reply-to
+         :x-original-authentication-results:x-original-sender:mime-version
+         :content-type:msip_labels:content-language:accept-language
+         :message-id:date:thread-index:thread-topic:subject:to:from
+         :x-beenthere:x-beenthere:x-gm-message-state:sender:from:to:cc
+         :subject:date:message-id:reply-to:content-type;
+        bh=ey9qiQRaTS9ujfUFSHLH72Z6UVa/XZTt+V6CZyS5WsQ=;
+        b=0gIfCNnmQUpb72Y7PjFLgOO3DTdNEnRpFei/9wLchVfrtzUpdJiI6TZVwEjSev85Yx
+         3IQ7euUISSzfiwjByOplpRtHgIsxAZsCdvdPpTOtJTcdbn9Okc1cCwiGfEnilENj1HKA
+         c4bEjkegRqM2xzWVT4jCuiWzjsUpz9H5aiyto7LUQXIJeiFfWCE3LWGQ0mq2puc1j0cD
+         gF2aeRivGLDl4qeOg8dWpUdbUeRINUtKXuK2S7MSMTzhsuoW294snI6XBV7mwHNn5B9E
+         RAkaFR/oQOU1ck/Q1Fzu6oatdBq6FM/+CzLTODqwtl7tljHr0jGOUL0OaZsdlD9pXUGA
+         w3QQ==
+Sender: us-f019@krishnaortho.com
+X-Forwarded-Encrypted: i=3; AL+hErFLH/ITVeZcIB8LMourjfwgS39e2/HtmM6/9zbiHCUaUje0ebl2mZbr5IIUoJ8conu4ioJknpOcIog=@kfcreview.com
+X-Gm-Message-State: AB4q+uFJQ2O3xvDyIBeQ8q92FEXDDe9xSn9hnmN34aurdBILwmUZj4cp
+	I8hZAYOe1R5wNPUiXUba09TDDgJhapywm+H1PgqqElXQJWuGrn1dLV3BsmFlT5Gg2Ok=
+X-Received: by 2002:a05:690e:144c:b0:680:3741:973b with SMTP id 956f58d0204a3-680bd4b0fdfmr2226232d50.39.1797612328058;
+        Fri, 18 Dec 2026 08:45:28 -0800 (PST)
+X-BeenThere: us-f019@krishnaortho.com; h="ATskLdc0bBVnIVSEsv8HDOp246oAZSUlASGShn8Nz7a8TBUgzw=="
+Received: by 2002:a05:690e:4292:20b0:680:98ec:480a with SMTP id
+ 956f58d0204a3-680bbef7040ls252851d50.1; Fri, 18 Dec 2026 08:42:29 -0800 (PST)
+X-Forwarded-Encrypted: i=3; AL+hErEvkGYf/+/Vm6CTeVywnuPkeasc+Q+LodhH/Rt7569MfGNq2haA7IPJDjelTOGVhyGq1Fl3yggl@krishnaortho.com
+X-Received: by 2002:a05:690e:478f:20b0:679:8c5f:3fc6 with SMTP id 956f58d0204a3-680bd4b6347mr3298494d50.3.1797612149074;
+        Fri, 18 Dec 2026 08:42:29 -0800 (PST)
+X-BeenThere: info@krishnaortho.com; h="ATskLdfXpqdIpYiH+zdG6xfCB6luItD7R+UeQEwBkJP01fF2xg=="
+Received: by 2002:a05:690e:11cc:b0:679:9f7f:5686 with SMTP id
+ 956f58d0204a3-680bbfec269ls2066419d50.2; Fri, 18 Dec 2026 08:42:28 -0800 (PST)
+X-Received: by 2002:a05:690c:5606:b0:8b5:94b8:a17 with SMTP id 00721157ae682-8b7d89ce905mr19768237b3.37.1797612148184;
+        Fri, 18 Dec 2026 08:42:28 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1797612148; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=sYzU1xwBOpFY0mGrjsAxi8XXN2v031h6rQbWmydZ4vVvheQJSOUhWW4Z9qPQlMOeXA
+         +abZRyADHnss9vMLculg25UV4gmSRuRPJmAref+njtHMDhFnVOAt/fh7D7JMs7tROhu5
+         oR398tlzqnG6NeUaColRvL940RMtwcEqoP8x+TPzmH1bSrHc+8lYdz9642XnT4b1vBhy
+         uZrrZBQGLf+Cfdr3CGO/9ocqoZZV4h4xPEDwzeOg0yYk9k6cvI837h4bKl8oPreBgtDM
+         HhM1HSIqLhd3KXxJs+2HXHIE7O8qZ0UXW7HSMumPk9Bb0gF9IipsapZfvN9uf0HNsbMX
+         TOZw==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=mime-version:msip_labels:content-language:accept-language
+         :message-id:date:thread-index:thread-topic:subject:to:from
+         :dkim-signature;
+        bh=hkIpQqicbH/Q3uhLs6LXmlxPmjqOq1D/l9z9LRtvv0c=;
+        fh=ndSQsNA3J0Zq00sVaHIBlnDn9+OLYiCUW46yrYmqDjg=;
+        b=Ktl8pG8R0+NKQYeK6i2u/DnKOhOAVBoqPMmkxv3Tw6nJnOBQ0cSQhkMJwW2KcHAC4Y
+         P8M5qEyfjX0BA8WajijHjabbYv0gDU4IVyc2ToQLQZoHx0z0LfOEVFv2tqBrKBnn/5cp
+         x0my2P6KJYAeHP0TJb/aKh4tM5f22igyYIAE/bNDTgComTPCa8ArbypISAGg6Frxwc9J
+         4i8UuXRZ0kTtf5nEWEQZj9zMeNn4bK/nO0pgsAVVCFjNjQT62RReiX+iedjzx8H3jjh9
+         hkhddFFPu9yTLX0Xn3NowJybojQsA9ym20/0GIEKvyjrZYryMHEiaI14ICHLG+CVURu2
+         svPw==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@outlook.com header.s=selector1 header.b=Vh8WvFe3;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of jaymariebellina8825@outlook.com designates 2a01:111:f403:d107:: as permitted sender) smtp.mailfrom=jaymariebellina8825@outlook.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=outlook.com
+Received: from DM1PR04CU001.outbound.protection.outlook.com (mail-centralusazolkn190100000.outbound.protection.outlook.com. [2a01:111:f403:d107::])
+        by mx.google.com with ESMTPS id 00721157ae682-8b7a833d5a9si46294077b3.125.2026.12.18.08.42.28
+        for <info@krishnaortho.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Fri, 18 Dec 2026 08:42:28 -0800 (PST)
+Received-SPF: pass (google.com: domain of jaymariebellina8825@outlook.com designates 2a01:111:f403:d107:: as permitted sender) client-ip=2a01:111:f403:d107::;
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=Pb+7ItWFMPLjcVtF1WcNpfGVPDlHzO/eUCYJpP2wJMPL9CXY9vMoxLbPWoZYMY9w7Gidyp6F+FleMlEpOo4gj71BwwWBARgZ2rlqeg+1QmdyGvwiLoP21vDKTYiXgl0uVevNcgawtNhsHvdwM+o2lfakV4RoK/iPmaBZHi45eTM2w8y7JRP0ZTAbAUebsRCggUT1gUEKGchyfqufS4dtXJetxwaGYIZnNWqKcuTIBAV8IQHQO/LO1SE25Ze9tfRwlSsZ2FYFEGdbUv4F4Xr4vU5qGXj0+77gCFcWouVHPOZbBxIBtuLGUzNjm7nXM9EsBlPedEH++O4dF5O1fUeu1g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=hkIpQqicbH/Q3uhLs6LXmlxPmjqOq1D/l9z9LRtvv0c=;
+ b=AmXd92du0xvCzLVEYPpcK1efslgMuc3IzWi/H89KaXCdVv2Z8KXWUM6sq9lrfO/GLOak1cI8ZSIGIcjsFmqXpZH5uoExuF4eUA+JHq4qYP64XLMj2rhbFUU0asXntKCSnBcCfkVT5L6p+1GSiVgttvGRJ1sTKwSx3M5jNOetFvQhDkZAjLWjUUA1YmrhRqXpmt59nUu5Ej3UzCIENRd1kZGKllJ1aHGi/bIdEiKxYGXhNChDKObsFk+JyqtGyDrRkv0okHX4pTLQSSalg8nTUtGBMhz0o+dJZ1fdj8NJCr0FxTgLgGDEXM8wb4v5FqnYewcMqlNTRnDrRDsLTHhfFg==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=none; dmarc=none;
+ dkim=none; arc=none
+Received: from BYAPR15MB2517.namprd15.prod.outlook.com (2603:10b6:a03:151::31)
+ by SN7PR15MB5662.namprd15.prod.outlook.com (2603:10b6:806:344::19) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.731.9; Fri, 18 Dec
+ 2026 16:42:22 +0000
+Received: from BYAPR15MB2517.namprd15.prod.outlook.com
+ ([fe80::4e8:b6:f831:3d85]) by BYAPR15MB2517.namprd15.prod.outlook.com
+ ([fe80::4e8:b6:f831:3d85%6]) with mapi id 15.21.0731.005; Fri, 18 Dec 2026
+ 16:42:22 +0000
+From: jaymarie bellina <jaymariebellina8825@outlook.com>
+To: "info@krishnaortho.com" <info@krishnaortho.com>
+Subject: hello welcom
+Thread-Topic: hello welcom
+Thread-Index: AQHdjw65LkBXhvRhKE6s1HRiY6p3gA==
+Date: Fri, 18 Dec 2026 16:42:21 +0000
+Message-ID: <BYAPR15MB25179EFC873A856F50264137BA5C2@BYAPR15MB2517.namprd15.prod.outlook.com>
+Accept-Language: en-US
+Content-Language: en-US
+X-MS-Has-Attach: 
+X-MS-TNEF-Correlator: 
+msip_labels: 
+x-ms-publictraffictype: Email
+x-ms-traffictypediagnostic: BYAPR15MB2517:EE_|SN7PR15MB5662:EE_
+x-ms-office365-filtering-correlation-id: 27181d12-12be-4776-a120-08df5d25e353
+x-microsoft-antispam: BCL:0;ARA:14566002|20110799003|15080799012|15030799006|6140399003|4140399003|45011099003|20031999006|31061999003|8062599012|37102599003|19110799012|39105399006|3412199025|440099028|102099032|40105399003|3430499035|261007181701699018|11120399003|261005200801699003;
+x-microsoft-antispam-message-info: p+SKQEmHdP7rnIDxLygTkr/O+I0H/mb/NxcmM1seNvR8Hi2/E/kQxjNddEdp5mbnrN370jcoTt2aZp6xXwcfXZwjskSHIszUi1ca2ol+ZrLBgqKamLd2sYH6b6PqB8nyD3ZszmAR751L+VAwT+LkEsIT8ip5O+Azcai1+7d/TrtfU0qvKpk9vskCLjuqVNBdn+f6Wfu5OVf7wQ4y1Cnyaw7glc2afE3fvxMA+JWRy312eLk1sY+JQa5KOT6Fhz5388jYUtswjWLBsHLO1qUyU6F9PjpdN15W8NBDFadDqG5PzkmGXOjA4hZsHhSokcgnfbWZP2fwFGRwCTzrcQlR666e0PSdsgEm1+upTar8X+fl+ebTUIsv6cB5viiZVc/nIC3FKEw1vlQ2BsCsXggUghfV3VFLC1aNpo7zYLekohxYZKE1C0pWmx3C5lWysp6CLSolPUd/1SKVbvHdcMp26mHMFPNvE8U/78zbH6dcISWw9d3rgSDnujykt4D0jYoYQLIzo8o+MnziSDdE1QqtA8lJ2CNElyHcud4EiXPXemzFb4E1kuqDX3LKdykCSGcDJaQWcwx2WJRIDwZH8gtEjCuDAnfv9KsCP/T+lqPJacquAeNQaTkLd4SNnX3MxN9lpQE+u4pXQb5mfwoIbFFATyPoQB8uKx4wwbZrBDSOyXSuSxp9m/Mx10PbVwl1oXT+s9zWZdweFUFZECslBy7R3V4nuZW/XD94fvXq5nGnASEIGnM4miu9c0UhZsRcfj9akVmyx8NV45HIRTir30xGquFdxcg9Nizn76VeOfmrYt65ktYgPvV0qc/qaDlHm6UU
+x-ms-exchange-antispam-messagedata-chunkcount: 1
+x-ms-exchange-antispam-messagedata-0: =?iso-8859-1?Q?RZQHHFyfqwfnQJ74UltDL9DwgDFqLh+LyViLs52CaDzGogZJcNYgjbQiHQ?=
+ =?iso-8859-1?Q?JrYQ8kjL94w0/RZV/aOsWxgfBiZHVdfF9OYxl2+rFm6FG19HvTVzcPqo+x?=
+ =?iso-8859-1?Q?QBA89PA1pVkl9zVScLgZNdwI/2WzPr5HjNyKDhN2HhxZA0Gl0dbicAy6CJ?=
+ =?iso-8859-1?Q?N0qthJtwbIl1Ef8dAVBGN2LpItZtyhfFlA4r5VEF04Rru7D1zTq2mkFj5t?=
+ =?iso-8859-1?Q?x5YucCa4T+DV2xx1hUdgEN/X72J1sYVidq9ZQ2jqPGSg1hmxAy2e8TPerb?=
+ =?iso-8859-1?Q?ovdN9xQ/LLpwa1c+x3XogaAg269sV75O4Bn5RDZ9aq84/9kcoxWWo/qXqe?=
+ =?iso-8859-1?Q?FeJ49wbJ5oW8fq8DTYvuwBCCBwRCWON34//zbY5zsDWXq3Sh9SvJDM0gMC?=
+ =?iso-8859-1?Q?fQPd5dhjc/aodryq82KjkIW53rECXWG0mJfu5Pjx0uiSJ+wUIjdj8Gt6fw?=
+ =?iso-8859-1?Q?vvbyWnqR63w884wHcl3Xf+B2EtgnN7Tod1qIFDJzVdlxIpwYmH6KxTzvQ5?=
+ =?iso-8859-1?Q?37VdSXQjnT3VZK3sI1BBauyn4jCiM6vTgN61rf0jGQFbkmF2EMRO/SQAEV?=
+ =?iso-8859-1?Q?b335OzpRkgDs8HxyD57lPA4pvtr8A8y3Mz7m5osSYoOK8hUL7/7zxO91cj?=
+ =?iso-8859-1?Q?0XgViMpfEUV6EMYMosXX4BboP7HeCn11z3uwyqiEgM1lLqqvDjiYPYxfxc?=
+ =?iso-8859-1?Q?XvL3tkT68hFnttNzswfAMaz2A0z4Z8fvX3HV89a7SUWuI3f3hJjJ5Uiqul?=
+ =?iso-8859-1?Q?bB9VZZxscs1hG5Y/GUoDfw73yrDo7WEbpP71h3hpSO2zODZA3ePRBk48fW?=
+ =?iso-8859-1?Q?ec6gOBERsYtVzSFSOV/HMfBi8z7gt1eUmoa1KaR0lNT7o0ODw9HIeHS51i?=
+ =?iso-8859-1?Q?8FK2zucf07e2mNuEmrrMLDdBni4F9f2aTOH+Q6SYsTETyvlqSVL95FJh16?=
+ =?iso-8859-1?Q?niOucOkQyO9Kn4D4mTSTqanv2kRcnDzRRlpY9SnVhM+rB1xAZAqir7t/Ok?=
+ =?iso-8859-1?Q?dBrWExs8SCwK7KprGJhfaySjff9zI9WcQrSS9T4oTQRLJwW8yCZXExOF3N?=
+ =?iso-8859-1?Q?xuyhgQSfQBOuxb/dQD6SnsP2/eesrqw/WVek+6tCyNpW3BvKfeEwpNKY9f?=
+ =?iso-8859-1?Q?8O3AvB79PF4oOzEF63ooEHJThISzLeBF5KltTr1VmUyfLV1S4L6uxEecAW?=
+ =?iso-8859-1?Q?AGMZUQbKXwMQb/miptfVC5YS18BLyaUgIYB2p7rMCOdJKxSVg6zQjaeWv3?=
+ =?iso-8859-1?Q?h4GRVmZIhnEGfX6rOq4nriHD4zU3KJE5BtuXuwKRvFvjHtGFfnBeEiFIsT?=
+ =?iso-8859-1?Q?oafQYAsEgzz7H2Hya2zYGpiM7M+RDbte1kt+8d/cmVIRKBSDD1YFiDYWhw?=
+ =?iso-8859-1?Q?YsfZhljTC8WSBpC0dqVzeUXtS6Dd8vBMe9pPYK82ItR2oZD1wuVmyqnWnB?=
+ =?iso-8859-1?Q?DkQhV5VFeIseH1LYmSpMErKYZ/k4WBGKN2m02Q=3D=3D?=
+Content-Type: multipart/alternative;
+	boundary="_000_BYAPR15MB25179EFC873A856F50264137BA5C2BYAPR15MB2517namp_"
+MIME-Version: 1.0
+X-OriginatorOrg: outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: BYAPR15MB2517.namprd15.prod.outlook.com
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-CrossTenant-Network-Message-Id: 27181d12-12be-4776-a120-08df5d25e353
+X-MS-Exchange-CrossTenant-originalarrivaltime: 18 Dec 2026 16:42:21.8394
+ (UTC)
+X-MS-Exchange-CrossTenant-fromentityheader: Hosted
+X-MS-Exchange-CrossTenant-id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-rms-persistedconsumerorg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: SN7PR15MB5662
+X-Original-Sender: jaymariebellina8825@outlook.com
+X-Original-Authentication-Results: mx.google.com;       dkim=pass
+ header.i=@outlook.com header.s=selector1 header.b=Vh8WvFe3;       arc=pass
+ (i=1);       spf=pass (google.com: domain of jaymariebellina8825@outlook.com
+ designates 2a01:111:f403:d107:: as permitted sender) smtp.mailfrom=jaymariebellina8825@outlook.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=outlook.com
+Reply-To: jakinkeilly3926@outlook.com
+Precedence: list
+Mailing-list: list us-f019@krishnaortho.com; contact us-f019+owners@krishnaortho.com
+List-ID: <us-f019.krishnaortho.com>
+X-Spam-Checked-In-Group: info@krishnaortho.com
+X-Google-Group-Id: 1098439036556
+List-Post: <https://groups.google.com/a/krishnaortho.com/group/us-f019/post>, <mailto:us-f019@krishnaortho.com>
+List-Help: <https://support.google.com/a/krishnaortho.com/bin/topic.py?topic=25838>,
+ <mailto:us-f019+help@krishnaortho.com>
+List-Archive: <https://groups.google.com/a/krishnaortho.com/group/us-f019/>
+List-Subscribe: <https://groups.google.com/a/krishnaortho.com/group/info/subscribe>,
+ <mailto:info+subscribe@krishnaortho.com>
+List-Unsubscribe: <mailto:googlegroups-manage+1098439036556+unsubscribe@googlegroups.com>,
+ <https://groups.google.com/a/krishnaortho.com/group/us-f019/subscribe>
+
+--_000_BYAPR15MB25179EFC873A856F50264137BA5C2BYAPR15MB2517namp_
+Content-Type: text/plain; charset="UTF-8"
+
+hello welcom
+
+To unsubscribe from this group and stop receiving emails from it, send an email to us-f019+unsubscribe@krishnaortho.com.
+
+--_000_BYAPR15MB25179EFC873A856F50264137BA5C2BYAPR15MB2517namp_
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css" style="display:none;"> P {margin-top:0;margin-bottom:0;} </style>
+</head>
+<body dir="ltr">
+<div class="elementToProof" style="font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);">
+hello welcom</div>
+</body>
+</html>
+
+<p></p>
+
+To unsubscribe from this group and stop receiving emails from it, send an email to <a href="mailto:us-f019+unsubscribe@krishnaortho.com">us-f019+unsubscribe@krishnaortho.com</a>.<br />
+
+--_000_BYAPR15MB25179EFC873A856F50264137BA5C2BYAPR15MB2517namp_--
