@@ -1,0 +1,1564 @@
+Return-Path: <gol+bncBDRY72U7XQDBBFFFWTMQMGQER3DJ5CA@shcdhg.com>
+Received: from mail-dl2-f3.google.com (mail-dl2-f3.google.com [74.125.229.131])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id rqckgtmshlu1f5al1i0vbmjnk10tvu1bb9lfdi01
+ for zingerpie@kfcreview.com;
+ Thu, 24 Dec 2026 12:48:19 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of shcdhg.com designates 74.125.229.131 as permitted sender) client-ip=74.125.229.131; envelope-from=gol+bncBDRY72U7XQDBBFFFWTMQMGQER3DJ5CA@shcdhg.com; helo=mail-dl2-f3.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of shcdhg.com designates 74.125.229.131 as permitted sender) client-ip=74.125.229.131; envelope-from=gol+bncBDRY72U7XQDBBFFFWTMQMGQER3DJ5CA@shcdhg.com; helo=mail-dl2-f3.google.com;
+ dkim=pass header.i=@shcdhg.com;
+ dmarc=fail header.from=outlook.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFINnMzRDVWcVlKL3htbXQrM0lKS3FSRTN4N2JYMjNvamxEK0s3bDBkRm1Zbm01T0Q1TG00Z3FmUERiWktBMTZkS24vaCtiVEE5TTNCYzdmWEJiakpPZnlqZjlUdDBTaHA0ai9vZ3hzTTZHVU5Fd090QkVUK3Z6bkNkalZhQzF6SHMyaVNoWC9sTmRjcTErVHE4QUpzcExkamdOS3pJbjgycTRlWkJOOURhZVlERlZhTWlmNC9lTzV6UlFaTmJkbXdOZ2JGcHhWcE1Zbzl1MWhMc1pLVVBiQS9CYU5YbnRZaW54Ty9wTGMxVEFFekt2NFdXK0ExM0E0VHRscjNNV3JnbjBUVGppWTI0alBrSktJaHcvYkJ1TURtTFdWdCsva2J2UVpzZ3pMWENQSlJqUnltdTRZYkwvREg1UkVoZ1g4aFd6S1lDL2hhVXJ2bjIvZHNZT0ltSkk=
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=G6dEaKy0S64tmu2ZDdOyY8w7tn4aYSDyPTDKEGcrkFzdWyGd0WBEw12ir6Y5LuNW5RvnzppGekvQ7fEcHx1WOPPpOcR0JIpAFC8jcuT1aZC/30IagJt+EY9q4SxexVfmtw1asGiEzglJfDGobNVn1eOE3bnUh2/Wt24ii7nOdnY=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1798116500; v=1; bh=yXNDpEHda7EChD6tBXfxPwyJVJD5yUeqn98/R/Ekl4c=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-dl2-f3.google.com with SMTP id a92af1059eb24-1521c45a248sf1574896c88.0
+        for <zingerpie@kfcreview.com>; Thu, 24 Dec 2026 04:48:19 -0800 (PST)
+ARC-Seal: i=3; a=rsa-sha256; t=1798116499; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=nBNur/lG/z7Pu7WjzUio94xi1aqazzplDTNCx7KE+69nBUGhnVJpWyKx4EACaCjzhl
+         1dNuOxLmxSteaDDPn1++w0THJdhe4rCIDN1PAFkrpc6wkI++vH1bK0hRWAqGHCuCL9O/
+         zP94P0uQcRlLt9+38fmTFLZFJ4gaRpVsRuTfwL1HdP8imY2XhLwHSAW4Nr7YzhHIqcms
+         cXE6W/HjKL9iqT5RaHEEjlta/6QXTLy4sHUF7HY4XZLbv47dIPuFCnuyhTIXvWp4NDUf
+         jWTguglWlIuwPMYYHRun3xsnxy8vVtvtkFCsQcbdS5d3VAbO6nRxjrMnv3cwE/rsR/c0
+         DLfw==
+ARC-Message-Signature: i=3; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=reply-to:list-unsubscribe:list-subscribe:list-archive:list-help
+         :list-post:list-id:mailing-list:precedence:mime-version:msip_labels
+         :content-language:accept-language:message-id:date:thread-index
+         :thread-topic:subject:to:from:sender:dkim-signature;
+        bh=yXNDpEHda7EChD6tBXfxPwyJVJD5yUeqn98/R/Ekl4c=;
+        fh=QPmDUmgnf1p/ak0o36iUsGDgt75L3Ku3T5mavcdGX0Q=;
+        b=IJCukU5m21UtJrfuBqjFxe460Yt5tGKxZmHN2dKQLFoBGa8iAkmKdyzcPlZEA74hys
+         gIaeWImO65VsXjW40LpjGjZdlQHQLqysHXufeFXLUXlmVyY+IAWUFc5vNuq6yYavQUuY
+         WLgiT2JgU0BwdMrmCYh5A77FtMT89qpHNyhF53xW2LgvfOUfnUp4MUuqv6N8rRqtnQgU
+         Xk9iZrrz85Ew/R0z3Ep9xedYZ8qHAigYOknUYv1RQtTFFk1lPuzeY747ce3xZtYRwqEw
+         yfnhZxh68iF8jLCSCG4SNRUZ2Ce14DE1mYR77FShPiDEAAF3VR1mQ6FfrYEyX2dK/Gxy
+         9A4A==;
+        darn=kfcreview.com
+ARC-Authentication-Results: i=3; mx.google.com;
+       dkim=pass header.i=@outlook.com header.s=selector1 header.b=kpN840A1;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of jeramih5010101997@outlook.com designates 2a01:111:f403:d116::2 as permitted sender) smtp.mailfrom=jeramih5010101997@outlook.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=outlook.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=shcdhg.com; s=google; t=1798116499; x=1798721299; darn=kfcreview.com;
+        h=reply-to:list-unsubscribe:list-subscribe:list-archive:list-help
+         :list-post:list-id:mailing-list:precedence
+         :x-original-authentication-results:x-original-sender:mime-version
+         :content-type:msip_labels:content-language:accept-language
+         :message-id:date:thread-index:thread-topic:subject:to:from:sender
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=yXNDpEHda7EChD6tBXfxPwyJVJD5yUeqn98/R/Ekl4c=;
+        b=A/nnY39eD0BrFROLa8HHCDBol8INKM84UMcIpNpO/OAugw+fVGKTkASUgZie041OVe
+         UmEXbLKpBHTiZIfCywsvdJcGbJ3LElep8SwYNu1/4qXWzmKnRE5eua5uElb1xImN1D23
+         v5bbKqX+4u59In+5UfiWqujpf57jWKNFIvhEQ=
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1798116499; x=1798721299;
+        h=reply-to:list-unsubscribe:list-subscribe:list-archive:list-help
+         :list-post:x-spam-checked-in-group:list-id:mailing-list:precedence
+         :x-original-authentication-results:x-original-sender:mime-version
+         :content-type:msip_labels:content-language:accept-language
+         :message-id:date:thread-index:thread-topic:subject:to:from
+         :x-beenthere:x-beenthere:x-gm-message-state:sender:from:to:cc
+         :subject:date:message-id:reply-to:content-type;
+        bh=yXNDpEHda7EChD6tBXfxPwyJVJD5yUeqn98/R/Ekl4c=;
+        b=2vtfF/sPoKsl5KWZVUxUAnigkEJZIg5j1aZJRj6eCqK1Y9Eu0Xh8r1bY6eCwTNIpcQ
+         zbUibXIwhOXJkOTrE0+vo2cwiBcg2TLKn9lgYTWZ7Sg8zzyCbmwbau4tSa7MopzPvRrw
+         1gGE9Kwo9J2QPe3jjU9aeL3rtvp/HRHTejlvGHajAdqHtBsnoBLJ0sB0nD6wo7s2rJlj
+         i9k/JWA+lqOmJElZXE19L5ShRhsgnwH1KdDaWlc5iDvhtWFSuGm14JaaMtZevK6v842Z
+         cOc4/VVx5KzQkzK3VXwEi6ZXgcuEk3tz4snqc93dwYz6cacIWEkiK4qHXMYitPF8PeBX
+         MRVw==
+Sender: gol@shcdhg.com
+X-Forwarded-Encrypted: i=3; AL+hErFjOJFgDb/ehNZj/bjxPjvZIg5wmUTIjuQNeLDF8i4gImsS9DuHLhn5xJ/XcaRCzmt9ZRN2X8RlL6M=@kfcreview.com
+X-Gm-Message-State: AB4q+uFpXyNgDmOCop/dx5gVBtheKclJR/YYrF6Rxf6oCHFIPHSbX4Oo
+	U+bVuDlnUv5lT2p4tuTPKNnXAbI7BWXt5KmYN5/0XKeI8zchdlraHnwKgsFEK5K6vOgK
+X-Received: by 2002:a17:90b:4a8a:b0:3b0:9cc6:62c1 with SMTP id 98e67ed59e1d1-3bbbbbcde54mr7870353a91.63.1798116004991;
+        Thu, 24 Dec 2026 04:40:04 -0800 (PST)
+X-BeenThere: gol@shcdhg.com; h="ATskLdfAsqLlX11FxokH5uQq3X6sfPWhyNOp6Ijd5wSfF80R8A=="
+Received: by 2002:a17:90b:3848:b0:3b9:13b5:6300 with SMTP id
+ 98e67ed59e1d1-3bbbdff1f8als4567979a91.2; Thu, 24 Dec 2026 04:39:47 -0800 (PST)
+X-Forwarded-Encrypted: i=3; AL+hErEXR65kZHizxt1NKXv1gKtMhOgj09WvKbtyYvcrrbwONYYXlnFDvM40amfAx1ff4wQHVAQ=@shcdhg.com
+X-Received: by 2002:a17:90b:2e48:b0:3bb:a853:a7d9 with SMTP id 98e67ed59e1d1-3bbbb4c77eamr7975274a91.26.1798115987287;
+        Thu, 24 Dec 2026 04:39:47 -0800 (PST)
+X-BeenThere: support@shcdhg.com; h="ATskLdcA/vVrfMkm9w90u4ch/nMGYYu0RTNF4tTPj2k/PDfZtQ=="
+Received: by 2002:a17:90b:3848:b0:3b9:13b5:6300 with SMTP id
+ 98e67ed59e1d1-3bbbdff1f8als4567963a91.2; Thu, 24 Dec 2026 04:39:46 -0800 (PST)
+X-Received: by 2002:a05:6a20:3d19:b0:41e:20c0:9da0 with SMTP id adf61e73a8af0-430ddd08a33mr8630389637.63.1798115986207;
+        Thu, 24 Dec 2026 04:39:46 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1798115986; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=Vwx4myTscHLXH0m+9Tb3iHpXw7dty2U0aE8+2x7M9+AG4M1bcp2PTzAi59JwXazXlK
+         z//4JPLMraXPvLjc8qfXVn+e0b0bw4YBCLJdzikWhwi4VW2wdIHIaOG0zPPhS6rPI5N5
+         TBfBDhwn6kYfY1Ls5mg0puGBbGmvuekjc+1xiVzWnN4fepMhu3VrxxGOC0mr9iMw6Kgk
+         5zGtnEt1031ltX4tCBi/rD6IYZ8DNycD5oCv52cA8AANecO6pIskYgqT+TI8fd08kcmD
+         7t8HenVU0a0hHUBqPI3eM0o78W4A/RgEmp2kpv983sCiRGjze+3ug+skeGcCGD6z3xXS
+         BWYA==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=mime-version:msip_labels:content-language:accept-language
+         :message-id:date:thread-index:thread-topic:subject:to:from
+         :dkim-signature;
+        bh=oGMkwGOVKLHtjwSiP4TB1FYZMNOvOqHuQiNlDf3gN4c=;
+        fh=ANdwoFqodaFuEiMIdb7V9zC0kYDcEHft2g4lwvmsEps=;
+        b=MKmwmcaCcU43C3MKLwMyjpAUfav2h1YLX8MebsXoy7CHYB3aEbQm2CR/pGk2bz3Wwz
+         vZA3nDm/qWFvgCHub36TH1GpZKwXPFN7/L1tS5ZsD0SdbD4PiO7Xd4O6iAE0CKU6iTGX
+         aBxmne6i2VIIYxstJsr1/ndxVD24/fHYn0H8VaHhCIEgSWjjXSyJrv5HVS2Z7bb/Qqg5
+         cLN4ukN9ev1+udLsECvd3WPtXMNMnmOGrjZLHxigcpUnDJ6gUCA7CTG8MjesLzNwdCe4
+         NZE4l59Q+/KiihLZGrx/T8p9IMSqwwFGwTpn8HaN1LjA65X6iGcTPa9XbDYjfjhhKo3u
+         As+w==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@outlook.com header.s=selector1 header.b=kpN840A1;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of jeramih5010101997@outlook.com designates 2a01:111:f403:d116::2 as permitted sender) smtp.mailfrom=jeramih5010101997@outlook.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=outlook.com
+Received: from PH7PR06CU001.outbound.protection.outlook.com (mail-westus3azolkn190100002.outbound.protection.outlook.com. [2a01:111:f403:d116::2])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-ce41d0b5f04si29006703a12.169.2026.12.24.04.39.45
+        for <support@shcdhg.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 24 Dec 2026 04:39:46 -0800 (PST)
+Received-SPF: pass (google.com: domain of jeramih5010101997@outlook.com designates 2a01:111:f403:d116::2 as permitted sender) client-ip=2a01:111:f403:d116::2;
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=f7X0lgJr27L7Mpm3nW/WjmVCjaimtUsUJwHaVuSOIJa7EoboZz7brW5azh5ntLfRQwUtd3qHu6FslbU4CXGixL+Cheq/b3OwmbxAS41u+lzOatzHWrfs05ondJp6B42cRO4PuXzoSh8X4qZad/g0/ye9aqsbrcnX1jNHF42Ht/TaoogN4ltHru1t3Dyb5pKdH87Sb3DRSty1xvxriu182IVr9dkH/E1bpOTilvQlS8SYWv8qjKJy3kARI6H884+cKt6usZE/akHI/Ssg/zFSahlz1M5C9ZzzFPlZ9C0vAxHqEmANK7+dYWV5xL41saAhi+dt99mn0uwa+rPFRrMdPw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=oGMkwGOVKLHtjwSiP4TB1FYZMNOvOqHuQiNlDf3gN4c=;
+ b=o7xCV4eiIsh7r6Is+tMhd0ZdIBEoZhKCqLzVu2PnqFdcN/393yrnXCgeobfa0ZhXd2m0ABgEvTaMXVYUm32Q7Pxs/kd4T9zqwbBngF8iitmNS+83VXReG2p+v/1gEYt31rjcpnJbFjpbrt8q3W9Ub4iwC4OO/mCtXzq2RCGg8bvQYjLGOOwF7wJvTgLXWlnBERdDM7Mf6edkyxVfJnJrgYgLhHin1w+0Gm7Xx0oWd9QBBpqbFfj5VSYNlEmwOTqjF/G+GkblPpEP6BKTWwqPpVrnJk3eIz7X2g2HRx2dlO97IMPZaoZjWhbbOb56J0rxiCWEXvXqJBAvXxjwRVogqA==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=none; dmarc=none;
+ dkim=none; arc=none
+Received: from SJ2PR17MB7139.namprd17.prod.outlook.com (2603:10b6:a03:565::5)
+ by DS0PR17MB6680.namprd17.prod.outlook.com (2603:10b6:8:ff::14) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.21.755.12; Thu, 24 Dec
+ 2026 12:39:44 +0000
+Received: from SJ2PR17MB7139.namprd17.prod.outlook.com
+ ([fe80::ddd9:78c0:cca1:d8be]) by SJ2PR17MB7139.namprd17.prod.outlook.com
+ ([fe80::ddd9:78c0:cca1:d8be%4]) with mapi id 15.21.0755.012; Thu, 24 Dec 2026
+ 12:39:44 +0000
+From: "HealthCare, Inc." <jeramih5010101997@outlook.com>
+To: "support@shcdhg.com" <support@shcdhg.com>
+Subject: =?utf-8?B?QUNBIE9wZW4gRW5yb2xsbWVudCBTdGFydHMgTm92IDEg4oCUIENvbXBhcmUg?=
+ =?utf-8?B?MjAyNyBQbGFucyDwn5Gp4oCN4pqV77iP?=
+Thread-Topic: =?utf-8?B?QUNBIE9wZW4gRW5yb2xsbWVudCBTdGFydHMgTm92IDEg4oCUIENvbXBhcmUg?=
+ =?utf-8?B?MjAyNyBQbGFucyDwn5Gp4oCN4pqV77iP?=
+Thread-Index: AQHdk6Lus9+BZWo5UEODQ6fRuPRp/Q==
+Date: Thu, 24 Dec 2026 12:39:43 +0000
+Message-ID: <SJ2PR17MB713920DB40442FAF645E505EAF26A@SJ2PR17MB7139.namprd17.prod.outlook.com>
+Accept-Language: en-US
+Content-Language: en-US
+X-MS-Has-Attach: 
+X-MS-TNEF-Correlator: 
+msip_labels: 
+x-ms-publictraffictype: Email
+x-ms-traffictypediagnostic: SJ2PR17MB7139:EE_|DS0PR17MB6680:EE_
+x-ms-office365-filtering-correlation-id: 0ba1b768-fd91-4d82-7167-08df61bafc81
+x-ms-exchange-slblob-mailprops: I89ikN2gb/9IqoRi6Be2ZYnflmbcertYGfNgjlbE8bTwN6Rb2bS2kNScHnF0cgW8/cpkZvwomD9kyzOMGXOSe+Vf+ToiC3kMD9LUE4XrbzaAY6zHG2rIG3m3rOZQcb3kW9hMliJvzy3LK+oTCh3vJ5F0UNCK61ictL0Tn/thwQvai0h2WcGriMgOA7ApUM0/G8qrzAuGmjfCoc0lnwFJ7f+CChzGQLQ6fgMGk/MwEcc5f5XGyUy+vDTJl/P41uB02ZNvwhc5OjwPbS5vx8oCWUv+EoOtQHGaPr8Ui+K12uNIWm1E+BTJZ6RlgAAE6nnwsqzfn0FRdhiblUyMOFe2Xvrs+lHc0PXG7mNAd5HSE7ifYK+kFb4gCjKy4AZk6uq2kNuBokALwmK66ikxiNUKFUvDdogSyd2To4XyeW4uxu36s30dyyfOKqY0cUwmut7tCmAREO46E4mEOACQL5s+f6geechxuF1+9GA23kru2yHhXfPyEiTRzcQUjlXNIDiOW8B2Ajc62p+ZDa0SoxgB8tnIsnxGQHVcNN67ZA0PFhOaht54iJKJLeJEn+dam3GLCAK1prkZDqG4mxnxwN0y1O1/2PQnia+rDlqUh2JpQGYZ5tF7RSgvB+M56bjBazUbOKZ2auoaHQ0XZcf6LKv8BGdCsTRxPAg6k3olRNo6+totJvtc62DgEg1lKThzoTkjC4pj2+6M2aKqQI3bxL8cE7EblBEwwh3OSQgeMLUfu1AKRuXS1e6w4XGhnpK8SfSdjZZCPHEo1Ngqp+M0vDK0KlhEb6xrOHuAKPgHFLziXRXDbePmKHCGb8MisqvTmbWmgE7F37efjNjtUg4e/HgfIKNlnbO0xe+3y25N6pWB9+kZyY3fEgTNy2xbGgusXmqADbbN0YT+Zf4=
+x-microsoft-antispam: BCL:0;ARA:14566002|15080799012|45011099003|12121999013|261223233016899003|15030799006|9400799043|6140399003|4140399003|39105399006|31061999003|20031999006|8060799015|8062599012|37102599003|6072599003|19110799012|102099032|10035399007|4302099013|440099028|3412199025|1602099012|40105399003|261005200801699003|11120399003|3430499035|261007181701699018;
+x-microsoft-antispam-message-info: =?utf-8?B?bjdiRngyUTlLN2h2QjFJdGNDVUsxTjV5am9jREkvSVU4VVhQUWJvTy9EYmdB?=
+ =?utf-8?B?cVBEbHZMd2ZyMitaejV0SVVNbFlrcmlKM1NnQ2FDOHRvQkRIOHZLT2lHMVMw?=
+ =?utf-8?B?bzE1SEVOQ2x3L3d4RnMxRW40VnNQL0dWaVhUUk9QZ0pJYjFIUlFPdzN3Z3NK?=
+ =?utf-8?B?TTV4ZXZrR0xDQTViTFB3MTN1UUVUUkRRelpQbnByUkhzZUExMVY2ZzVoeDF5?=
+ =?utf-8?B?YkIrRHNIOHBJSXkxYnpWRmhQcGl4ODZJNlpobUNZZlNhME1ObHU5c2Y2Unpi?=
+ =?utf-8?B?VW94M1hvWm9nOUxjd3RHc0JRcU5yMXhmNXh6ZjRYNW1rM3IwWGdUejRNOVlo?=
+ =?utf-8?B?RERrNWhzUCtLNXJhS3oySWlHY2VTSlRiNUhYaUEzRm54YnBEa016M1dZUlJ3?=
+ =?utf-8?B?bHJUZi9mNnZzanUzZ05zVWRHb1dXVGUvWjJYMitKbTZvcVFwUjNUVnZXQ3RL?=
+ =?utf-8?B?NDdtUW14VkhKVkVxUzhZM2dWWDFMOGp6U3I3VUVHUW5scFVFM29oREc5Y3pR?=
+ =?utf-8?B?c0ZzOFpNTS9sOW9iOUE1WWowWTJFbkJKWDdhY3hYNWs5a3M2cWkxc0IvakU1?=
+ =?utf-8?B?UE4zMm5hejU4Uk5QWm1KcHloUUdUeFk0a1FaQnVtNTRvZlJaYXY3RTNLTWdv?=
+ =?utf-8?B?VFZ0cDU1OUQ4YXBGZ0s4d2ZZbG44VzdEeDluNlc2aDJWbVFjMmNGcWVyZUph?=
+ =?utf-8?B?bjJlTUZObFZxT0daaEZHQkUvcGdMc0FBWUhrdk0rNW52YVczbytLcUlRSE9O?=
+ =?utf-8?B?cWcwOXQvYWNPQnpCSUNqWXpVUHNraDhBcEl3dUl4MUY1TTZHRnk0WjN5VWNV?=
+ =?utf-8?B?NUdiNFN4TmtFVllMdnFXbUpNc0IwSTUxQ3hvQ0UyVk9Rc3Jid3k5TURSQlRn?=
+ =?utf-8?B?dExaTXloWXYxN1hiZHVLa21qMnFqUjBKajdZNDZzRXF3L2pXYXBBeTEyaEwx?=
+ =?utf-8?B?NHUwVkJmTkIralR6eS85Q1lTMzZsam9PTWtEaDdrY3pUcHJobEFwaDFNR2lp?=
+ =?utf-8?B?cTYwRjFnS0t6dWpEUXRERm9VYUplTTJpS3lzTVBlbURkOVRJcEJHMlBpUGts?=
+ =?utf-8?B?NitNc0J4ODRPVm1LNEo4VUl6SmF4elh3T1daMjc0aCsyNTljUWhYYnowN241?=
+ =?utf-8?B?em5CblI5eFVnUzAzMWxybkxQTUVIQWU1U2NhRWhvRE94aVFnc2puZWJMcmMw?=
+ =?utf-8?B?cFVhS3J5dHBGcUk1bmpiYUlkcDNwaFhGTTkzbzcxaUtiTmRQZURnZU8yQlNl?=
+ =?utf-8?B?dFI1bExReWZwZ3JYUFBKd2V3ZHBnVXV0QTVRZUV6ZzdQc20xZnlPenV3dzBO?=
+ =?utf-8?B?RkJHK3F1enJCVXdpK1ZuVnpWbUFWSHV6Nk53RWxHcUN1Zk5TQlNJaUtldG1z?=
+ =?utf-8?B?NFhmaFQxNVQvS0ZVYWRkL002VWp6YTY3d0ZLZGp4T2Z0VldKR05JY1Rrdlow?=
+ =?utf-8?B?aWxTNTNrQzFYRk5NMS82YThaL0FsSzRKVGV4TXFMYzIzcXNKSlRCTldZcWd6?=
+ =?utf-8?B?R3NuaXAwUkFqWXU5VThBMEtYRjRtU3ArVXFLRHI5cW9Xa3JlcU0xTDVIK01j?=
+ =?utf-8?B?YjdicHRvK2NRYjhLdnF2OGVQb2NWMEI1SFBYTDdkNzRwdnJzVmdqU1NiRnhO?=
+ =?utf-8?B?K2NhSnl4a0RRMWxsVU9VTkg4SGc5TEE9PQ==?=
+x-ms-exchange-antispam-messagedata-chunkcount: 1
+x-ms-exchange-antispam-messagedata-0: =?utf-8?B?Q3hDcWhvcUdyUG1sYXQwT2VxNDk2bE9Bb0pRY3JhSDRVZXpoRldpc254WTNw?=
+ =?utf-8?B?SDVPWk45b2lGWHY5MEtxS0JiT09hNjFBdjdPWnBsSnU0dDU3aXZheENTUVIv?=
+ =?utf-8?B?ZXd1UEtsSDloTm1IeUgxWncyVGJZSUdhOG9rRE4ydE93dGhWVmZueFF2Y0h6?=
+ =?utf-8?B?YWd4bXF0Vm9PTmVsNndRb3BqM0lxNXVzRWpUSjVFSEV4N0pxWWNOOTliY3Vv?=
+ =?utf-8?B?Q09xVjhBQ3QxZk1xV0xVN3ZDblhZVUFLdCswYXh6MFlHdU9UcTdma25sMmVa?=
+ =?utf-8?B?RGJsMUhpWnF1WFVjOXNCaDIzcDlqSHdKSG40WjM4K2JBTVhHMVBua2QrN2p3?=
+ =?utf-8?B?ZkdJWTdrbFZDc1FyUjEweDkwbHVPaVAyNnNsYXp5SXBRRjYzVUpMbHhvM09V?=
+ =?utf-8?B?ZFo5bkVWSy8vTER2clNqOE9CS3oraGN5MjU0d3VQQzEwRDF6bXB2amsxUW9D?=
+ =?utf-8?B?M3NsMXY4QkNKSExTSUs4Z3ZjdE9YcHRVN2ZwUlBjbjV1ZTBINVZXWDlSNlY1?=
+ =?utf-8?B?bk81WTREc3lacEJCVUhCS3ROTDNVd0RCeEVmYkMwMkNMYUkyWlUwdFlUTCt1?=
+ =?utf-8?B?cHZLWXBiaWNUL09QSEJsYUhRYXdFMFdlSzRueXIrM1BnUk4rMm1acXV6VjdT?=
+ =?utf-8?B?N3doQTl5TDJnMjU4TkNZUDZpeGo3UXd5WGZaTmlvM1NnbWhqNmRYVlBBTVhD?=
+ =?utf-8?B?THZQYmc4ZlFSNlEvVWJ3Q3dWK1NLSUFjQ1h5Mkw3ZGZOdnNqWWNpTVV5b2I5?=
+ =?utf-8?B?NU9BZ2ZzRGhoUVlIM0JzazJFdFJqWnRhcVR2cFVyTjFLN2xQa1R5MmhwYUxB?=
+ =?utf-8?B?SFZXOU82Vmt5U2pHd0lnblpkTVdwZWw3akZlUTlPNE9KRDNnVGNRUGNoZkdR?=
+ =?utf-8?B?SHplV0kxaDZQRHhsajlHZkg2ekdjTlVFM3lzZVYxSXhNREI4TjE4WHQ5b0lT?=
+ =?utf-8?B?UE0rTGp3M0YwRmZwTExLRERXVVFTNDFQbG5zenE5di9ZSjhpUWpQSlMrZnh5?=
+ =?utf-8?B?QUg4VHFmRExQM3FQYVlaMW9FY0MxSzZZaTArVUN2TCtzb3N1Tld3SWtwb01s?=
+ =?utf-8?B?dEtNOFdQbXRnd2FJT043eTdoY1lteDNiV0hjcVp4R0J2citPNndVejBrNnpi?=
+ =?utf-8?B?YkFxWmV0T2ZOWDByMmRYcUk5Rnh0TkhCNnVJSGJDZ3BzQXp3TU1ONXNNN1U3?=
+ =?utf-8?B?MWpsWDlQK2IyZjMvdUdLNzBrdHgyOTI4SEQyS1NhUlJBSU9Kb1dPeTBLbGNF?=
+ =?utf-8?B?NCsxK2J3ekFFdTcxMjZoUy9jZlU3SGwxK3JUZ3RnOXZHTUYzdXhvR2xIc3hN?=
+ =?utf-8?B?eGl3U05kWGFxTkhQNk1zNTRWbTI1WUxiYjZwQVBRaDZsS2tOZ2ZxMHVDNExT?=
+ =?utf-8?B?SytpK05DeW1PR040NDVrVE1rdFUxazFOc0RWSWc5N25TUGZqbHhDU0Rqa2pC?=
+ =?utf-8?B?SEhXRU1PUU5nR29Yb3ZoVUkxTjNTRVJ1c3VmVVJYWHlZYWUzSUJsaUk2Z3R1?=
+ =?utf-8?B?SUx6ajRSaWtJS0IxbVd3YW8reWNVV3o4OENzZDY1SVk1WVZMbWsxejhaYWxG?=
+ =?utf-8?B?R2RtNnY4TllscGN1V2hBSERCNHdzOTZvU3BTTENnTGJkWFY5V3RiWGtVM1R0?=
+ =?utf-8?B?TjhPekd2bUgzNkFiWVFHbFhOcEhRUjFKM0d2NUI5RWkvRHFMQkhtQU1zSlV2?=
+ =?utf-8?B?d1hHbEVWelg4by9kTUprUHJlNWU5VWJxc2VmSFNHck8xeUpEcUljendrRC9t?=
+ =?utf-8?B?eklqZDYvMWM5UG5KMkErck5Vb3hIS09hUCtOUGNON3Fzd2J3MUw1c1hUbzNo?=
+ =?utf-8?B?S2NQWTN0em5WL281UjIyNWtlWWNVM1BKVUdhNmRiZC83djRxeHhaelJiZjZp?=
+ =?utf-8?Q?+od+/9C/eQRcr?=
+Content-Type: multipart/alternative;
+	boundary="_000_SJ2PR17MB713920DB40442FAF645E505EAF26ASJ2PR17MB7139namp_"
+MIME-Version: 1.0
+X-OriginatorOrg: outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: SJ2PR17MB7139.namprd17.prod.outlook.com
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-CrossTenant-Network-Message-Id: 0ba1b768-fd91-4d82-7167-08df61bafc81
+X-MS-Exchange-CrossTenant-originalarrivaltime: 24 Dec 2026 12:39:43.7822
+ (UTC)
+X-MS-Exchange-CrossTenant-fromentityheader: Hosted
+X-MS-Exchange-CrossTenant-id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-rms-persistedconsumerorg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: DS0PR17MB6680
+X-Original-Sender: jeramih5010101997@outlook.com
+X-Original-Authentication-Results: mx.google.com;       dkim=pass
+ header.i=@outlook.com header.s=selector1 header.b=kpN840A1;       arc=pass
+ (i=1);       spf=pass (google.com: domain of jeramih5010101997@outlook.com
+ designates 2a01:111:f403:d116::2 as permitted sender) smtp.mailfrom=jeramih5010101997@outlook.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=outlook.com
+Precedence: list
+Mailing-list: list gol@shcdhg.com; contact gol+owners@shcdhg.com
+List-ID: <gol.shcdhg.com>
+X-Spam-Checked-In-Group: support@shcdhg.com
+X-Google-Group-Id: 950548714191
+List-Post: <https://groups.google.com/a/shcdhg.com/group/gol/post>, <mailto:gol@shcdhg.com>
+List-Help: <https://knowledge.workspace.google.com/admin/groups/get-started-managing-groups-for-an-organization>,
+ <mailto:gol+help@shcdhg.com>
+List-Archive: <https://groups.google.com/a/shcdhg.com/group/gol/>
+List-Subscribe: <https://groups.google.com/a/shcdhg.com/group/support/subscribe>,
+ <mailto:support+subscribe@shcdhg.com>
+List-Unsubscribe: <mailto:googlegroups-manage+950548714191+unsubscribe@googlegroups.com>,
+ <https://groups.google.com/a/shcdhg.com/group/gol/subscribe>
+Reply-To: brennahdasia08121998@outlook.com
+
+--_000_SJ2PR17MB713920DB40442FAF645E505EAF26ASJ2PR17MB7139namp_
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+HEALTH INSURANCE OPTIONS
+Need Health Insurance? See If You May Be Eligible
+
+Discover essential health benefits and potential savings through Marketplac=
+e health plans.
+
+YOUR HEALTHCARE COVERAGE
+AFFORDABLE PLAN OPTIONS
+Learn About Your 2026 Options<https://www.shcdhg.com/health-inc.TGDH44aALbc=
+AfuK-gola/>
+Explore Affordable Care Act health plan options in your area and see if you=
+ may be eligible for savings based on your income and household size.
+=E2=9C=93 Explore Essential Health Benefits coverage
+=E2=9C=93 Connect with a licensed insurance agent
+If you have had a recent life change - such as losing coverage, moving, get=
+ting married, or having a baby - you may be eligible to enroll in or change=
+ Marketplace coverage
+Check available health insurance options.
+EXPLORE MY OPTIONS =E2=86=92 <https://www.shcdhg.com/health-inc.TGDH44aALbc=
+AfuK-gola/>
+*Eligibility for Affordable Care Act (ACA) Advance Premium Tax Credit (APTC=
+) and cost-sharing reductions is based on annual federal income thresholds,=
+ household size, and plan availability within the applicable service area. =
+If enhanced tax subsidies enacted under the American Rescue Plan Act (ARPA)=
+ and Inflation Reduction Act (IRA) are unavailable, premium tax credit amou=
+nts may be reduced. For plan year 2026, eligible enrollees may have access =
+to ACA coverage at or below $50 =E2=80=8B=E2=80=8Bafter the APTC is applied=
+, subject to federal eligibility determinations. Premium rates, plan availa=
+bility, and subsidy amounts vary by state and marketplace. Final eligibilit=
+y and premium obligations are determined by the Health Insurance Marketplac=
+e under Internal Revenue Code =C2=A736B and applicable federal regulations.=
+ "Plan Year 2026 Marketplace Plans and Prices Fact Sheet." CMS.gov, October=
+ 28, 2025. =E2=80=8Bhttps://www.cms.gov/newsroom/fact-sheets/plan-year-2026=
+-marketplace-plans-prices-fact-sheet=E2=80=8B<https://www.shcdhg.com/health=
+-inc.TGDH44aALbcAfuK-gola/>
+
+
+**
+
+
+=E2=80=8BThis is a solicitation for insurance. Healthcare.com is a non-gove=
+rnment website of HealthCare.com Insurance Services, LLC, a health insuranc=
+e agency that presents health plans, which may include Affordable Care Act =
+(ACA) plans, and private insurance plans, including short-term medical insu=
+rance or indemnity insurance based on the consumer's selection. Qualified A=
+CA plans must meet or exceed the essential benefit requirements of the Affo=
+rdable Care Act; non-ACA plans are not required to provide all of the essen=
+tial benefit requirements contained in the Affordable Care Act. Pre-existin=
+g condition provisions, benefit availability, limitations and exclusions va=
+ry by plan type and state. You should review all plan details and product b=
+rochures before purchase. To qualify for ACA health insurance coverage outs=
+ide of the open enrollment period, you must meet special enrollment require=
+ments=E2=80=8B=E2=80=8B.
+
+
+
+3401 N. Miami Avenue, Unit 205, Miami, FL 33127
+
+This is an advertisement.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+To unsubscribe from this group and stop receiving emails from it, send an e=
+mail to gol+unsubscribe@shcdhg.com.
+
+--_000_SJ2PR17MB713920DB40442FAF645E505EAF26ASJ2PR17MB7139namp_
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+<style type=3D"text/css" style=3D"display:none;"> P {margin-top:0;margin-bo=
+ttom:0;} </style>
+</head>
+<body dir=3D"ltr">
+<div class=3D"elementToProof" style=3D"background-color: rgb(255, 255, 255)=
+; margin: 0px auto; border-width: 1px; border-style: solid; border-color: r=
+gb(220, 225, 231); border-radius: 8px; width: 100%; max-width: 500px;">
+<div class=3D"elementToProof" style=3D"background-color: rgb(32, 59, 96); m=
+argin: 0px; padding: 30px 28px;">
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 15p=
+x; margin: 0px 0px 8px; font-family: Arial, Helvetica, sans-serif; font-siz=
+e: 10px; color: rgb(230, 200, 120);">
+<span style=3D"letter-spacing: 1.7px;"><b>HEALTH INSURANCE OPTIONS </b></sp=
+an></div>
+<h1 class=3D"elementToProof" style=3D"text-align: center; line-height: 35px=
+; margin: 0px 0px 9px; font-family: Arial, Helvetica, sans-serif; font-size=
+: 29px; font-weight: 900; color: rgb(255, 255, 255);">
+Need Health Insurance? See If You May Be Eligible </h1>
+<p class=3D"elementToProof" style=3D"text-align: center; line-height: 21px;=
+ margin: 0px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; c=
+olor: rgb(226, 233, 241);">
+Discover essential health benefits and potential savings through Marketplac=
+e health plans.
+</p>
+</div>
+<div class=3D"elementToProof" style=3D"margin: 0px; padding: 25px 27px 20px=
+;">
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 15p=
+x; margin: 0px; letter-spacing: 1.4px; font-family: Arial, Helvetica, sans-=
+serif; font-size: 10px; font-weight: bold; color: rgb(112, 122, 135);">
+<span style=3D"letter-spacing: 1.4px;">YOUR HEALTHCARE COVERAGE </span></di=
+v>
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 44p=
+x; margin: 3px 0px; font-family: Arial, Helvetica, sans-serif; font-size: 3=
+0px; color: rgb(197, 150, 50);">
+<span style=3D"font-weight: 900;">AFFORDABLE PLAN OPTIONS </span></div>
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 24p=
+x; margin: 0px; font-family: Arial, Helvetica, sans-serif; font-size: 18px;=
+ font-weight: 800; color: rgb(32, 59, 96);">
+<span style=3D"color: rgb(0, 0, 0);"><a href=3D"https://www.shcdhg.com/heal=
+th-inc.TGDH44aALbcAfuK-gola/" title=3D"https://www.shcdhg.com/health-inc.TG=
+DH44aALbcAfuK-gola/" style=3D"color: rgb(0, 0, 0);">Learn About Your 2026 O=
+ptions</a></span>
+</div>
+</div>
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 20p=
+x; margin: 0px; padding-right: 34px; padding-bottom: 22px; padding-left: 34=
+px; font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: rgb(=
+98, 111, 124);">
+Explore Affordable Care Act health plan options in your area and see if you=
+ may be eligible for savings based on your income and household size.
+</div>
+<div class=3D"elementToProof" style=3D"background-color: rgb(244, 246, 249)=
+; margin: 0px 27px 23px; padding: 7px 17px; border-width: 1px; border-style=
+: solid; border-color: rgb(223, 228, 234); border-radius: 7px;">
+<div class=3D"elementToProof" style=3D"line-height: 19px; margin: 0px; padd=
+ing: 10px 2px; border-bottom: 1px solid rgb(224, 229, 234); font-family: Ar=
+ial, Helvetica, sans-serif; font-size: 13px;">
+<span style=3D"color: rgb(197, 150, 50); font-weight: 900;">=E2=9C=93</span=
+><span style=3D"color: rgb(82, 97, 112);"> Explore Essential Health Benefit=
+s coverage
+</span></div>
+<div class=3D"elementToProof" style=3D"line-height: 19px; margin: 0px; padd=
+ing: 10px 2px; font-family: Arial, Helvetica, sans-serif; font-size: 13px;"=
+>
+<span style=3D"color: rgb(197, 150, 50); font-weight: 900;">=E2=9C=93</span=
+><span style=3D"color: rgb(82, 97, 112);"> Connect with a licensed insuranc=
+e agent
+</span></div>
+</div>
+<div class=3D"elementToProof" style=3D"background-color: rgb(255, 247, 229)=
+; margin: 0px 27px 28px; padding: 20px; border-width: 1px; border-style: so=
+lid; border-color: rgb(236, 223, 186); border-radius: 8px;">
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 24p=
+x; margin: 0px 0px 6px; font-family: Arial, Helvetica, sans-serif; font-siz=
+e: 14px; color: rgb(32, 59, 96);">
+<span style=3D"font-weight: 900;">If you have had a recent life change - su=
+ch as losing coverage, moving, getting married, or having a baby - you may =
+be eligible to enroll in or change Marketplace coverage
+</span></div>
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 19p=
+x; margin: 0px 0px 14px; font-family: Arial, Helvetica, sans-serif; font-si=
+ze: 12.5px; color: rgb(105, 116, 130);">
+Check available health insurance options. </div>
+<div class=3D"elementToProof" style=3D"text-align: center; font-family: Ari=
+al, Helvetica, sans-serif;">
+<span class=3D"spanWithBackgroundColor" style=3D"font-size: 15px; color: rg=
+b(255, 255, 255); background-color: rgb(197, 150, 50); line-height: 20px; f=
+ont-weight: 900;"><a href=3D"https://www.shcdhg.com/health-inc.TGDH44aALbcA=
+fuK-gola/" data-id__1a2a809b536=3D"true" style=3D"color: rgb(255, 255, 255)=
+; text-decoration: none; display: inline-block; margin: 0px; padding: 13px =
+34px; background-color: rgb(197, 150, 50); border-radius: 5px;">EXPLORE
+ MY OPTIONS =E2=86=92 </a></span><span style=3D"font-size: 12pt; color: rgb=
+(0, 0, 0);"></span></div>
+</div>
+<div class=3D"elementToProof" style=3D"margin: 0px; padding: 18px 25px;">
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 15p=
+x; font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: rgb(1=
+45, 145, 145);">
+*Eligibility for Affordable Care Act (ACA) Advance Premium Tax Credit (APTC=
+) and cost-sharing reductions is based on annual federal income thresholds,=
+ household size, and plan availability within the applicable service area. =
+If enhanced tax subsidies enacted
+ under the American Rescue Plan Act (ARPA) and Inflation Reduction Act (IRA=
+) are unavailable, premium tax credit amounts may be reduced. For plan year=
+ 2026, eligible enrollees may have access to ACA coverage at or below $50 =
+=E2=80=8B=E2=80=8Bafter the APTC is applied, subject
+ to federal eligibility determinations. Premium rates, plan availability, a=
+nd subsidy amounts vary by state and marketplace. Final eligibility and pre=
+mium obligations are determined by the Health Insurance Marketplace under I=
+nternal Revenue Code =C2=A736B and applicable
+ federal regulations. &quot;Plan Year 2026 Marketplace Plans and Prices Fac=
+t Sheet.&quot; CMS.gov, October 28, 2025.<a href=3D"https://www.shcdhg.com/=
+health-inc.TGDH44aALbcAfuK-gola/" target=3D"_blank" data-id__1a2a809b536=3D=
+"true" style=3D"color: rgb(145, 145, 145); margin: 0px;">
+ =E2=80=8Bhttps://www.cms.gov/newsroom/fact-sheets/plan-year-2026-marketpla=
+ce-plans-prices-fact-sheet=E2=80=8B</a></div>
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 15p=
+x; font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: rgb(1=
+45, 145, 145);">
+<br>
+</div>
+<p class=3D"elementToProof" style=3D"text-align: center; line-height: 15px;=
+ margin: 0px; font-family: Arial, Helvetica, sans-serif;">
+<span style=3D"font-size: 10px; color: rgb(145, 145, 145);">**</span></p>
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 15p=
+x; font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: rgb(1=
+45, 145, 145);">
+<br>
+</div>
+<p class=3D"elementToProof" style=3D"text-align: center; line-height: 15px;=
+ margin: 0px; font-family: Arial, Helvetica, sans-serif;">
+<span style=3D"font-size: 10px; color: rgb(145, 145, 145);">=E2=80=8BThis i=
+s a solicitation for insurance. Healthcare.com is a non-government website =
+of HealthCare.com Insurance Services, LLC, a health insurance agency that p=
+resents health plans, which may include Affordable
+ Care Act (ACA) plans, and private insurance plans, including short-term me=
+dical insurance or indemnity insurance based on the consumer's selection. Q=
+ualified ACA plans must meet or exceed the essential benefit requirements o=
+f the Affordable Care Act; non-ACA
+ plans are not required to provide all of the essential benefit requirement=
+s contained in the Affordable Care Act. Pre-existing condition provisions, =
+benefit availability, limitations and exclusions vary by plan type and stat=
+e. You should review all plan details
+ and product brochures before purchase. To qualify for ACA health insurance=
+ coverage outside of the open enrollment period, you must meet special enro=
+llment requirements=E2=80=8B=E2=80=8B.</span></p>
+<div class=3D"elementToProof" style=3D"text-align: center; line-height: 15p=
+x; font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: rgb(1=
+45, 145, 145);">
+<br>
+<br>
+</div>
+<p class=3D"elementToProof" style=3D"text-align: center; line-height: 15px;=
+ margin: 0px; font-family: Arial, Helvetica, sans-serif; font-size: 10px; c=
+olor: rgb(145, 145, 145);">
+<br>
+3401 N. Miami Avenue, Unit 205, Miami, FL 33127 <br>
+<br>
+This is an advertisement. </p>
+</div>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+<div class=3D"elementToProof" style=3D"font-family: Aptos, Aptos_EmbeddedFo=
+nt, Aptos_MSFontService, Calibri, Helvetica, sans-serif; font-size: 12pt; c=
+olor: rgb(0, 0, 0);">
+<br>
+</div>
+</body>
+</html>
+
+<p></p>
+
+To unsubscribe from this group and stop receiving emails from it, send an e=
+mail to <a href=3D"mailto:gol+unsubscribe@shcdhg.com">gol+unsubscribe@shcdh=
+g.com</a>.<br />
+
+--_000_SJ2PR17MB713920DB40442FAF645E505EAF26ASJ2PR17MB7139namp_--
