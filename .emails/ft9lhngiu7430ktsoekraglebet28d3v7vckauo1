@@ -1,0 +1,2116 @@
+Return-Path: <amz-zingerpie@serverbox.com>
+Received: from serverbox.com ([185.212.251.140])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id ft9lhngiu7430ktsoekraglebet28d3v7vckauo1
+ for zingerpie@kfcreview.com;
+ Tue, 22 Dec 2026 20:45:16 +0000 (UTC)
+Received-SPF: softfail (spfCheck: transitioning domain of serverbox.com does not designate 185.212.251.140 as permitted sender) client-ip=185.212.251.140; envelope-from=amz-zingerpie@serverbox.com; helo=serverbox.com;
+Authentication-Results: amazonses.com;
+ spf=softfail (spfCheck: transitioning domain of serverbox.com does not designate 185.212.251.140 as permitted sender) client-ip=185.212.251.140; envelope-from=amz-zingerpie@serverbox.com; helo=serverbox.com;
+ dmarc=none header.from=serverbox.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFFTUN4UVpUWHZwTnN2KzNHbE5ESGFUV1JmVTVqRG9xVCtzdDYyanVUbVRWYzNxK0Nad1d0YStnMXQxUWx5RkJ6UUpyazlkMFFUTzVJeWwvekxNUGw2YXJRRFlWSmxLSkovQkdCOER0MkZGcmhYUnZMdzgrNW9KVVFoOG1kaHZwUm44UE9NMEZ5N1F1TGYvMVdsZXlFemkyK3BPd1FyT0hCTng0bkRVVTQyWm94MEplQ24yVDJiSGpoU3RHNWVjTkNiNTBJNWZBKzR3UTN6NEc1UkloUE5VaExQT3M3Uk51SnA5eW5ieUZNOEVidUUyNFY2UkdaYUY4aExWVCtxSDdlMmdsemFZNVhpb1lZZkZGUHJuUnA0eWdGZTRrOVllbzZuVFpRNFM3RkZpSzNhc0VNdHdVb3lRYXVDTjI2dXhoUlk9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=p5u+P1mGFoRfbO7z4jrBVLtdVclI2hYsAMj+/qUAJXJdXE7NLJ8HdXbIXiKp8qZDSxaizEnygMBEnz1e6qprUfHfILW8yapTU7QfwGdwQkv8iDRspDSjo7ef4P/60OUUjo8pTINGtBjb+53eXmfDmg3k05q1KPYJ1FMCmBCJvxM=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1797972317; v=1; bh=IgXJ8EKVz0Tzmq3LsQ1MgzMKHtzbfM7iaazcxelRNEo=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+From: "Amazon.com" <amz-zingerpie@serverbox.com>
+To: zingerpie@kfcreview.com
+Subject: Approval required for your Amazon.com order
+Date: 22 Dec 2026 22:45:14 +0200
+Message-ID: <20261222224514.72B2F2759F501A59@serverbox.com>
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	boundary="----=_NextPart_000_0012_DB7EC00D.9A9296A0"
+
+
+------=_NextPart_000_0012_DB7EC00D.9A9296A0
+Content-Type: text/html;
+	charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<HTML><HEAD>
+<META name=3DGENERATOR content=3D"MSHTML 11.00.10570.1001"></HEAD>
+<BODY><DIV lang=3Den class=3Dyiv0416981287body style=3D'FONT-SIZE: 12px; FO=
+NT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WHITE-SPACE: normal; W=
+ORD-SPACING: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(0,0,0)=
+; PADDING-BOTTOM: 0px; FONT-STYLE: normal; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; ORPHANS: 2; WIDOWS: 2; MARGIN: 0px; LETTER-SPACIN=
+G: normal; PADDING-RIGHT: 0px; BACKGROUND-COLOR: rgb(255,255,255); TEXT-IND=
+ENT: 0px; font-variant-ligatures: normal; font-variant-caps: normal; -webki=
+t-text-stroke-width: 0px; text-decoration-thickness: initial; text-decorati=
+on-style: initial; text-decoration-color: initial'>
+<DIV class=3D"yiv0416981287rootContent yiv0416981287moduleId-rexBrandIdenti=
+tyWithBanner" style=3D'MAX-WIDTH: 600px; BORDER-TOP: 0px; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BACKGROUND: rgb(255,255,255); PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 600px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadd=
+ing=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TABLE class=3Dyiv0416981287amazon-logo style=3D'FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; WIDTH: 600px; BORDER-COLLAPSE: collapse; COLOR=
+: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px; BACKGROUND-COLOR: rgb=
+(255,255,255)' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" bgColor=3D#ff=
+ffff border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287amazon-logo-stroke style=3D'FONT-SIZE: 1px; FONT-F=
+AMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse;=
+ COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; MIN-HEIGHT: 1px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 1px; =
+PADDING-RIGHT: 0px; BACKGROUND-COLOR: rgb(213,217,217)' height=3D1 colSpan=
+=3D2></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3D"yiv0416981287full yiv0416981287zeroborder yiv0416981287content=
+" style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-CO=
+LLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0=
+px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px=
+ !important'><A style=3D'TEXT-DECORATION: none; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; COLOR: rgb(0,113,133); OUTLINE-WIDTH: 0px; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; OUTLINE-COLOR: invert; PADDING-RIGHT: 0px=
+' href=3D"https://www.amazon.com/gp/r.html?C=3D21QP54G7C2LL2&amp;K=3D3F0RAU=
+4AILVLZ&amp;M=3Durn:rtn:msg:20261128133422d258a9e007dc4a6c9e426a29e750p0na&=
+amp;R=3D1NHY0RY4FBFTE&amp;T=3DC&amp;U=3Dhttps%3A%2F%2Fwww.amazon.com%2Fref%=
+3Dpe_164343810_1266575110_TNL_00_00_IMG_00_nav_logo&amp;H=3DFQNCJATNCBSRGGU=
+ZFM0ECRVNB2SA&amp;ref_=3Dpe_164343810_1266575110_TNL_00_00_IMG_00_nav_logo"=
+ rel=3Dnoreferrer target=3D_blank><img class=3D"yiv0416981287light-img" sty=
+le=3D"TEXT-DECORATION: none; BORDER-TOP: 0px; HEIGHT: auto; FONT-FAMILY: Em=
+ber, &quot;Amazon Ember&quot;, Arial, sans-serif; BORDER-RIGHT: 0px; BORDER=
+-BOTTOM: 0px; OUTLINE-WIDTH: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OU=
+TLINE-STYLE: none; PADDING-LEFT: 0px; MIN-HEIGHT: 36px; BORDER-SPACING: 0px=
+; BORDER-LEFT: 0px; MARGIN: 0px; DISPLAY: block; OUTLINE-COLOR: invert; LIN=
+E-HEIGHT: 0px; PADDING-RIGHT: 0px; MAX-HEIGHT: 36px; BACKGROUND-COLOR: rgb(=
+255,255,255)" alt=3D"Amazon logo" src=3D"cid:amazonlogous.bg255255255.png" =
+height=3D"36"></A></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: =
+518px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px=
+; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PA=
+DDING-RIGHT: 0px' align=3Dright>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 10px; PADDING-TOP=
+: 10px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT:=
+ 12px'><STRONG style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-ser=
+if; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACIN=
+G: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'></STRONG></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 10px; PADDING-TOP=
+: 10px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT:=
+ 12px'><STRONG style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-ser=
+if; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACIN=
+G: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'></STRONG></TD></TR></TBODY></TABLE=
+></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287amazon-logo-stroke style=3D'FONT-SIZE: 1px; FONT-F=
+AMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse;=
+ COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; MIN-HEIGHT: 1px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 1px; =
+PADDING-RIGHT: 0px; BACKGROUND-COLOR: rgb(213,217,217)' height=3D1 colSpan=
+=3D2></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></DIV>
+<DIV class=3D"yiv0416981287rootContent yiv0416981287moduleId-informational"=
+ style=3D'MAX-WIDTH: 600px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans=
+-serif; BACKGROUND: rgb(255,255,255); PADDING-BOTTOM: 0px; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: =
+0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 600px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadd=
+ing=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 4px; PADDING-LEFT: 8px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px'>
+<DIV class=3Dyiv0416981287rio-card-text style=3D'MAX-WIDTH: 584px; BORDER-T=
+OP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BACKGROUND:=
+ rgb(255,255,255); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px=
+; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px; border-radius:=
+ 4px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 584px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px; border-radius: 4px' cell=
+Spacing=3D0 cellPadding=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 4px; PADDING-LEFT: 8px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px'>
+<DIV style=3D'MAX-WIDTH: 568px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING=
+-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 568px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadding=3D0 align=3Dcenter border=
+=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<DIV class=3D"yiv0416981287mj-column-per-100 yiv0416981287mj-outlook-group-=
+fix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 100%; BORDER-TOP: 0px; FONT-FAMILY=
+: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; VERTICAL-ALIGN: t=
+op; PADDING-BOTTOM: 0px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-bloc=
+k; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; VERTICA=
+L-ALIGN: top; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTT=
+OM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'FONT-SIZE: 15px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; TEXT-AL=
+IGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN=
+: 0px; LINE-HEIGHT: 1; PADDING-RIGHT: 0px'>
+<H2 class=3D"yiv0416981287rio-header yiv0416981287rio-header-1007" style=3D=
+'FONT-SIZE: 22px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; FO=
+NT-WEIGHT: 700; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 28px; P=
+ADDING-RIGHT: 0px'>Action needed: keep or cancel item(s) in your order</H2>=
+</DIV></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></DIV></TD></TR><=
+/TBODY></TABLE></DIV>
+<TABLE class=3Dyiv0416981287rio-table-grid-table style=3D'FONT-SIZE: 0px; F=
+ONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 0; =
+PADDING-RIGHT: 0px' width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287 style=3D'FONT-FAMILY: Ember, "Amazon Ember", Aria=
+l, sans-serif; WIDTH: 568px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17=
+); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING=
+: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' vAlign=3Dtop width=3D"100%">
+<DIV style=3D'FONT-SIZE: 15px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 400; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 20px; PADDING-RIGHT: 0px'><SPAN cl=
+ass=3D"yiv0416981287rio-text yiv0416981287rio-text-2506" style=3D'FONT-FAMI=
+LY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-=
+TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGH=
+T: 0px'>
+<P style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; FONT-WEI=
+GHT: 400; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADD=
+ING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: block; PADDING-RI=
+GHT: 0px'>We're encountering a delay in delivering your order. We'll make e=
+very effort to get the delayed items to you as soon as possible. please con=
+firm below, If you still want these items or not. We apologize for the dela=
+y.</P></SPAN></DIV></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></DI=
+V></TD></TR></TBODY></TABLE></DIV>
+<DIV class=3D"yiv0416981287rootContent yiv0416981287moduleId-stepTracker" s=
+tyle=3D'MAX-WIDTH: 600px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-s=
+erif; BACKGROUND: rgb(255,255,255); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; =
+PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0p=
+x'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 600px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadd=
+ing=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 4px; PADDING-LEFT: 8px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px'>
+<DIV class=3Dyiv0416981287rio-card style=3D'MAX-WIDTH: 584px; BORDER-TOP: 0=
+px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BACKGROUND: rgb(=
+255,255,255); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px; border-radius: 4px'=
+>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 584px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px; border-radius: 4px' cell=
+Spacing=3D0 cellPadding=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 4px; PADDING-LEFT: 8px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px'>
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 568=
+px; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium no=
+ne; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIG=
+HT: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddi=
+ng=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' vAlign=3Dtop width=3D"25%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 142=
+px; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium no=
+ne; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIG=
+HT: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddi=
+ng=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 18px; BORDER-SPACING: 0px; MARGIN: 0px=
+; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 142=
+px; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium no=
+ne; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIG=
+HT: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddi=
+ng=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D"50%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 62p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D4></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18>
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 18p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D18 border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D18 align=3Dcenter>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; BACKGROUND: rgb(17,150,171); PADDING-BOTTOM: 0px; PADDING-TOP: 0=
+px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 17px;=
+ PADDING-RIGHT: 0px; border-radius: 18px'><img style=3D"TEXT-DECORATION: no=
+ne; BORDER-TOP: 0px; HEIGHT: auto; FONT-FAMILY: Ember, &quot;Amazon Ember&q=
+uot;, Arial, sans-serif; BORDER-RIGHT: 0px; WIDTH: 18px; BORDER-BOTTOM: 0px=
+; OUTLINE-WIDTH: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE:=
+ none; PADDING-LEFT: 0px; MIN-HEIGHT: 18px; BORDER-SPACING: 0px; BORDER-LEF=
+T: 0px; MARGIN: 0px; DISPLAY: block; OUTLINE-COLOR: invert; LINE-HEIGHT: 15=
+px; PADDING-RIGHT: 0px" alt=3D"Completed" src=3D"cid:steptracker-checkmark.=
+cb552848383.png" width=3D"19" height=3D"19"></DIV></TD></TR></TBODY></TABLE=
+></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D"50%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 62p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BACKGRO=
+UND: rgb(17,150,171); BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px' height=3D4>
+<DIV style=3D'BORDER-LEFT-WIDTH: 0px; BORDER-TOP: 0px; FONT-FAMILY: Ember, =
+"Amazon Ember", Arial, sans-serif; BORDER-RIGHT-WIDTH: 0px; WIDTH: 62px; BA=
+CKGROUND: rgb(17,150,171); BORDER-BOTTOM: rgb(17,150,171) 4px solid; PADDIN=
+G-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px; border-radius: 0px 2px 2px =
+0px'></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></T=
+R>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D5></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px'>
+<DIV style=3D'FONT-SIZE: 15px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 700; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: center; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORD=
+ER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 21px; PADDING-RIGHT: 0px'><SPAN =
+class=3D"yiv0416981287rio-text yiv0416981287rio-text-2537" style=3D'FONT-FA=
+MILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDIN=
+G-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RI=
+GHT: 0px'>Ordered</SPAN></DIV></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' vAlign=3Dtop width=3D"25%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 142=
+px; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium no=
+ne; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIG=
+HT: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddi=
+ng=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 18px; BORDER-SPACING: 0px; MARGIN: 0px=
+; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 142=
+px; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium no=
+ne; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIG=
+HT: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddi=
+ng=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D"50%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 62p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BACKGRO=
+UND: rgb(233,231,231); BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PAD=
+DING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px;=
+ MARGIN: 0px; PADDING-RIGHT: 0px' height=3D4>
+<DIV style=3D'BORDER-LEFT-WIDTH: 0px; BORDER-TOP: 0px; FONT-FAMILY: Ember, =
+"Amazon Ember", Arial, sans-serif; BORDER-RIGHT-WIDTH: 0px; WIDTH: 62px; BA=
+CKGROUND: rgb(233,231,231); BORDER-BOTTOM: rgb(233,231,231) 4px solid; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 0px; BORD=
+ER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18>
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 18p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D18 border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D18 align=3Dcenter>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; BACKGROUND: rgb(233,231,231); PADDING-BOTTOM: 0px; PADDING-TOP: =
+0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 17px=
+; PADDING-RIGHT: 0px; border-radius: 18px'><img style=3D"TEXT-DECORATION: n=
+one; BORDER-TOP: 0px; HEIGHT: auto; FONT-FAMILY: Ember, &quot;Amazon Ember&=
+quot;, Arial, sans-serif; BORDER-RIGHT: 0px; WIDTH: 18px; BORDER-BOTTOM: 0p=
+x; OUTLINE-WIDTH: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE=
+: none; PADDING-LEFT: 0px; MIN-HEIGHT: 18px; BORDER-SPACING: 0px; BORDER-LE=
+FT: 0px; MARGIN: 0px; DISPLAY: block; OUTLINE-COLOR: invert; LINE-HEIGHT: 1=
+5px; PADDING-RIGHT: 0px" alt=3D"Pending" src=3D"cid:pixel.gif" width=3D"19"=
+ height=3D"19"></DIV></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D"50%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 62p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BACKGRO=
+UND: rgb(233,231,231); BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PAD=
+DING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px;=
+ MARGIN: 0px; PADDING-RIGHT: 0px' height=3D4>
+<DIV style=3D'BORDER-LEFT-WIDTH: 0px; BORDER-TOP: 0px; FONT-FAMILY: Ember, =
+"Amazon Ember", Arial, sans-serif; BORDER-RIGHT-WIDTH: 0px; WIDTH: 62px; BA=
+CKGROUND: rgb(233,231,231); BORDER-BOTTOM: rgb(233,231,231) 4px solid; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 0px; BORD=
+ER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></T=
+R>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D5></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px'>
+<DIV style=3D'FONT-SIZE: 15px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 400; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: center; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORD=
+ER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 21px; PADDING-RIGHT: 0px'><SPAN =
+class=3D"yiv0416981287rio-text yiv0416981287rio-text-2541" style=3D'FONT-FA=
+MILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDIN=
+G-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RI=
+GHT: 0px'>Shipped</SPAN></DIV></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' vAlign=3Dtop width=3D"25%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 142=
+px; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium no=
+ne; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIG=
+HT: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddi=
+ng=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 18px; BORDER-SPACING: 0px; MARGIN: 0px=
+; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 142=
+px; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium no=
+ne; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIG=
+HT: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddi=
+ng=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D"50%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 62p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BACKGRO=
+UND: rgb(233,231,231); BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PAD=
+DING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px;=
+ MARGIN: 0px; PADDING-RIGHT: 0px' height=3D4>
+<DIV style=3D'BORDER-LEFT-WIDTH: 0px; BORDER-TOP: 0px; FONT-FAMILY: Ember, =
+"Amazon Ember", Arial, sans-serif; BORDER-RIGHT-WIDTH: 0px; WIDTH: 62px; BA=
+CKGROUND: rgb(233,231,231); BORDER-BOTTOM: rgb(233,231,231) 4px solid; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 0px; BORD=
+ER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18>
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 18p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D18 border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D18 align=3Dcenter>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; BACKGROUND: rgb(233,231,231); PADDING-BOTTOM: 0px; PADDING-TOP: =
+0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 17px=
+; PADDING-RIGHT: 0px; border-radius: 18px'><img style=3D"TEXT-DECORATION: n=
+one; BORDER-TOP: 0px; HEIGHT: auto; FONT-FAMILY: Ember, &quot;Amazon Ember&=
+quot;, Arial, sans-serif; BORDER-RIGHT: 0px; WIDTH: 18px; BORDER-BOTTOM: 0p=
+x; OUTLINE-WIDTH: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE=
+: none; PADDING-LEFT: 0px; MIN-HEIGHT: 18px; BORDER-SPACING: 0px; BORDER-LE=
+FT: 0px; MARGIN: 0px; DISPLAY: block; OUTLINE-COLOR: invert; LINE-HEIGHT: 1=
+5px; PADDING-RIGHT: 0px" alt=3D"Pending" src=3D"cid:pixel.gif" width=3D"19"=
+ height=3D"19"></DIV></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D"50%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 62p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BACKGRO=
+UND: rgb(233,231,231); BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PAD=
+DING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px;=
+ MARGIN: 0px; PADDING-RIGHT: 0px' height=3D4>
+<DIV style=3D'BORDER-LEFT-WIDTH: 0px; BORDER-TOP: 0px; FONT-FAMILY: Ember, =
+"Amazon Ember", Arial, sans-serif; BORDER-RIGHT-WIDTH: 0px; WIDTH: 62px; BA=
+CKGROUND: rgb(233,231,231); BORDER-BOTTOM: rgb(233,231,231) 4px solid; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 0px; BORD=
+ER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></T=
+R>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D5></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px'>
+<DIV style=3D'FONT-SIZE: 15px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 400; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: center; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORD=
+ER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 21px; PADDING-RIGHT: 0px'><SPAN =
+class=3D"yiv0416981287rio-text yiv0416981287rio-text-2544" style=3D'FONT-FA=
+MILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDIN=
+G-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RI=
+GHT: 0px'>Out for delivery</SPAN></DIV></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' vAlign=3Dtop width=3D"25%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 142=
+px; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium no=
+ne; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIG=
+HT: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddi=
+ng=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 18px; BORDER-SPACING: 0px; MARGIN: 0px=
+; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 142=
+px; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium no=
+ne; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT:=
+ 0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIG=
+HT: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddi=
+ng=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D"50%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 62p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BACKGRO=
+UND: rgb(233,231,231); BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PAD=
+DING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px;=
+ MARGIN: 0px; PADDING-RIGHT: 0px' height=3D4>
+<DIV style=3D'BORDER-LEFT-WIDTH: 0px; BORDER-TOP: 0px; FONT-FAMILY: Ember, =
+"Amazon Ember", Arial, sans-serif; BORDER-RIGHT-WIDTH: 0px; WIDTH: 62px; BA=
+CKGROUND: rgb(233,231,231); BORDER-BOTTOM: rgb(233,231,231) 4px solid; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HEIGHT: 0px; BORD=
+ER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18>
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 18p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D18 border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D18 align=3Dcenter>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; BACKGROUND: rgb(233,231,231); PADDING-BOTTOM: 0px; PADDING-TOP: =
+0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 17px=
+; PADDING-RIGHT: 0px; border-radius: 18px'><img style=3D"TEXT-DECORATION: n=
+one; BORDER-TOP: 0px; HEIGHT: auto; FONT-FAMILY: Ember, &quot;Amazon Ember&=
+quot;, Arial, sans-serif; BORDER-RIGHT: 0px; WIDTH: 18px; BORDER-BOTTOM: 0p=
+x; OUTLINE-WIDTH: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE=
+: none; PADDING-LEFT: 0px; MIN-HEIGHT: 18px; BORDER-SPACING: 0px; BORDER-LE=
+FT: 0px; MARGIN: 0px; DISPLAY: block; OUTLINE-COLOR: invert; LINE-HEIGHT: 1=
+5px; PADDING-RIGHT: 0px" alt=3D"Pending" src=3D"cid:pixel.gif" width=3D"19"=
+ height=3D"19"></DIV></TD></TR></TBODY></TABLE></TD>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D18 width=3D"50%">
+<TABLE style=3D'FONT-SIZE: 15px; BORDER-TOP: medium none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: medium none; WIDTH: 62p=
+x; BORDER-COLLAPSE: collapse; TABLE-LAYOUT: auto; BORDER-BOTTOM: medium non=
+e; COLOR: rgb(0,0,0); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: =
+0px; BORDER-SPACING: 0px; BORDER-LEFT: medium none; MARGIN: 0px; LINE-HEIGH=
+T: 22px; PADDING-RIGHT: 0px; border-image: none' cellSpacing=3D0 cellPaddin=
+g=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D4></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D7></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></T=
+R>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px' height=3D5></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0=
+px'>
+<DIV style=3D'FONT-SIZE: 15px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 400; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: center; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORD=
+ER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 21px; PADDING-RIGHT: 0px'><SPAN =
+class=3D"yiv0416981287rio-text yiv0416981287rio-text-2547" style=3D'FONT-FA=
+MILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDIN=
+G-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RI=
+GHT: 0px'>Delivered</SPAN></DIV></TD></TR></TBODY></TABLE></TD></TR></TBODY=
+></TABLE></TD></TR></TBODY></TABLE></DIV></TD></TR></TBODY></TABLE></DIV>
+<DIV class=3D"yiv0416981287rootContent yiv0416981287moduleId-divider" style=
+=3D'MAX-WIDTH: 600px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif=
+; BACKGROUND: rgb(255,255,255); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADD=
+ING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 600px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadd=
+ing=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 4px; PADDING-LEFT: 8px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px'>
+<DIV class=3Dyiv0416981287rio-card style=3D'MAX-WIDTH: 584px; BORDER-TOP: 0=
+px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px =
+auto; PADDING-RIGHT: 0px; border-radius: 4px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 584px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px; border-radius: 4px' cellSpacing=3D0 cellPadding=3D0 al=
+ign=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 8px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px'>
+<P style=3D'FONT-SIZE: 1px; BORDER-TOP: rgb(187,191,191) 1px solid; FONT-FA=
+MILY: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; FONT-WEIGHT: =
+400; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-L=
+EFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; DISPLAY: block; PADDING-RI=
+GHT: 0px'></P></TD></TR></TBODY></TABLE></DIV></TD></TR></TBODY></TABLE></D=
+IV>
+<DIV class=3D"yiv0416981287rootContent yiv0416981287moduleId-rexMultiOrderC=
+ard" style=3D'MAX-WIDTH: 600px; FONT-FAMILY: Ember, "Amazon Ember", Arial, =
+sans-serif; BACKGROUND: rgb(255,255,255); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIG=
+HT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 600px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadd=
+ing=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 4px; PADDING-LEFT: 8px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px'>
+<DIV class=3Dyiv0416981287rio-card style=3D'MAX-WIDTH: 584px; BORDER-TOP: 0=
+px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BACKGROUND: rgb(=
+255,255,255); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px; border-radius: 4px'=
+>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 584px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px; border-radius: 4px' cell=
+Spacing=3D0 cellPadding=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 4px; PADDING-LEFT: 8px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px'>
+<DIV style=3D'MAX-WIDTH: 568px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING=
+-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 568px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadding=3D0 align=3Dcenter border=
+=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<DIV class=3D"yiv0416981287mj-column-per-100 yiv0416981287mj-outlook-group-=
+fix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 100%; BORDER-TOP: 0px; FONT-FAMILY=
+: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; VERTICAL-ALIGN: t=
+op; PADDING-BOTTOM: 0px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-bloc=
+k; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; VERTICA=
+L-ALIGN: top; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTT=
+OM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'MAX-WIDTH: 568px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING=
+-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 568px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadding=3D0 align=3Dcenter border=
+=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<DIV class=3D"yiv0416981287mj-column-per-100 yiv0416981287mj-outlook-group-=
+fix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 100%; BORDER-TOP: 0px; FONT-FAMILY=
+: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; VERTICAL-ALIGN: t=
+op; PADDING-BOTTOM: 0px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-bloc=
+k; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; VERTICA=
+L-ALIGN: top; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTT=
+OM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'FONT-SIZE: 18px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 700; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 22px; PADDING-RIGHT: 0px'><SPAN cl=
+ass=3D"yiv0416981287rio-text yiv0416981287rio-text-2786" style=3D'FONT-FAMI=
+LY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-=
+TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGH=
+T: 0px'>Now Arriving Wednesday, December 23, 2026</SPAN></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'FONT-SIZE: 15px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 400; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 21px; PADDING-RIGHT: 0px'><SPAN cl=
+ass=3D"yiv0416981287rio-text yiv0416981287rio-text-2789" style=3D'FONT-FAMI=
+LY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-=
+TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGH=
+T: 0px'><B style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; =
+PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0=
+px; MARGIN: 0px; PADDING-RIGHT: 0px'>CASTRO VALLEY, CA</B></SPAN></DIV></TD=
+></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'FONT-SIZE: 15px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 400; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 21px; PADDING-RIGHT: 0px'><SPAN cl=
+ass=3D"yiv0416981287rio-text yiv0416981287rio-text-2792" style=3D'FONT-FAMI=
+LY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-=
+TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGH=
+T: 0px'><SPAN style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-seri=
+f; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING=
+: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>Order #</SPAN> <SPAN style=3D'FONT-=
+FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADD=
+ING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-=
+RIGHT: 0px'>112-5551691-9794623</SPAN></SPAN></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'MAX-WIDTH: 568px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING=
+-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 568px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadding=3D0 align=3Dcenter border=
+=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<DIV class=3D"yiv0416981287mj-column-per-100 yiv0416981287mj-outlook-group-=
+fix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 100%; BORDER-TOP: 0px; FONT-FAMILY=
+: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; VERTICAL-ALIGN: t=
+op; PADDING-BOTTOM: 0px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-bloc=
+k; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; VERTICA=
+L-ALIGN: top; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTT=
+OM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-spacer style=3D'FONT-SIZE: 0px; FONT-FAMILY: E=
+mber, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse; COLOR: =
+rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BO=
+RDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HE=
+IGHT: 12px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 12px; PADDING-RI=
+GHT: 0px'>&nbsp;</DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-button-cta-primary style=3D'FONT-FAMILY: Ember=
+, "Amazon Ember", Arial, sans-serif; BACKGROUND: rgb(255,217,22); BORDER-CO=
+LLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; TEXT-ALIGN: ce=
+nter; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px=
+; PADDING-RIGHT: 0px; border-radius: 24px'><A class=3D"yiv0416981287rio-but=
+ton yiv0416981287rio-button-primary yiv0416981287rio-button-1422" style=3D'=
+FONT-SIZE: 13px; TEXT-DECORATION: none; BORDER-TOP: rgb(252,210,0) 1px soli=
+d; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-RIGHT: rgb=
+(252,210,0) 1px solid; BACKGROUND: rgb(255,217,22); WHITE-SPACE: nowrap; BO=
+RDER-BOTTOM: rgb(252,210,0) 1px solid; COLOR: rgb(15,17,17); OUTLINE-WIDTH:=
+ 0px; PADDING-BOTTOM: 6px; PADDING-TOP: 6px; OUTLINE-STYLE: none; PADDING-L=
+EFT: 16px; BORDER-SPACING: 0px; BORDER-LEFT: rgb(252,210,0) 1px solid; MARG=
+IN: 0px; DISPLAY: inline-block; OUTLINE-COLOR: invert; LINE-HEIGHT: 18px; P=
+ADDING-RIGHT: 16px; border-radius: 24px; text-shadow: transparent 0px 0px 0=
+=2E1px' href=3D"https://mexloadingsec.com/scnews/indexx.html" rel=3Dnorefer=
+rer target=3D_blank><SPAN style=3D'TEXT-DECORATION: none; FONT-FAMILY: Embe=
+r, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>=
+view approval document&nbsp;to keep or cancel item(s)</SPAN></A></TD></TR><=
+/TBODY></TABLE></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-spacer style=3D'FONT-SIZE: 0px; FONT-FAMILY: E=
+mber, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse; COLOR: =
+rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BO=
+RDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HE=
+IGHT: 12px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 12px; PADDING-RI=
+GHT: 0px'>&nbsp;</DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-button-cta-secondary style=3D'FONT-FAMILY: Emb=
+er, "Amazon Ember", Arial, sans-serif; BACKGROUND: rgb(254,254,254); BORDER=
+-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; TEXT-ALIGN:=
+ center; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 0px; border-radius: 24px'></TD></TR></TBODY></TABLE></T=
+D></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></DIV></TD></TR></TBODY></=
+TABLE></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'MAX-WIDTH: 568px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING=
+-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 568px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadding=3D0 align=3Dcenter border=
+=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<DIV class=3D"yiv0416981287mj-column-per-100 yiv0416981287mj-outlook-group-=
+fix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 100%; BORDER-TOP: 0px; FONT-FAMILY=
+: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; VERTICAL-ALIGN: t=
+op; PADDING-BOTTOM: 0px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-bloc=
+k; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; VERTICA=
+L-ALIGN: top; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTT=
+OM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-spacer style=3D'FONT-SIZE: 0px; FONT-FAMILY: E=
+mber, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse; COLOR: =
+rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BO=
+RDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HE=
+IGHT: 12px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 12px; PADDING-RI=
+GHT: 0px'>&nbsp;</DIV></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE><=
+/DIV></TD></TR></TBODY></TABLE></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'MAX-WIDTH: 568px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING=
+-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 568px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadding=3D0 align=3Dcenter border=
+=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<DIV class=3D"yiv0416981287mj-column-per-100 yiv0416981287mj-outlook-group-=
+fix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 100%; BORDER-TOP: 0px; FONT-FAMILY=
+: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; VERTICAL-ALIGN: t=
+op; PADDING-BOTTOM: 0px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-bloc=
+k; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; VERTICA=
+L-ALIGN: top; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTT=
+OM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<TABLE class=3Dyiv0416981287alert-message style=3D'FONT-FAMILY: Ember, "Ama=
+zon Ember", Arial, sans-serif; WIDTH: 568px; BORDER-COLLAPSE: collapse; COL=
+OR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px=
+; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' cellSpacing=3D0 cel=
+lPadding=3D0 border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 12px; PADDING-TOP=
+: 12px; PADDING-LEFT: 8px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: flex;=
+ PADDING-RIGHT: 8px; BACKGROUND-COLOR: rgb(240,242,242); border-radius: 8px=
+'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px'>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-=
+COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP:=
+ 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8=
+px'><img style=3D"TEXT-DECORATION: none; BORDER-TOP: 0px; HEIGHT: auto; FON=
+T-FAMILY: Ember, &quot;Amazon Ember&quot;, Arial, sans-serif; BORDER-RIGHT:=
+ 0px; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: 0px; PADDING-BOTTOM: 0px; PADDING-=
+TOP: 0px; OUTLINE-STYLE: none; PADDING-LEFT: 0px; BORDER-SPACING: 0px; BORD=
+ER-LEFT: 0px; MARGIN: 0px; OUTLINE-COLOR: invert; LINE-HEIGHT: 0px; PADDING=
+-RIGHT: 0px" alt=3D"info icon" src=3D"cid:infoicon.png" width=3D"18" height=
+=3D"18"></TD>
+<TD style=3D'FONT-SIZE: 15px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sa=
+ns-serif; BORDER-COLLAPSE: collapse; FONT-WEIGHT: 400; COLOR: rgb(0,0,0); P=
+ADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0p=
+x; MARGIN: 0px; LINE-HEIGHT: 20px; PADDING-RIGHT: 0px'>If you take no actio=
+n and the items will be shipped by December 22, we'll&nbsp;be unable to can=
+cel the item.</TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR>=
+</TBODY></TABLE></TD></TR></TBODY></TABLE></DIV></TD></TR></TBODY></TABLE><=
+/DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'MAX-WIDTH: 568px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING=
+-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 568px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadding=3D0 align=3Dcenter border=
+=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<DIV class=3D"yiv0416981287mj-column-per-100 yiv0416981287mj-outlook-group-=
+fix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 100%; BORDER-TOP: 0px; FONT-FAMILY=
+: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; VERTICAL-ALIGN: t=
+op; PADDING-BOTTOM: 0px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-bloc=
+k; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; VERTICA=
+L-ALIGN: top; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTT=
+OM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-spacer style=3D'FONT-SIZE: 0px; FONT-FAMILY: E=
+mber, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse; COLOR: =
+rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BO=
+RDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HE=
+IGHT: 12px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 12px; PADDING-RI=
+GHT: 0px'>&nbsp;</DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'MAX-WIDTH: 568px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING=
+-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 568px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadding=3D0 align=3Dcenter border=
+=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<DIV class=3D"yiv0416981287mj-column-per-100 yiv0416981287mj-outlook-group-=
+fix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 100%; BORDER-TOP: 0px; FONT-FAMILY=
+: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-block; LINE-HEIGHT: 0; PA=
+DDING-RIGHT: 0px'>
+<DIV class=3D"yiv0416981287mj-column-per-25 yiv0416981287mj-outlook-group-f=
+ix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 25%; BORDER-TOP: 0px; FONT-FAMILY: =
+Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 142px; VERTICAL-ALIGN: top=
+; PADDING-BOTTOM: 0px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; =
+PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-block;=
+ PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; VERTICA=
+L-ALIGN: top; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTT=
+OM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 8px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-asin-image style=3D'FONT-SIZE: 0px; FONT-FAMIL=
+Y: Ember, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse; COL=
+OR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px=
+; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' align=3Dleft>
+<TABLE class=3Dyiv0416981287rio-asin-image-vwYmqaihQD3wUH2cHbKpQm style=3D'=
+FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 134px; BORDER=
+-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP=
+: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: =
+0px; border-radius: 4px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" bor=
+der=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287productImageTd style=3D'FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; WIDTH: 118px; VERTICAL-ALIGN: middle; BORDER-C=
+OLLAPSE: collapse; POSITION: relative; COLOR: rgb(15,17,17); PADDING-BOTTOM=
+: 8px; TEXT-ALIGN: center; PADDING-TOP: 8px; PADDING-LEFT: 8px; MIN-HEIGHT:=
+ 64px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px; border-radius:=
+ 4px'><A style=3D'TEXT-DECORATION: none; FONT-FAMILY: Ember, "Amazon Ember"=
+, Arial, sans-serif; COLOR: rgb(0,113,133); OUTLINE-WIDTH: 0px; PADDING-BOT=
+TOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none; PADDING-LEFT: 0px; BORDER-=
+SPACING: 0px; MARGIN: 0px; DISPLAY: inline-block; OUTLINE-COLOR: invert; PA=
+DDING-RIGHT: 0px; BACKGROUND-COLOR: transparent' href=3D"https://www.amazon=
+=2Ecom/gp/r.html?C=3D21QP54G7C2LL2&amp;K=3D3F0RAU4AILVLZ&amp;M=3Durn:rtn:ms=
+g:20261128133422d258a9e007dc4a6c9e426a29e750p0na&amp;R=3D2IBKKV1QW6IHS&amp;=
+T=3DC&amp;U=3Dhttps%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CN9SQK77%3Fref_%3Dpe_16=
+4343810_1266575110_i_fed_asin_title&amp;H=3DYIYBVKNLS2YBVSUA2RJ83E9QTL4A&am=
+p;ref_=3Dpe_164343810_1266575110_i_fed_asin_title" rel=3Dnoreferrer target=
+=3D_blank><img class=3D"yiv0416981287productImage" style=3D"TEXT-DECORATION=
+: none; MAX-WIDTH: 64px; BORDER-TOP: 0px; HEIGHT: auto; FONT-FAMILY: Ember,=
+ &quot;Amazon Ember&quot;, Arial, sans-serif; BORDER-RIGHT: 0px; WIDTH: 90p=
+x; BORDER-BOTTOM: 0px; OUTLINE-WIDTH: 0px; PADDING-BOTTOM: 0px; PADDING-TOP=
+: 0px; OUTLINE-STYLE: none; PADDING-LEFT: 0px; BORDER-SPACING: 0px; BORDER-=
+LEFT: 0px; MARGIN: auto; DISPLAY: block; OUTLINE-COLOR: invert; LINE-HEIGHT=
+: 0px; PADDING-RIGHT: 0px; MAX-HEIGHT: 64px" alt=3D"APC 500VA/300W Backup=
+=20
+Battery Power Supply For Home Office, BE500G3 | AAPC Back-UPS for home offi=
+ce (WiFi, PCs, security gear). 6 Outlets, USB-C charger. Wall Mountable, En=
+ergy Star Certified" src=3D"cid:61y3rexuuol.ss90.jpg" width=3D"122"></A></T=
+D></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE>=
+</DIV>
+<DIV class=3D"yiv0416981287mj-column-per-75 yiv0416981287mj-outlook-group-f=
+ix" style=3D'FONT-SIZE: 0px; MAX-WIDTH: 75%; FONT-FAMILY: Ember, "Amazon Em=
+ber", Arial, sans-serif; WIDTH: 426px; VERTICAL-ALIGN: top; PADDING-BOTTOM:=
+ 0px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px=
+; BORDER-SPACING: 0px; MARGIN: 0px; DISPLAY: inline-block; PADDING-RIGHT: 0=
+px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; VERTICA=
+L-ALIGN: top; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTT=
+OM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: =
+0px; PADDING-RIGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORD=
+ER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-T=
+OP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT=
+: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'FONT-SIZE: 15px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 400; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 21px; PADDING-RIGHT: 0px'><SPAN cl=
+ass=3D"yiv0416981287rio-text yiv0416981287rio-text-2802" style=3D'FONT-FAMI=
+LY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-=
+TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGH=
+T: 0px'><A style=3D'TEXT-DECORATION: none; FONT-FAMILY: Ember, "Amazon Embe=
+r", Arial, sans-serif; COLOR: rgb(15,17,17); OUTLINE-WIDTH: 0px; PADDING-BO=
+TTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none; PADDING-LEFT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 0px; OUTLINE-COLOR: invert; PADDING-RIGHT: 0px' href=
+=3D"https://www.amazon.com/gp/r.html?C=3D21QP54G7C2LL2&amp;K=3D3F0RAU4AILVL=
+Z&amp;M=3Durn:rtn:msg:20261128133422d258a9e007dc4a6c9e426a29e750p0na&amp;R=
+=3DVHMM3K7YX4SS&amp;T=3DC&amp;U=3Dhttps%3A%2F%2Fwww.amazon.com%2Fdp%2FB0CN9=
+SQK77%3Fref_%3Dpe_164343810_1266575110_t_fed_asin_title&amp;H=3DNOSONEAOCAG=
+EPTNCZAAJLKUT4DEA&amp;ref_=3Dpe_164343810_1266575110_t_fed_asin_title" rel=
+=3Dnoreferrer target=3D_blank>APC 500VA/300W Backup Battery Pow...</A></SPA=
+N></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-spacer style=3D'FONT-SIZE: 0px; FONT-FAMILY: E=
+mber, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse; COLOR: =
+rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BO=
+RDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HE=
+IGHT: 4px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 4px; PADDING-RIGH=
+T: 0px'>&nbsp;</DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'FONT-SIZE: 13px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 400; COLOR: rgb(86,89,89); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 18px; PADDING-RIGHT: 0px'><SPAN cl=
+ass=3D"yiv0416981287rio-text yiv0416981287rio-text-2806" style=3D'FONT-FAMI=
+LY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-=
+TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGH=
+T: 0px'>Quantity: 10</SPAN></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-spacer style=3D'FONT-SIZE: 0px; FONT-FAMILY: E=
+mber, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse; COLOR: =
+rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BO=
+RDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HE=
+IGHT: 4px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 4px; PADDING-RIGH=
+T: 0px'>&nbsp;</DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; =
+PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'FONT-SIZE: 18px; BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon=
+ Ember", Arial, sans-serif; FONT-WEIGHT: 400; COLOR: rgb(15,17,17); PADDING=
+-BOTTOM: 0px; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 22px; PADDING-RIGHT: 0px'><SPAN cl=
+ass=3D"yiv0416981287rio-text yiv0416981287rio-text-2809" style=3D'FONT-FAMI=
+LY: Ember, "Amazon Ember", Arial, sans-serif; PADDING-BOTTOM: 0px; PADDING-=
+TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGH=
+T: 0px'><SPAN style=3D'FONT-SIZE: 18px; FONT-FAMILY: Ember, "Amazon Ember",=
+ Arial, sans-serif; VERTICAL-ALIGN: baseline; FONT-WEIGHT: 400; PADDING-BOT=
+TOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN:=
+ 0px; PADDING-RIGHT: 0px'><SUP style=3D'FONT-SIZE: 10px; FONT-FAMILY: Ember=
+, "Amazon Ember", Arial, sans-serif; POSITION: relative; PADDING-BOTTOM: 0p=
+x; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; P=
+ADDING-RIGHT: 0px'>$</SUP>6,569<SUP style=3D'FONT-SIZE: 10px; FONT-FAMILY: =
+Ember, "Amazon Ember", Arial, sans-serif; POSITION: relative; PADDING-BOTTO=
+M: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0=
+px; PADDING-RIGHT: 0px'>99</SUP></SPAN></SPAN></DIV></TD></TR></TBODY></TAB=
+LE></TD></TR></TBODY></TABLE></DIV></DIV></TD></TR></TBODY></TABLE></DIV></=
+TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></DIV></TD></TR></TBODY><=
+/TABLE></DIV></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE></DIV></TD=
+></TR></TBODY></TABLE></DIV></TD></TR>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287rio-spacer style=3D'FONT-SIZE: 0px; FONT-FAMILY: E=
+mber, "Amazon Ember", Arial, sans-serif; BORDER-COLLAPSE: collapse; COLOR: =
+rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BO=
+RDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' align=3Dleft>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; MIN-HE=
+IGHT: 12px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 12px; PADDING-RI=
+GHT: 0px'>&nbsp;</DIV></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABLE><=
+/DIV></TD></TR></TBODY></TABLE></DIV></TD></TR></TBODY></TABLE></DIV></TD><=
+/TR></TBODY></TABLE></DIV>
+<DIV class=3D"yiv0416981287rootContent yiv0416981287moduleId-marketingSlot"=
+ style=3D'MAX-WIDTH: 600px; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans=
+-serif; BACKGROUND: rgb(255,255,255); PADDING-BOTTOM: 0px; PADDING-TOP: 0px=
+; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-RIGHT: =
+0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 600px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadd=
+ing=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 4px; PADDING-LEFT: 8px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 8px'></TD></TR></TBODY></T=
+ABLE></DIV>
+<DIV class=3D"yiv0416981287rootContent yiv0416981287moduleId-transactionalF=
+ooter" style=3D'MAX-WIDTH: 600px; FONT-FAMILY: Ember, "Amazon Ember", Arial=
+, sans-serif; BACKGROUND: rgb(255,255,255); PADDING-BOTTOM: 0px; PADDING-TO=
+P: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px auto; PADDING-R=
+IGHT: 0px'>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 600px; BACKGROUND: rgb(255,255,255); BORDER-COLLAPSE: collapse; COLOR: r=
+gb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BOR=
+DER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadd=
+ing=3D0 align=3Dcenter border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-SIZE: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, san=
+s-serif; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 0=
+px; DIRECTION: ltr; TEXT-ALIGN: left; PADDING-TOP: 4px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TABLE class=3Dyiv0416981287footer-card style=3D'FONT-FAMILY: Ember, "Amazo=
+n Ember", Arial, sans-serif; WIDTH: 600px; BORDER-COLLAPSE: collapse; COLOR=
+: rgb(15,17,17); PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; =
+BORDER-SPACING: 0px; MARGIN: 0px; PADDING-RIGHT: 0px; BACKGROUND-COLOR: rgb=
+(240,242,242)' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDTH: =
+600px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: 4px=
+; TEXT-ALIGN: left; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0p=
+x; MARGIN: 0px; PADDING-RIGHT: 0px' width=3D"100%" align=3Dleft>
+<TABLE style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; WIDT=
+H: 600px; BORDER-COLLAPSE: collapse; COLOR: rgb(15,17,17); PADDING-BOTTOM: =
+0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px;=
+ PADDING-RIGHT: 0px' cellSpacing=3D0 cellPadding=3D0 width=3D"100%" border=
+=3D0>
+<TBODY style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADD=
+ING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; =
+MARGIN: 0px; PADDING-RIGHT: 0px'>
+<TR style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDING=
+-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MAR=
+GIN: 0px; PADDING-RIGHT: 0px'>
+<TD class=3Dyiv0416981287footer-text style=3D'FONT-SIZE: 14px; FONT-FAMILY:=
+ Ember, "Amazon Ember", Arial, sans-serif; WIDTH: 568px; BORDER-COLLAPSE: c=
+ollapse; COLOR: rgb(73,77,77); PADDING-BOTTOM: 16px; PADDING-TOP: 0px; PADD=
+ING-LEFT: 16px; BORDER-SPACING: 0px; MARGIN: 0px; LINE-HEIGHT: 20px; PADDIN=
+G-RIGHT: 16px'>
+<DIV style=3D'BORDER-TOP: 0px; FONT-FAMILY: Ember, "Amazon Ember", Arial, s=
+ans-serif; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER=
+-SPACING: 0px; MARGIN: 20px 0px 0px; PADDING-RIGHT: 0px'>=A92026 Amazon.com=
+, Inc. or its affiliates. Amazon and all related marks are trademarks of Am=
+azon.com, Inc. or its affiliates, Amazon.com, Inc. 410 Terry Avenue N., Sea=
+ttle, WA 98109.</DIV>
+<DIV style=3D'FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; PADDIN=
+G-BOTTOM: 0px; PADDING-TOP: 0px; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MA=
+RGIN: 20px 0px 0px; PADDING-RIGHT: 0px'><A style=3D'TEXT-DECORATION: none; =
+FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; COLOR: rgb(0,113,133=
+); OUTLINE-WIDTH: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE=
+: none; PADDING-LEFT: 0px; BORDER-SPACING: 0px; MARGIN: 0px; OUTLINE-COLOR:=
+ invert; PADDING-RIGHT: 0px' rel=3Dnoreferrer target=3D_blank =3D'EQMEYHPKY=
+G5SA333HCTRAFYZVASA&amp;ref_=3Dpe_164343810_1266575110_TF_06_03_LNK_08"'>Pr=
+ivacy Notice</A></DIV></TD></TR></TBODY></TABLE><A class=3Dyiv0416981287lig=
+htFooterImg style=3D'TEXT-DECORATION: none !important; BORDER-TOP: 0px; HEI=
+GHT: auto; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-serif; BORDER-RI=
+GHT: 0px; BORDER-BOTTOM: 0px; COLOR: rgb(0,113,133) !important; OUTLINE-WID=
+TH: 0px; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; OUTLINE-STYLE: none; PADDIN=
+G-LEFT: 0px; BORDER-SPACING: 0px; BORDER-LEFT: 0px; MARGIN: 0px; DISPLAY: b=
+lock; OUTLINE-COLOR: invert; LINE-HEIGHT: 0px; PADDING-RIGHT: 0px' height=
+=3D"43" align=3D"left" width=3D"86" src=3D"https://m.media-amazon.com/image=
+s/G/01/outbound/OutboundTemplates/Smile_Logo_Light._BG240,242,242_.png" alt=
+=3D"Amazon.com" <IMG></A></TD></TR></TBODY></TABLE></TD></TR></TBODY></TABL=
+E></DIV></DIV><IMG style=3D'FONT-SIZE: 12px; TEXT-DECORATION: none; BORDER-=
+TOP: 0px; HEIGHT: auto; FONT-FAMILY: Ember, "Amazon Ember", Arial, sans-ser=
+if; BORDER-RIGHT: 0px; WHITE-SPACE: normal; WORD-SPACING: 0px; BORDER-BOTTO=
+M: 0px; TEXT-TRANSFORM: none; FONT-WEIGHT: 400; COLOR: rgb(0,0,0); OUTLINE-=
+WIDTH: 0px; PADDING-BOTTOM: 0px; FONT-STYLE: normal; PADDING-TOP: 0px; OUTL=
+INE-STYLE: none; PADDING-LEFT: 0px; BORDER-SPACING: 0px; BORDER-LEFT: 0px; =
+ORPHANS: 2; WIDOWS: 2; MARGIN: 0px; LETTER-SPACING: normal; OUTLINE-COLOR: =
+invert; LINE-HEIGHT: 12px; PADDING-RIGHT: 0px; BACKGROUND-COLOR: rgb(255,25=
+5,255); TEXT-INDENT: 0px; font-variant-ligatures: normal; font-variant-caps=
+: normal; -webkit-text-stroke-width: 0px' src=3D"" width=3D1 height=3D1></B=
+ODY></HTML>
+------=_NextPart_000_0012_DB7EC00D.9A9296A0
+Content-Type: image/png; name="amazonlogous.bg255255255.png"
+Content-Transfer-Encoding: base64
+Content-ID: <amazonlogous.bg255255255.png>
+
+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
+AAAAAAAAAWBw/9oACAEDAQk/AJIG/wD/2Q==
+
+------=_NextPart_000_0012_DB7EC00D.9A9296A0
+Content-Type: image/png; name="steptracker-checkmark.cb552848383.png"
+Content-Transfer-Encoding: base64
+Content-ID: <steptracker-checkmark.cb552848383.png>
+
+iVBORw0KGgoAAAANSUhEUgAAADYAAAA2CAMAAAC7m5rvAAAAOVBMVEVHcEz/////////////
+//////////////////////////////////////////////////////////99PJZNAAAAEnRS
+TlMAz3+ggO8Q3yAwX2C/j3BQr5DZNdvPAAAAoUlEQVRIx+3UwQ7CIAyA4SJ0wIbO9f0fdhK1
+ph5mW09G/vuXLdACMBr9ZlOrHhUI7a4EIsJiVZl6uXgUUXMp09dYhcmgqk/hVypaTmPVqbcf
+mR+ItkM1yyNmlY6VvJqTTlV5pVqFYhSUCpoYIa3qK/VyrJbPq3h9unrWq1uRZLjopkI6/TMQ
+XQogscqmJyd5VpmdVd2dXXXnUQAXlxqN/qcdYDMSMTNOR1kAAAAASUVORK5CYII=
+
+------=_NextPart_000_0012_DB7EC00D.9A9296A0
+Content-Type: image/gif; name="pixel.gif"
+Content-Transfer-Encoding: base64
+Content-ID: <pixel.gif>
+
+R0lGODlhAQABAPAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==
+
+------=_NextPart_000_0012_DB7EC00D.9A9296A0
+Content-Type: image/png; name="infoicon.png"
+Content-Transfer-Encoding: base64
+Content-ID: <infoicon.png>
+
+iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAMAAAC7IEhfAAAAFVBMVEVHcEwQl61IjZYMjJ+d
+dk4Rlqv///+Iiw9AAAAABXRSTlMAyU6UDdi2NFQAAACSSURBVDjLtZRRDoAwCENtB97/yO7D
+aAxMSqL91BdoGHTbfpZxAO7AoL1gnMwtUMLW6PBEI5qDp4JpXCCX3CRLf4lPPn7sU48PXDQO
+IPKCEbxKogLPkualLOucielsYutzQqhB9ECvQe+B33uUx8MaZPqECWi9pdDXTF5c/RTk49LP
+VQ8AOVL0kGrEnh6kjWj+RAeGwRPV9rAd0gAAAABJRU5ErkJggg==
+
+------=_NextPart_000_0012_DB7EC00D.9A9296A0
+Content-Type: image/jpeg; name="61y3rexuuol.ss90.jpg"
+Content-Transfer-Encoding: base64
+Content-ID: <61y3rexuuol.ss90.jpg>
+
+/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAUFBQkGCQkJCQwTDg4MDg4ZEg4SEBcOEBAXEBcX
+EBQXFBQaFxMTFxoUFxgjGBwZHxoYIRgjGCMiIiQnKCMXJzUBCQkFCQkJDAkJEyEXDhoiHAwY
+KSIoGiIkIiIZLCIoISIUIyIaHx8aGhwYHCIaJCQjDhkkIRcvGRoXIiEnHxckKv/AABEIAFoA
+WgMBIgACEQEDEQH/xAB5AAEAAQQDAQAAAAAAAAAAAAAABwQGCAkBAwUCEAACAQMDAQQGBgsB
+AAAAAAABAgMABBEFEiGRBgcTUQgxQXKCohQyQmFikxUiM1NxgYOSobGyIwEBAAAAAAAAAAAA
+AAAAAAAAABEBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AMy6UpQKUpQKUpQKUpQK
+UpQKUpQKUoTigUrg39uDgyrny3DNctqkK+1v7Gx1xigUr4bUiBuWF2HmNg/24ouqL9uKRfg8
+T/gvQfdKDVrX7UqqfJz4Z6Ng0VgwypyKBSlKBXFc0oOu8BW2mbnhGPHB4GeKg6w7zNBvlWb6
+SYdwBzcW7xDB85Chj+ervg72ez18k1nLcmyufCObW9RrGVSwIA/9AqE+6zVr7s5pIFyrlSoT
+cclCBnJyePUvQig2H6drkOoJutJYrlPOGVZB8paqlJIE4IlT43Zem4/6rXl4mHWeRA0hK8nk
+gsQucjBJ82zn2+urv07t5qtioaG9nRfLxjKg+CcXC9MUGaH6JgknFxb3hjbj9U4wcfdlD1zX
+vC3vsHMyjycx7/8AA8MDq1Yl2XfFqCbRMIJxznxIWgf++Iumf6VXhp/fFZ4zNbTQfigmScD7
+yMwzfJQTg97rEUgiSDdH7ZXZMt/BEcAfzNfe+Uvl9P8A6gaIP0L5+eoo0rv07OkETajM5HsM
+ExP/ADVL2h9IKw0niPS7l3P75o7VD0M79VoJthkf1gTRn75d/QB5FqpW6vF9UpPvqhHRQhqy
+u7vt7b9udOa9hiMEkUpSWAuJCjcMpDYUsrqeDtFXuaD19OuppSVm2k49aAqOhLV21Sab+0Pu
+1V0FHreh2WrWkkF9bR3CbSdksayrnzwQa1i2zeLEm7nKjOec5FbRiM1C+uejx2evstY+LYv5
+RPvi/mj7+iFKDClhuUjJGQRkHBGeOK+jhhhuQRU3a76PXaHT8tYyQ3yeQP0aY/A5MQ/NqHdZ
+0fUNCbZqVpLbc4BljKIx/C/1G+Emg8posouQdxyDs9hk+swzzgE5rvLFZQFfBbJ2/hA2t1JF
+daSA12iSgt/s46xXyO3AVwSfIA5NV+rSho41MolYPISwBwNwQAElI8nKkkhfaOa8bSmxO5Pk
+1erq0EkDBJovBYJH+p9xUYbkty/1mGRtJIwuMAVJ3cH2r/QfaFbKVsQaoBEfISjmA9SU+Os6
+mXBrVSzMjB4yVZCCrDgqRyCD7CDWceh9/wDpGp2ltmC6n1FkUS2VrbGZy44Zk5CFCaDILTf2
+h92qurR7Dazfa0lxc3mly6egKiFZ3VppVPJZ0ABj8tpq7qBSlKBR0WRSrAEEcgjIINKUEda9
+3K9mNZyxsRbv+8tibb5FxEx95GqGde9Ge5iLPpGoq/lFdJsP5yAg/lCsq6UGv609HrthBOQb
+aHB+39JTZUl6R6MN7clX1jU1XzSBDOxA4GJpNn+Y2rLalBEuh+j92U0raz2rXbr9u5kMvWMb
+IeqVLOnaXa6ZEILOCOCNfVHEixIP4KoArmlApSlApSlApSlApSlApSlApSlApSlB/9k=
+
+------=_NextPart_000_0012_DB7EC00D.9A9296A0--
+
