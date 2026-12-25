@@ -1,0 +1,85 @@
+Return-Path: <laura.evans@tritechdesign.com>
+Received: from mail-pj2-f10.google.com (mail-pj2-f10.google.com [74.125.227.138])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id cafdgu4s5ve20274cn9gcgd0q0oqv3307ikja2o1
+ for zingerpie@kfcreview.com;
+ Fri, 25 Dec 2026 07:43:06 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of tritechdesign.com designates 74.125.227.138 as permitted sender) client-ip=74.125.227.138; envelope-from=laura.evans@tritechdesign.com; helo=mail-pj2-f10.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of tritechdesign.com designates 74.125.227.138 as permitted sender) client-ip=74.125.227.138; envelope-from=laura.evans@tritechdesign.com; helo=mail-pj2-f10.google.com;
+ dkim=pass header.i=@tritechdesign-com.20260707.gappssmtp.com;
+ dmarc=pass header.from=tritechdesign.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFGQlNHalB6eFpJMWE4VjIyaXRaTzF6VFgxNTlvMFduUGhFLzJzbGxoNjlWQjBaS0pDeW1tY2pMZ1BGbCtUN1o5bFNxWndPR3JjR2YzRWY4blJtWjZwNElZeWNpbEtyYVVBbFc4WjhaZUtRTURpQy9DRVNDTElFWFFQQTY5VWVZWTRXR0d0MDNhYmp4UlJETFF4S0o5S0hRakY4eHM1WDR1UnJ4YmVvRmkrZmYrRlFPYnF1SXV6Vm8yaHFUVWVHckozelEwUHEvNUhCZ0F6eVlHWmFJcDAwVTA5dU0rRFA0emRNYVE1UHNubG5YK0ZVU25TcHJ0Yzd5ZlJoaU9GTWhtZXlLYkJzOEEwS3VFNzNmenR5ZWZBNXhrOXRRTUxKNlk4TE9aTWpxRlRzMlRja2FNN1djbFczMCtUVHdKRExERlk9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=I+mWRhpD50qzUJAMbT9G2cANvdW99DsYIJ0tAio+3r3WnViAxn3NUjBT0UlNnP9ez/rhhJQE6CocKYnR/6d01shwLm+a0S6a+w/YOUHVGECDYe/NjEbeDRH0KoSZtEGFkh8LHnx2/ZymRMl+sqaVE5S+WdzqAfk9rQS0Zou2xtw=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1798184586; v=1; bh=ySojnwZipVAvaVwPvmn7je3/EzHHsnc7/WXZKEMXd3Q=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-pj2-f10.google.com with SMTP id 98e67ed59e1d1-3b9893509f3so2317615a91.0
+        for <zingerpie@kfcreview.com>; Thu, 24 Dec 2026 23:43:06 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=tritechdesign-com.20260707.gappssmtp.com; s=20260707; t=1798184585; x=1798789385; darn=kfcreview.com;
+        h=content-type:mime-version:content-transfer-encoding:date:message-id
+         :subject:reply-to:to:from:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=ySojnwZipVAvaVwPvmn7je3/EzHHsnc7/WXZKEMXd3Q=;
+        b=LxsLpaTp5KTfIVBZnPjoA258vb8sMvkkXDFlip1S3Z9m1NAn/F6Wt+YdLg68AMFLLm
+         M67nTGtQO4VYYZqq7wdhMRB/PGkejQkuTAuzJfXDijlvjHbiPeQJ3+QT5Piu8lhTG15m
+         d1h2edQbpIakHv5Ju7OPi0GAt5l1GfA30Cdx3z0AAw9miKM3g7FmxbktILevRUJWFpzC
+         DcclQWqvBf0+RP+c9q/g0ea0XNNABRwIWRJrl7MBcbS3J0gfu1u1eESE/hXqWq+zvnI5
+         QSyGk9rZAmPEQe7WB2qn6g/0TKptfGXHdDkn52jy0U04lsm0aoeeYhlvWStJkbTzkl0y
+         +B1w==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1798184585; x=1798789385;
+        h=content-type:mime-version:content-transfer-encoding:date:message-id
+         :subject:reply-to:to:from:x-gm-gg:x-gm-message-state:from:to:cc
+         :subject:date:message-id:reply-to:content-type;
+        bh=ySojnwZipVAvaVwPvmn7je3/EzHHsnc7/WXZKEMXd3Q=;
+        b=CXskL8QR0Ve6+p2xfic7nIma82EGedHzausvHkKAvdo7R1mZuP1e7VF274+wfmTeoI
+         7IqVbaUIGjIrmd/WDF8skA7XX1D/IJT6F7QK8YPXNgnQUZ1rqtf2zOm953ixNwnQJlDr
+         Cc/aCoRbuzLa/s2rbP581GuMKHybf3MUlVBhV9acmIPnfY7QOdhTAyQVuK4frj8cRsHe
+         IouB+6ktFzYqA2y/lp2gRo5phbySSrHk5pwezAYx4U2cq7yJWGwo9K3QWfuQNffr3VdE
+         npUMUc/UF+ISL4M1qGWO18qY07te+6TroxQzkFC2xM9Ljkicwyhw/CmTZ1EWsc+fsCAF
+         J0cg==
+X-Gm-Message-State: AB4q+uHb4ZSwofY1QuCNncvVD8OcHHiy4fMFnGm9cDZiqsZTCondd/3R
+	/YmhExP3uumTNrYWxvFgeFR6ltaiFr9eETLSZxDIvmNstD6+MpmhEM2Iqmu9fV5fgO46gK1/k82
+	mMHeHveI=
+X-Gm-Gg: AZFdTZfAzqCGVdfSKr/JllKdOqh9wOCabR7uouBF37zS380h2LwO1OpcZgprPQKcG3E
+	SJtxPLyLHKrPjgd/TFpVgGRoInu35JcEGyS8EM88UWi+4Y+JBxSkDkHSkLmwO6U6dnc0gzyQmPe
+	+NhU1gxHXCmUoWyuPvrDk/rqxQQXcGocBJAJyTf86/cH9+OBtjYW3w/i+bpNZ8V6UGAcngSckOa
+	UXckFn6gXcj2u1AEl/RG2cjQ5BHAA6fOKJbfJkMNACMNDcb1gSeFwS6DriPJsGOrMkT4V/yIezs
+	2BCx5iN5vHYRiwmhCaZlRWl4tPGFKX+B63H48uT2pV2xTVOTqv0a4Fe5PP5EAPsY3hgtwm11g1e
+	+zqKFJjq5P/tQIc/B4YynyOB2kugVWHO6i7PkWbysu9S84H4hCnsPoX9/sYppdgGJ82Tub6JgIQ
+	6C+PQ4Iusf77zIaESciDmsq29Nd3Su4GITRSVbGVsfLUtGPmio4AxfoBs0rRuuxH3SzyiIbyCei
+	rydjZdNAOhU294VFG0xpGKd++fpe/tq4cqbE+i1bblqKmouMIKhbCy+b0JuwNQNcAaHpgNa1FNQ
+	jACpTTuYmNVkp9JjbgclSfD2BLNWaCyCNiolRaleMh3+ZUjQ/PJMhCQKnu2hNREPsiehptHhYA=
+	=
+X-Received: by 2002:a17:90a:eb03:b0:3b3:cae0:2b6c with SMTP id 98e67ed59e1d1-3bbbb7c28ddmr6853473a91.34.1798184585231;
+        Thu, 24 Dec 2026 23:43:05 -0800 (PST)
+Return-Path: <laura.evans@tritechdesign.com>
+Received: from [127.0.0.1] ([2401:4900:883c:6f7c:84c8:a26c:b7e7:3b8b])
+        by smtp.gmail.com with ESMTPSA id 98e67ed59e1d1-3b9afd23eb2sm31150969a91.1.2026.12.24.23.43.03
+        for <zingerpie@kfcreview.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Thu, 24 Dec 2026 23:43:04 -0800 (PST)
+From: Laura <laura.evans@tritechdesign.com>
+To: zingerpie@kfcreview.com
+Reply-To: laura.evans@tritechdesign.com
+Subject: Looking for SEO Support?
+Message-ID: <22fb48e5-c90f-4333-9a44-ed7e5a6d88df@tritechdesign.com>
+Date: Fri, 25 Dec 2026 07:43:03 +0000
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hi,
+
+I wanted to ask if you=E2=80=99re currently looking to improve your =
+website=E2=80=99s visibility on Google.
+
+We help businesses strengthen =
+their SEO with practical work on keyword targeting, on-page improvements, =
+technical issues, and content opportunities.
+
+If this is something =
+you=E2=80=99re considering, I can send over our SEO packages and a quote =
+based on your website.
+
+Regards,
+
+Laura
