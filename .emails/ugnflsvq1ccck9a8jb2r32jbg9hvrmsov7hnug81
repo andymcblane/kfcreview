@@ -1,0 +1,321 @@
+Return-Path: <info-zingerpie=kfcreview.com-zingerpie=kfcreview.com@trackresults.info>
+Received: from kjll186.gopostbro.com (kjll186.gopostbro.com [108.175.1.186])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id ugnflsvq1ccck9a8jb2r32jbg9hvrmsov7hnug81
+ for zingerpie@kfcreview.com;
+ Thu, 24 Dec 2026 19:30:21 +0000 (UTC)
+Received-SPF: fail (spfCheck: domain of trackresults.info does not designate 108.175.1.186 as permitted sender) client-ip=108.175.1.186; envelope-from=info-zingerpie=kfcreview.com-zingerpie=kfcreview.com@trackresults.info; helo=kjll186.gopostbro.com;
+Authentication-Results: amazonses.com;
+ spf=fail (spfCheck: domain of trackresults.info does not designate 108.175.1.186 as permitted sender) client-ip=108.175.1.186; envelope-from=info-zingerpie=kfcreview.com-zingerpie=kfcreview.com@trackresults.info; helo=kjll186.gopostbro.com;
+ dkim=pass header.i=@trackresults.info;
+ dmarc=pass header.from=trackresults.info;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFISDFqMFVmR0RKSmJwbXJFUEFtZC9jUlpKR2dtOG0zT0dGWWVML3p0Y2JOTEFUNHpENk5UNTk3UFRtYlk5TW1rdkovaUdiTnZzbE9BYnpTRXJHNnVUbXlRS0FiMU5rbVFkeWFKekhFbTBnOWpMT29rak10czNLZmo5QTZSRXV1UFNYNDZyVy84TGlKL3BsaCtYbldTRGFLT2IxYXBIUWhpWDJ6bUF4WGdmdy9NSkRFYlFGSlVVVCsyNUlrcXl0Qzdub2FRcStNMlpkTlVKdDY3dmkzeTdndHRTLzEydXQ0Y3hYYitkcVFBQkV4c2JJcFd4UE1DZEhaMlNRMVdqMnZpUExocGthKzhxRFNJbGwxdDdFY2RqYm13eG8yMnBsbU5EUUxCcTBZK0tXSFdIUzZkQTBCcUV3ekNodlpzS0lOYWI0Nnd2a1JQQzdlbGQ5Y3BWd3R6SmFQMXB1TU90UDdlSEtvaUtWays4T0hJdFZQcko4Z0ttL1NhL1I1QXhFczZVPQ==
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=GGyMapnlbCV63bu124VKIu1ILp+Y/qUqjUWOhwfIRr3XOUiQu6gQgyYHsL7cKOJ5szZhCZ8/l4AsFdzDoYNc2wOq5GMk1iTujS4FdXs4zn0EwFZsztSvLlOFz2YW/FzSg/r6V4sAIRzKlGE5lBAaoED/8CoKDANyTcfCw8ZKHdI=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1798140621; v=1; bh=ZXa3OMarmuQyYCLnwCJ84ddm/VY8VSKaNAFH++MbSgU=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+DKIM-Signature: v=1; a=rsa-sha256;
+ bh=ZXa3OMarmuQyYCLnwCJ84ddm/VY8VSKaNAFH++MbSgU=; d=trackresults.info;
+ h=Message-ID: Date: Subject: From: Reply-To: To: MIME-Version: Content-Type;
+ i=@trackresults.info; s=dqwd; t=1798140619;
+ b=Tjpqj8ZMH8IktMJNtdxyGqWn0Wn2SpqwEcPEtdJmdXG1TTNA1bAoIinqAnB3bgbXMkVnfylKn
+ 2raR8nJpshBHp8O9uCGX+lCsH0367YE7t1x7AGWE+XE2SEERbt+knmsG7jv+KiKuxmaqmPNx+
+ 6hAYGyR4iwB3lkvQKugvhPDNkLNdLcy0c9XTJIDZ+20ZLh3P3xNQVMqymUvMOP9K+9wTPeg+V
+ zt74Kqzj7pehB5dvF0odcm1qyhpvs93/uFl+bPggPzCqD4md8Lif1/WruJJpDkq6OA+jm8Ur4
+ /EpjEmmVyFpCJMIaOQ/7S5deYt4gvK3hefoD1A9JrD6ikNgeysUwkLdoaGcq1b6UPqYRhXptq
+ nmRtOMercvBwSCxUn71nXVvn5H45LKU+KG0eCLDW7U/WEFR2kzzOyah4/YldsftUwFIywvibw
+ fqqidTgt2seeralOhXn+Jgv03QIM1zxGLdD7lqc0BTCX+6QUDWUai0zK9JwVj5ImbC2TG2ave
+ ZR/lHkMTVyRCQaAxrdgxSV7NcmAi3Q5D/6R2/KSb2iborVbV7VuA/kJZQnKCPXKMzoRm0OQm1
+ G3/3T/ny33zQYpn/42mB4Eo1BJWmUPp5wOzS/8qp684MpVK5eZne2qnEK6M+i27V0WZZNj0Bv
+ kOYr+bHC9EXVdjnVkffBeryles=
+Message-ID: <3-6Pz0rhHAO169-tStTR30PVLb3@trackresults.info>
+Date: Thu, 24 Dec 2026 19:30:19 +0000
+Subject: $UGIZ news: builds an oilfield services platform around Crossfield
+ Energy
+From: Bryan Petersen <info@trackresults.info>
+Reply-To: info@trackresults.info
+To: zingerpie@kfcreview.com
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="_=_swift_1798140619_2cca331f7d0de602b0f9e5a2e6cf1e97_=_"
+x-var: 147979365-80434122-1515-234-22-444-3-4
+x-logid: 147979365
+
+
+--_=_swift_1798140619_2cca331f7d0de602b0f9e5a2e6cf1e97_=_
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Untitled Broadcast
+
+--_=_swift_1798140619_2cca331f7d0de602b0f9e5a2e6cf1e97_=_
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en"><head><meta http-equiv=3D"Content-type"=
+ content=3D"text/html; charset=3DUTF-8"></head>
+<head>
+<meta charset=3D"UTF-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+<title>UGIZ Investment Spotlight</title>
+<style>
+body { margin: 0; padding: 20px; background-color: #e6f2ff; font-family: 'S=
+egoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #33=
+3; }
+.container { max-width: 600px; margin: 0 auto; }
+.view-browser { text-align: center; margin: 0 0 10px 0; font-size: 0.9em; }
+.header { background-color: #0077b6; color: #ffffff; text-align: center; pa=
+dding: 20px 0; }
+.header h1 { margin: 0; }
+.header h2 { margin: 5px 0 0 0; }
+.ticker-highlight { font-size: 2em; color: #00b4d8; }
+.main-content { background-color: #ffffff; padding: 20px; margin-top: 20px;=
+ border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.info-box { background-color: #e6f2ff; border-left: 5px solid #0077b6; padd=
+ing: 10px; margin-bottom: 20px; }
+.cta-button { display: inline-block; background-color: #0077b6; color: #fff=
+fff; padding: 10px 20px; border-radius: 4px; text-decoration: none; }
+.cta-button:hover { background-color: #023e8a; }
+.cta-wrap { text-align: center; margin: 20px 0; }
+.footer { background-color: #0077b6; color: #ffffff; text-align: center; pa=
+dding: 20px 0; margin-top: 20px; }
+.footer a { color: #ffffff; }
+</style>
+</head>
+<body>=20
+<div class=3D"container">
+<p class=3D"view-browser"><a href=3D"http://gwxt.trackresults.info/web-view=
+/c2NoZWR1bGVfY2FtcGFpZ25faWQlM0QxNTE1JTI2aWQlM0QyMzQlMjZzdWJzY3JpYmVyX2lkJT=
+N=3D%0D%0AEODA0MzQxMjIlMjZmcm9tX25hbWUlM0RCcnlhbitQZXRlcnNlbiUyNnRvJTNEemlu=
+Z2VycGllJT=3D%0D%0AQwa2ZjcmV2aWV3LmNvbSUyNmZyb21fZW1haWwlM0RpbmZvJTQwdHJhY2=
+tyZXN1bHRzLmluZm8lM=3D%0D%0AjZyZXBseV9lbWFpbCUzRCUyNmRvbWFpbl91cmwlM0RodHRw=
+JTNBJTJGJTJGZ3d4dC50cmFja3Jl=3D%0D%0Ac3VsdHMuaW5mbyUyNmxpc3RfaWQlM0Q0NDQlMj=
+ZsaXN0X25hbWUlM0RNYXN0ZXIrTGlzdCsyMDI=3D%0D%0A2LTEwLTI4Ky0rRlBTKzEwMEsrMDg5=
+JTI2dHlwZSUzRGNhbXBhaWdu" target=3D"_blank" rel=3D"noopener noreferrer">Vie=
+w in Browser</a></p>
+<div class=3D"header">
+<h1>Investment Insights</h1>
+<h2 class=3D"ticker-highlight">Spotlight: <span id=3D"ticker">UGIZ</span></=
+h2>
+</div>
+<div class=3D"main-content">
+<h2>50/50 Joint Venture for High Growth Potential Consortium to Serve Opera=
+tors in Re-Emerging Venezuela Oilfield Industry: Unique Global Innovative S=
+olutions Corporation (Stock Symbol: UGIZ)</h2>
+<p>$UGIZ is Unique Global Innovative Solutions Corporation (Stock Symbol: U=
+GIZ), an energy company building an oilfield services platform through its =
+wholly owned subsidiary Crossfield Energy, LLC. On December 7, 2026, Crossf=
+ield signed a term sheet with Maracaibo-based RG Marine Group to form a 50/=
+50 oilfield services consortium serving oil operators on Lake Maracaibo and=
+ onshore in Venezuela. The consortium will provide slickline, wireline, coi=
+led tubing, drilling, chemical injection and welding services to PDVSA enti=
+ties, mixed companies and private operators, combining Crossfield's working=
+ capital, technical personnel and slickline equipment with RG Marine's 20-y=
+ear operating base, fleet and infrastructure. UGIZ has also engaged a PCAOB=
+-registered accounting firm as it prepares to pursue a listing on NASDAQ or=
+ another national securities exchange.</p>
+<ul>
+<li><strong>50/50 Consortium:</strong> Crossfield Energy and RG Marine Grou=
+p will form an equally owned oilfield services consortium for Lake Maracaib=
+o and onshore Venezuela under a term sheet signed December 7, 2026.</li>
+<li><strong>20-Year Operating Base:</strong> RG Marine, founded in Maracaib=
+o in 2004, contributes more than 20 years of operations, regional relations=
+hips and an established infrastructure base.</li>
+<li><strong>Full Service Offering:</strong> Slickline, wireline, coiled tub=
+ing, drilling, chemical injection, welding and build-up services, plus stat=
+ic and dynamic fluid level surveys.</li>
+<li><strong>Operators Served:</strong> The consortium will serve PDVSA enti=
+ties, mixed companies and private operators, contracting and invoicing thro=
+ugh a registered branch in Maracaibo.</li>
+<li><strong>Fleet and Facilities:</strong> A 1,000 hp tugboat, crane and fl=
+atbed trucks, tractor units, 30,000-liter stainless steel tankers and forkl=
+ifts, plus workshops, operations yards, laboratory and chemical capabilitie=
+s, offices in Maracaibo and La Rita, and dock access in Ciudad Ojeda.</li>
+<li><strong>25,000 Square Meters:</strong> Approximately 25,000 square mete=
+rs of chemical mixing and handling facilities within RG Marine's operating =
+footprint.</li>
+<li><strong>Dated Milestones:</strong> Branch registration is targeted for =
+December 2026, vendor registration with operators for January 2027, and the=
+ first service contract for the first quarter of 2027.</li>
+<li><strong>PCAOB Auditor Engaged:</strong> Simon &amp; Edward, LLP, a PCAO=
+B-registered firm and an independent member of the BDO Alliance USA, will a=
+udit the fiscal 2025 and 2026 financial statements in preparation for a pla=
+nned uplisting.</li>
+<li><strong>Debt Restructuring:</strong> Approximately 70% of outstanding l=
+egacy debt was covered by a debt-for-equity exchange at a conversion price =
+of $0.01 per share, subject to a 150 million share cap.</li>
+<li><strong>Experienced Leadership:</strong> Chairman and CEO Javier Sangui=
+no Garc=C3=ADa previously led Sepesa =E2=80=93 Servicios Petroleros, a full=
+-service oilfield services company that operated at a scale exceeding $50 m=
+illion.</li>
+</ul>
+<p>For more information on $UGIZ <a href=3D"http://gwxt.trackresults.info/c=
+ampaign/clicked/?log_id=3DMTQ3OTc5MzY1&amp;schedule_id=3DMTUxNQ%3D%3D&amp;c=
+ontact_id=3DODA0MzQxMjI%3D&amp;campaign_id=3DMjM0&amp;list_id=3D444&amp;lin=
+k_id=3D3597&amp;user_id=3D3&amp;url=3DaHR0cHMlM0ElMkYlMkZjcm9zc2ZpZWxkLmVuZ=
+XJneQ=3D=3D" target=3D"_blank" rel=3D"noopener noreferrer">visit our websit=
+e here</a>.</p>
+<div class=3D"info-box">
+<h3>Company Overview:</h3>
+<p>Unique Global Innovative Solutions Corporation is an energy company tran=
+sitioning into oilfield services through its wholly owned subsidiary Crossf=
+ield Energy, LLC, which was founded to support the reopening of Venezuela's=
+ oil and gas sector. Built around Lake Maracaibo, Crossfield provides marin=
+e and lake support, slickline and fluid pumping well services, and pipeline=
+ laying and welding, pairing Venezuelan field experience with U.S.-manufact=
+ured downhole technology. Its leadership team averages more than 30 years o=
+f industry experience. Unique Global Innovative Solutions Corporation is a =
+Delaware corporation organized on November 20, 2003, and adopted its curren=
+t name in April 2024.</p>
+</div>
+<div class=3D"info-box">
+<h3>The RG Marine Consortium:</h3>
+<ul>
+<li><strong>Equal Ownership:</strong> The consortium will operate through a=
+n established U.S. company owned equally by Crossfield Energy and RG Marine=
+ Group, with a registered branch in Maracaibo that will contract with opera=
+tors and invoice for services.</li>
+<li><strong>Crossfield Contributes:</strong> The U.S. operating vehicle, wo=
+rking capital to fund mobilization and operations, technical personnel, sli=
+ckline equipment, and commercial representation in Venezuela.</li>
+<li><strong>RG Marine Contributes:</strong> Operational management in Venez=
+uela, including appointment of the consortium's Chief Operating Officer, to=
+gether with land and marine transportation, vessel charter, a workshop and =
+operations yards, laboratory and chemical capabilities, offices in Maracaib=
+o and La Rita, and dock access in Ciudad Ojeda.</li>
+<li><strong>Reinvestment Plan:</strong> Once startup costs are recovered, t=
+he consortium intends to reinvest a majority of its free cash flow into add=
+itional equipment to expand service capacity.</li>
+<li><strong>Sanctions Compliance:</strong> The announcement addresses compl=
+iance with applicable U.S. sanctions regulations, including relevant genera=
+l licenses issued by the Treasury Department's Office of Foreign Assets Con=
+trol (OFAC).</li>
+</ul>
+</div>
+<div class=3D"info-box">
+<h3>Services and Capabilities:</h3>
+<ul>
+<li><strong>Well Services:</strong> Slickline and wireline services, coiled=
+ tubing, drilling and build-up services for producing fields.</li>
+<li><strong>Production Support:</strong> Chemical injection, well testing, =
+and static and dynamic fluid level surveys.</li>
+<li><strong>Fabrication:</strong> Welding, fabrication and pipeline service=
+s for field infrastructure.</li>
+<li><strong>Marine Support:</strong> Marine transportation, vessel charter =
+and logistical support built around a 1,000 hp tugboat and a fleet of truck=
+s, tractor units, tankers and forklifts.</li>
+<li><strong>Fields Served:</strong> RG Marine has experience serving wells,=
+ platforms and flow stations across the Lagocinco, Lamar, Centro Lago, Lama=
+ and Urdaneta areas.</li>
+</ul>
+</div>
+<div class=3D"info-box">
+<h3>The Venezuela Opportunity:</h3>
+<ul>
+<li><strong>Largest Proven Reserves:</strong> Venezuela holds the world's l=
+argest proven oil reserves, yet production remains far below its historical=
+ levels after decades of underinvestment.</li>
+<li><strong>Rehabilitation Work:</strong> Rebuilding production capacity re=
+quires the rehabilitation, servicing and reactivation of thousands of exist=
+ing wells and facilities =E2=80=94 the work a focused oilfield services com=
+pany is built to perform.</li>
+<li><strong>Reduced Service Base:</strong> Many independent oilfield servic=
+es operators ceased operations, liquidated equipment or left the market, cr=
+eating an opening to establish market share during the early stages of the =
+industry's reconstruction.</li>
+<li><strong>Capital-Efficient Entry:</strong> Partnering with an establishe=
+d operator gives Crossfield access to existing facilities, equipment and re=
+lationships without independently financing every asset.</li>
+</ul>
+</div>
+<div class=3D"info-box">
+<h3>Path to a National Exchange:</h3>
+<ul>
+<li><strong>Auditor Engaged:</strong> Simon &amp; Edward, LLP, a PCAOB-regi=
+stered public accounting firm and an independent member of the BDO Alliance=
+ USA, is engaged as the company's independent registered public accounting =
+firm.</li>
+<li><strong>Two Audit Years:</strong> The firm will audit the financial sta=
+tements for the fiscal years ending December 31, 2026 and 2025.</li>
+<li><strong>Uplisting Objective:</strong> UGIZ intends to pursue a listing =
+on NASDAQ or another national securities exchange within approximately the =
+next twelve months; the listing is an announced objective, not an approved =
+listing.</li>
+<li><strong>Name Change Planned:</strong> The company also intends to pursu=
+e a corporate name change through FINRA to better reflect its new business =
+and strategic direction.</li>
+</ul>
+</div>
+<div class=3D"info-box">
+<h3>Leadership and Balance Sheet:</h3>
+<ul>
+<li><strong>New Chairman and CEO:</strong> Javier Sanguino Garc=C3=ADa rece=
+ntly took over leadership of the company and brings more than 30 years of e=
+xperience in oilfield services, engineering and industrial operations acros=
+s Venezuela, Colombia, Mexico, Spain and the United States.</li>
+<li><strong>Seasoned Team:</strong> The Crossfield leadership team also inc=
+ludes Chief Financial Officer Freddy Arciniegas Mej=C3=ADa and Senior Vice =
+President Oscar A. Brito, and averages more than 30 years of industry exper=
+ience.</li>
+<li><strong>Control Change:</strong> The transformation began following the=
+ acquisition of a controlling interest by AO Capital Partners, an affiliate=
+ of GBS Capital.</li>
+<li><strong>Debt-for-Equity Exchange:</strong> Participating creditors exch=
+anged obligations covering approximately 70% of outstanding debt for common=
+ shares at an agreed conversion price of $0.01 per share, under agreements =
+with a 150 million share cap.</li>
+</ul>
+</div>
+<h3>What Investors Should Be Watching:</h3>
+<ul>
+<li>Finalization of the definitive agreements with RG Marine</li>
+<li>Registration of the Maracaibo operating branch, targeted for December 2=
+026</li>
+<li>Vendor registrations with oilfield operators in January 2027</li>
+<li>The first revenue-generating service contract, targeted for the first q=
+uarter of 2027</li>
+<li>Deployment of crews, equipment and operating resources in Venezuela</li=
+>
+<li>Completion of the 2025 and 2026 financial audits</li>
+<li>Progress toward SEC registration and a national exchange listing</li>
+<li>Further disclosure on debt reduction, share structure and operating res=
+ults</li>
+</ul>
+<h3>Why Investors Should Pay Attention:</h3>
+<p>UGIZ's transformation is now backed by operating assets, not only plans.=
+ The 50/50 consortium pairs Crossfield's working capital, technical personn=
+el and U.S. structure with RG Marine's two decades of operations on Lake Ma=
+racaibo =E2=80=94 its tugboat, tankers, workshops, chemical facilities and =
+operator relationships =E2=80=94 in a market where the independent services=
+ base has shrunk and thousands of wells need rehabilitation work. At the sa=
+me time, the company has restructured approximately 70% of its legacy debt =
+and engaged a PCAOB-registered auditor to prepare for a planned national ex=
+change listing. The milestones that will measure execution from here are th=
+e definitive agreements, the branch and vendor registrations, and the first=
+ service contract targeted for the first quarter of 2027.</p>
+<p class=3D"cta-wrap"><a class=3D"cta-button" href=3D"http://gwxt.trackresu=
+lts.info/campaign/clicked/?log_id=3DMTQ3OTc5MzY1&amp;schedule_id=3DMTUxNQ%3=
+D%3D&amp;contact_id=3DODA0MzQxMjI%3D&amp;campaign_id=3DMjM0&amp;list_id=3D4=
+44&amp;link_id=3D3597&amp;user_id=3D3&amp;url=3DaHR0cHMlM0ElMkYlMkZjcm9zc2Z=
+pZWxkLmVuZXJneQ=3D=3D" target=3D"_blank" rel=3D"noopener noreferrer">Get In=
+vestor Details</a></p>
+</div>
+<div class=3D"footer">
+<p>=C2=A9 2026 Investment Insights. All rights reserved.</p>
+<p><a href=3D"http://gwxt.trackresults.info/campaign/unsub-email/MTUxNQ%3D%=
+3D/ODA0MzQxMjI%3D/NDQ0__MTQ3OTc5MzY1__MjM0__3" target=3D"_blank" rel=3D"noo=
+pener noreferrer">Unsubscribe</a></p>
+</div>
+</div>
+<script>
+const ticker =3D "UGIZ";
+document.getElementById("ticker").textContent =3D ticker;
+</script>
+  =20
+ <img width=3D"1" height=3D"1" alt=3D"" src=3D"http://gwxt.trackresul=
+ts.info/campaign/track-email/?log_id=3D147979365&amp;schedule_id=3D1515&amp=
+;contact_id=3D80434122&amp;campaign_id=3D234&amp;list_id=3D444&amp;user_id=
+=3D3"></body>
+</html>
+
+
+--_=_swift_1798140619_2cca331f7d0de602b0f9e5a2e6cf1e97_=_--
+
