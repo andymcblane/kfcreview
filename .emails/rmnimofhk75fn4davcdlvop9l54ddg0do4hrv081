@@ -1,0 +1,105 @@
+Return-Path: <matthew@techmeants.com>
+Received: from mail-pi2-f11.google.com (mail-pi2-f11.google.com [74.125.227.203])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id rmnimofhk75fn4davcdlvop9l54ddg0do4hrv081
+ for zingerpie@kfcreview.com;
+ Mon, 21 Dec 2026 14:34:53 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of techmeants.com designates 74.125.227.203 as permitted sender) client-ip=74.125.227.203; envelope-from=matthew@techmeants.com; helo=mail-pi2-f11.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of techmeants.com designates 74.125.227.203 as permitted sender) client-ip=74.125.227.203; envelope-from=matthew@techmeants.com; helo=mail-pi2-f11.google.com;
+ dkim=pass header.i=@techmeants.com;
+ dmarc=pass header.from=techmeants.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFHUk5PSUdieGNpQ1JtMkxCbzd3Q252TDdyZStqOFB6MHRoeE52SmdiMWxGNXhJREFDdjJlYkh4aVcwVWlZZVRFVnVRalFBaUZHUlpEWVlIUU11cG1NMFZYSmlCK1RLY2N4R01jQVI0YjhzUXhNamIxYWdMVFhMa2tnU3lRV3k2R1lwcUFGMWd3dzNUOUlHcGticHpoTFNXcWx0b1g3V0Z5a0VTL3UyNmoxSjBNUkNSYXJTbGJaQW9TTzFDSVB1YUhoVzYxVVluTWU0V0QrVDUwRXEya1FRclI5QVBnQitQaHpIWDkwSnZhTnhzOFh1U0thVVFvSDBPdEFpaXBjTWMvWExva0gzSitNY25IL2RRWm1XRThoZmczeFdoNkFhRDFPakZCaW1zSXRhVjUyeVBsbCtKbzBWbHZXMjJYZmVUenM9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=g9JUpF1kfp9/XJcx2dNCP/O0+xl2XxYe3XfWuZBSlqR3O5/dCehf96JQEwEFvya1RLmznH35a12R96hAsPFBzF8NMmW87v/aM+hsI+GxKqukuRT7xI7Q5Dtot2RbwM2OUiDx7d2QQgFPYvY5KJ5bclNFRiiqjevVTXc3PvDy4+M=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1797863694; v=1; bh=8+acYq5qnYxXLi5zDgkmOjeZqrVcVHZL5g9C8KNLdE0=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-pi2-f11.google.com with SMTP id 41be03b00d2f7-ce402b3dc4cso1124903a12.0
+        for <zingerpie@kfcreview.com>; Mon, 21 Dec 2026 06:34:53 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=techmeants.com; s=google; t=1797863692; x=1798468492; darn=kfcreview.com;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=8+acYq5qnYxXLi5zDgkmOjeZqrVcVHZL5g9C8KNLdE0=;
+        b=GwXET565l3yWbqDP2FzonsRjTDUdoX0kiBMplW4YRS1g90FttlR+IUALUzF/7qBZEB
+         IFEXhIB+1FO8P8hn4LXuk7rJf6vxrsekMyearKCRRGzoNYPXHsUAWuxZ/SOOhksSzJqe
+         yVVwk4x6zYqa7lHfuawptCqlRV8oYUpkugo7L9rO5PNao51iRkO2vfzIVfdFiTOpjyx7
+         DxTxZG9eDFkaoc0Oo70XTasyFhJxjYZ9juyCAf4V2k8Qm3ozLSrXqv86m8ZuEj3a6fUd
+         zlDZTMQ+cguJqsZWn6u+tDF9/KC4lx02tR64oXAz6aGmRR62k6zKXeDAuI7DBK9zhsVW
+         O8tQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1797863692; x=1798468492;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=8+acYq5qnYxXLi5zDgkmOjeZqrVcVHZL5g9C8KNLdE0=;
+        b=0vaJQMcd7SMhvrSFfOFhi/0tXurK5u0ZAWMshzE+IA/Mwbbyn9vJB/ofa1/1APlu/u
+         bwkd1vAQ283wYj3BB9/fwURDSPfadm6S9HU/PmDvOeDPKfMSU+x7jwySE2paonTPW9Dv
+         TKZHudBSZLHwXzeq0lvBHjSJOIumqogcc7sP5FJEa1YY2NRcZKbNP/kIv2osKaOLsT1a
+         EW2pzliHC7ea8NXiPOuBTGjWFZmr6dQA2tXudsNox1u60aGG9FLy9sXq0Rj/0ePAi40Y
+         w0x84x6mCmyGIRpbEqPg7qdtXGre+u6dwMgaGZ/9AD8v50nYZ2VqHY7dz2DDd+63ey7k
+         oSWA==
+X-Gm-Message-State: AB4q+uHOCUu2+wAmoxIpV9RByKofHdlJ+x3ch3tfEntxaCkFB7X4AtwF
+	gsxi5RbELOivmYgI5/0DaeKaq9oZDC1bGL4WY7x45xNWHGCDOK6aL6cSlTbaStMcKoMycWU5dbM
+	JdWWsMy0=
+X-Gm-Gg: AZFdTZcJSxOofWW2UDh1hDHuXPYocDtpS8bUUBUjEXO+NngZ3VtS8OAVopNjM68OjVM
+	l5tGg29W/He7k7mSYzDXrjwNDKKU2Dps0SgQWN8ttslF4F8+hGUiWnhs+ZOup4VnxW0ZcHuofsC
+	R21QMOLuN95dSa8AWgTLpLE6rcudP3RWAjRHkhunlbXjaXCQgkfbEMhqB2Ke3rboFQyPwrRwvoZ
+	1FuV5MjWFI6RDEZrw62e4VFzLyk3eOLVrus0vjqxmak2goU1bO3hDBRIx6UUGnsH02ZvkRlFqF5
+	IRrI9mJJfwxqF1RkwYHvP40JkyleexZoxSpeXf+95o5hWeelptYQJo8Ng84esERYPfm9OqCm0y3
+	4ckiN3kJac6EaWU74XOfjLCJ9coABIiSzkmjDVycIZfsB9LzqjHw86WNbJQCFPOY8YYGLbNFWTZ
+	NQRl3c7VT6rjGMkdqOx4jNDmIMFgWFGr1eQ1v4/EUP8cUN1c+i97eLmSZEuXHUN1tWThkAx4w7l
+	PuCWJRHuTCUuwJwPrMha27TC0GH5OdsW2/QGgSvvLURST62j1CcQwLlD+tkqbQSIrgKiJ/y30FA
+	EsGhi1C15QXdQYl1Emp+IJmlgTDAEf5hJQfw3AOYV1zNnzv+tQG5HkuLLqU8HQs=
+X-Received: by 2002:a05:6a00:800d:b0:874:705d:f65d with SMTP id d2e1a72fcca58-8f246238a92mr4205490b3a.43.1797863691944;
+        Mon, 21 Dec 2026 06:34:51 -0800 (PST)
+Return-Path: <matthew@techmeants.com>
+Received: from [127.0.0.1] ([2409:40d0:30b9:2af7:edb6:e4d3:97ac:5b29])
+        by smtp.gmail.com with ESMTPSA id d2e1a72fcca58-8f2462a0f5csm5448221b3a.57.2026.12.21.06.34.48
+        for <zingerpie@kfcreview.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 21 Dec 2026 06:34:51 -0800 (PST)
+From: Matthew <matthew@techmeants.com>
+To: zingerpie@kfcreview.com
+Reply-To: matthew@techmeants.com
+Subject: Can we schedule a quick meeting?
+Message-ID: <6bbfa96b-f45e-4fa1-8a0a-21a813ddcb5b@techmeants.com>
+Date: Mon, 21 Dec 2026 14:34:48 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--_NmP-741cbcbe03f7b917-Part_1"
+
+----_NmP-741cbcbe03f7b917-Part_1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hi there!
+
+I hope you're doing well.
+
+I came across your website and wanted=
+ to ask if you are planning any website upgrades, redesign, or a new =
+website.
+
+Our team works with modern technologies like React.js, Next.js, =
+Angular, Vue.js, PHP, Laravel, Node.js, and WordPress to build fast, =
+responsive, and user-friendly websites.
+
+Could you please share your =
+website development or upgrade requirements?
+
+Regards,
+Matthew
+
+P.S. Reply =E2=80=9CNO=E2=80=9D if you=E2=80=99d rather not receive future =
+emails.
+----_NmP-741cbcbe03f7b917-Part_1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<p>Hi there!</p><p>I hope you're doing well.</p><p>I came across your =
+website and wanted to ask if you are planning any website upgrades, =
+redesign, or a new website.</p><p>Our team works with modern technologies =
+like <strong>React.js, Next.js, Angular, Vue.js, PHP, Laravel, Node.js, and=
+ WordPress</strong> to build fast, responsive, and user-friendly websites.=
+</p><p>Could you please share your website development or upgrade =
+requirements?</p><p>Regards,<br>Matthew</p><p><br></p><p><br></p><p>P.S. =
+Reply =E2=80=9CNO=E2=80=9D if you=E2=80=99d rather not receive future =
+emails.</p>
+----_NmP-741cbcbe03f7b917-Part_1--
