@@ -1,0 +1,102 @@
+Return-Path: <nathan.collins@betainfotech.com>
+Received: from mail-pj2-f10.google.com (mail-pj2-f10.google.com [74.125.227.138])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id 9nvishr5u21kohco4l83mdrs3rvm3isoo3r6kl01
+ for zingerpie@kfcreview.com;
+ Sun, 29 Nov 2026 04:37:46 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of betainfotech.com designates 74.125.227.138 as permitted sender) client-ip=74.125.227.138; envelope-from=nathan.collins@betainfotech.com; helo=mail-pj2-f10.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of betainfotech.com designates 74.125.227.138 as permitted sender) client-ip=74.125.227.138; envelope-from=nathan.collins@betainfotech.com; helo=mail-pj2-f10.google.com;
+ dkim=pass header.i=@betainfotech.com;
+ dmarc=none header.from=betainfotech.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFGZUY4UWZUOFN1cEZ6M2VGRkovdFliRkZtRDJtZ0UxTHl3RUVuS2xFZVhWcytSdE41bzRZUWdnRVkxV1dUcitYTG84RUZPMWJNQ2hwRUo2b1VXa3gzcHVERmdTQ2pnRC95NU5HOFlZdnRVdWJ2bDQ3N3UvWWFYMTd3OEwraWJ5MStneWZjTmRWZHhNbzlHUmNrOXNZOXRyM1pjdEZuV0gzY043SkZTcDNHakJvMS81QkxiQmNFUzRrQzdaOFpLQWxRUlVDUmhaKzNMOGRxRzFjOXhTQklFYU96cDJ0MDNxMUl0QjdGNmhhVVBYbUROanNkWk1FWlZYWDRPRlh4VGgrcjJzRU9pUHkwQjdhVVMraldGMkh1dnJWYmRLZXoxZkRFL0ZlKzZhd1NnU2hQMHBncVl2QjRpSUxjSll5WWQyWDA9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=RACJFI60A5t3VG7GASiAwJZ6PYcboI36V7N6uZo+NvnW7S35UA03mRWlNueb0KPdlaqIcKXw5w8Psry1GFhFEtW+lsv4K+4ax5SXdWXEjhTUu6ms/9F/nsSbBS+2wJjohrt+TgdYTA34UoiYHZpQjPGL2hPU7r2DR1KtFviytEs=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1795927066; v=1; bh=Fnl9lDo8F+DBwcwj1qBTVEDpvuLCoE0WVlVX+c7VBos=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-pj2-f10.google.com with SMTP id 98e67ed59e1d1-3b3bbd46625so2577954a91.1
+        for <zingerpie@kfcreview.com>; Sat, 28 Nov 2026 20:37:46 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=betainfotech.com; s=google; t=1795927065; x=1796531865; darn=kfcreview.com;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=Fnl9lDo8F+DBwcwj1qBTVEDpvuLCoE0WVlVX+c7VBos=;
+        b=YRUXYpMsVGdvVAW6Q4dczB99x2y2u3DrH5IBxOKX5ffB6oaPHy3d/913u5hSRKXvni
+         TeXzhh9e/B6/CGWDYYJr3H/D1GjoC0crWUmsce9ciJjpG5XPNLHMnz8/P+7HThErsyRp
+         M8vOEbgtE1cd+NZw3sBs1fQo8aaIE1pNbnyB9RQeX7jH4KXbnzjXrA7xzWn0kfFfhJRZ
+         p156REBgyGqinLuwqpClcNYa26J5J5kpCOIb29BFgpTYDDqTq8ewwP9xM/A6FCFRtz4y
+         84UEtovUXbfjDp9zrVgOeIuZ5zm8F7oNMYRqn96B6DPoJYQpFYhtiw2d28rtxygRGMl2
+         QgSw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1795927065; x=1796531865;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=Fnl9lDo8F+DBwcwj1qBTVEDpvuLCoE0WVlVX+c7VBos=;
+        b=IpPkhHvrYH1glmukXaYQEd0pNRQyC2yg+Yos7h0USx1m1YX8hINoU6ZzfYROm4QYeD
+         W8K+tjrIqm/iT46sHymUi8QY7NSYfezZYEiEXQUAJFfj0QiHjlau5uVWRjoerl5QvvJb
+         +2MoIWMx39q3N5RCqUXEXOSLWayzTVksPE/kZ9mYCrclXVXWw3uxX/eW1EkLiT2AjtWA
+         gLIbmeuB/ADPCNhHl93X6xPQgot6IVCoVP/aSR8TM0mys6romD3xlxlLIpCygU3elmFX
+         /VQYwvXXuXmebI0i2v0T7i8/25/jv0I4aLNwzsTSnn/n24f8i8z3ly3QlRT4hOBPvNQt
+         Ma/Q==
+X-Gm-Message-State: APuU4Z/0MRpNwFkinfhlj6rnAhX086T2t7fN2VWh24M0KxTyn61DbYwx
+	TcNkr092akOg35z2hq5Z0DxuxbJnuE6GcO6Dp5LHL82+cv27PjaIb61i8nn2hyuJjGxPP/k47hU
+	CPpC2gEo=
+X-Gm-Gg: AZFdTZf0ryxnVtcC2e8iK09Cq1PjTE74lJu1kaxqmr5dq9jpkgiaZvGPM/S+UHexCTH
+	YeoDRqJErD5NrFDOoEuYckuBkMtODEtZpQjvZ2G+rYU/mznRC16PlEsprzn3BcJIK8c1ogVYdDF
+	R5542EkO8zsgq7ddaNhZXa7l0+Q0x82pXWAR5eB6QpKQCkD2mcpKJT1TVtBWaJk2093vrW8FqvS
+	B8fs6P18Wytlzzw+bgzoWb82050wqHxWrvYHxtFBiTpzrZZTzsAIFmYFbcJ7t5L8CHxv+YD18mX
+	LOwCBbpB6ztgtDSRqzLPV4rXeEZwBuSa4owMO3GGNECuIkRiUpx8a5AEbcEEMfcCDie6EKFkKvq
+	FwTHw559Kx0Y3XpyfGL4KIBVlVJ//6hnNdE3J6820P6pWQnESOriZJSm9bTnryFtPnYH54b9TJC
+	eaoEoDCA+zgwb6JKKBn0GRrqkgqsg6/G+HDZ67AUO0Sn9rbqkjd5TeEgnhe+yIYU04l3WeQgZ7Q
+	62Opbclwdxq+gx+tN3tphHATsVb986s0sit6TF5RLKKYNjREVTaAja/Vj/KiQLQ+wEj7Yx8wAr6
+	ltp5XnHRF/jglXhr7NA8UYH+6VKlxPqUHw7Ma7h6xkjGuH88Kqz1Kas=
+X-Received: by 2002:a17:90b:3d4d:b0:3b0:a511:fb75 with SMTP id 98e67ed59e1d1-3b41c95b149mr29119296a91.40.1795927065431;
+        Sat, 28 Nov 2026 20:37:45 -0800 (PST)
+Return-Path: <nathan.collins@betainfotech.com>
+Received: from [127.0.0.1] ([122.161.49.133])
+        by smtp.gmail.com with ESMTPSA id 98e67ed59e1d1-3b405d639fdsm49056190a91.10.2026.11.28.20.37.44
+        for <zingerpie@kfcreview.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Sat, 28 Nov 2026 20:37:45 -0800 (PST)
+From: Nathan <nathan.collins@betainfotech.com>
+To: zingerpie@kfcreview.com
+Reply-To: nathan.collins@betainfotech.com
+Subject: App Idea for ? -  www.kfcreview.com
+Message-ID: <42152e9e-2f40-4553-90a1-fa72ff032b58@betainfotech.com>
+Date: Sun, 29 Nov 2026 04:37:42 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--_NmP-bee3f627374c71c9-Part_1"
+
+----_NmP-bee3f627374c71c9-Part_1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hello www.=E2=80=8Bkfcreview=E2=80=8B.com,
+
+Are you planning to develop a =
+new mobile app, update an existing one, add new features, or integrate AI =
+into your app?
+
+We can help you with app development, upgrades, custom =
+features, and AI integration.
+
+Just share a few details about your idea or =
+requirements. I'll prepare a suitable solution and provide you with the =
+estimated cost and timeline.
+
+Would you be open to sharing your =
+requirements?
+
+Best regards,
+Nathan
+----_NmP-bee3f627374c71c9-Part_1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<p>Hello www.&#8203;kfcreview&#8203;.com,</p><p>Are you planning to develop=
+ <strong>a new mobile app, update an existing one, add new features, or =
+integrate AI into your app</strong>?</p><p>We can help you with app =
+development, upgrades, custom features, and AI integration.</p><p>Just =
+share a few details about your <strong>idea or requirements</strong>. I'll =
+prepare a suitable solution and provide you with the estimated cost and =
+timeline.</p><p>Would you be open to sharing your requirements?=
+</p><p><strong>Best regards,</strong><br>Nathan</p>
+----_NmP-bee3f627374c71c9-Part_1--
