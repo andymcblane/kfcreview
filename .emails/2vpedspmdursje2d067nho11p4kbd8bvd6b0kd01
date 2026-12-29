@@ -1,0 +1,85 @@
+Return-Path: <liam.carter@twinfotech.info>
+Received: from mail-pj2-f4.google.com (mail-pj2-f4.google.com [74.125.227.132])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id 2vpedspmdursje2d067nho11p4kbd8bvd6b0kd01
+ for zingerpie@kfcreview.com;
+ Mon, 21 Dec 2026 10:10:44 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of twinfotech.info designates 74.125.227.132 as permitted sender) client-ip=74.125.227.132; envelope-from=liam.carter@twinfotech.info; helo=mail-pj2-f4.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of twinfotech.info designates 74.125.227.132 as permitted sender) client-ip=74.125.227.132; envelope-from=liam.carter@twinfotech.info; helo=mail-pj2-f4.google.com;
+ dkim=pass header.i=@twinfotech.info;
+ dmarc=pass header.from=twinfotech.info;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFFU2IveGluZ1daUVRzbXZuRDNGS3c5VDdMR0JhT3M4VnNQWWU2QWd4Z2lQV1FIY0NST04vRG1rM1ZJTkZpV0dHbmFpMHBPVEZ3TXdNUDlqNGp2UWFGZUh4Vi9JZVNHVVBaSzNZWktsZUx0NjNoSUFqRVdwU0ZrQ1hVd0g0UVk3dVVUeUJBdUxlWDU3WVlaUXkvOUpyZEFBek1GWUtieDVqbDdkRWdBUWNCbGs1dDduR0VPbVZSbHRpdnl6Q081bnZZT2puUTV5ZUk5a3BSRFB4Y1pUNXRPZUR1MWFTNlhjQytzNDhOYmR5dmt1OHllUzZhV1lEbW5IYnIwcjJBY0ZQYytXRGQxbk0yTiswNWlVcHRuaTZYOGhrVWY0K0NnSDFQaE51ekkxWmN1UHJVN2t5VnV2aStMdzNoQWdSdXRlYVE9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=pr/8EdyxGE1OvzmWtCiR11keoNLeYsms9kF/nhYonTbZm+He0Z9W3hHrVDK3Fr41qKiBvWzy3YvLBfzTDzy4xGj4hrwR4N2uBQaqVPIzquzb+3BGeHsn4tySwIEW/F7lcNpIYWZGpUzRV2EUrUOvVN34WzOYHN3ivygWloNmtMw=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1797847844; v=1; bh=Q/BYysLaFP3ctA5SYiCFuXMTINC+20w4sk3L8Q7VpGY=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-pj2-f4.google.com with SMTP id 98e67ed59e1d1-3b426133d98so1242123a91.1
+        for <zingerpie@kfcreview.com>; Mon, 21 Dec 2026 02:10:44 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=twinfotech.info; s=google; t=1797847843; x=1798452643; darn=kfcreview.com;
+        h=content-type:mime-version:content-transfer-encoding:date:message-id
+         :subject:reply-to:to:from:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=Q/BYysLaFP3ctA5SYiCFuXMTINC+20w4sk3L8Q7VpGY=;
+        b=sM8ntzUGx+3bp7cDca15KRvjHwz/HwQ7qp20ysv0/g78lGSi4n4hLVOVno81JVI193
+         RIBnQjSM8tjAMAj7hVZhlMp+gDzuhqBZk2ZCbV3QeSCWkDQHgydd9WHC6mkgXZRmYPqM
+         52+heQCdxz3nnea2SaoqoYfHBgtbJYPpQK+NxKUtUi6tJs7RoEX+3UlUwjaWJWaAP9ll
+         OxpkfxmSsaOKosP/+4Zgpm9lkTUKjSfjUhGoOkDl1cBirC4KRxIdWk6v+VOzLLmcWq26
+         0ma3RdQdpFMWRColfEkA3BzyQnPyCquCy1WgSoJ+GlUawaY/vCg09fiPpz5zmRsFrg5Q
+         mZJg==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1797847843; x=1798452643;
+        h=content-type:mime-version:content-transfer-encoding:date:message-id
+         :subject:reply-to:to:from:x-gm-gg:x-gm-message-state:from:to:cc
+         :subject:date:message-id:reply-to:content-type;
+        bh=Q/BYysLaFP3ctA5SYiCFuXMTINC+20w4sk3L8Q7VpGY=;
+        b=llKlrCJBEZOmeK6w6dULawg8TejceOTTLPST7FbIFeJDBxYivRB77eNhVhqcBk2Fq2
+         6ok7aW2DV8REPRILoPltojP31Iq+nwpyJXN8cTTzkeLJVhD1Ah7PJMvUHY+OjnG0mjCv
+         jexQlg0wSlYWztuEIsGJgEqFjooW97YgvC5HFCnr6onrKaCoYBgRcSYlmCRes04t8Pi2
+         z//o2QtG90moch+p00/oZJSkoY2N4OooHFEqYWYzxLUL+sFihI/wKDhJCUSqLkWmdkMC
+         jMZHBxX/2HOYiTnrFMbHHLl8Ysvi9/mpeuwPjPb3/63TLhNXtVYCFBQ8ZaHrsWzwpUkN
+         RnQA==
+X-Gm-Message-State: AB4q+uH5dVTixz90y7T9/ehBMfedex2KdWry/R266r5b7pbJZsAWccFm
+	HpxjrT8kVyJ8mRlY5eMKdXjvVH5ClQT7/p6N6N5tEqBq/OysNT+KxpWD9WdLRfqssGcGZk+v3ai
+	EAxTeePw=
+X-Gm-Gg: AZFdTZfFItSo9F/6YDGJEuVEFtkgYy4+wJCbZVzPh5QdOTbRTpV2BlZor5tCK0WD/u/
+	EeBULgvfYQn+2+7kdIHKaJ3EQqWl9M6w/Tx1lfILAkRhbvakkeaDP2CJ3rSGbSSdNEYp9mc56ss
+	WxeXzuo2h66q3rRctXaPYFuMW/OSjf+Kh8ToNlpFM2NcXnWPX6CS+DZC1Mkh4MXn0S5bcUEyF5z
+	mNlVxEy8hqC+y8oq9hJdvxhBkZhpfPRwuhV5rTJ8GY17+tA9Foy7QzWQMc0PsCAm2jE9U3l4OD8
+	eeuAkiwDSnt2X2rP/aayXLZelvcJawr+P+7UDh6wcxXN0Vz9dat4WtR3QHoRn51Y8zbRxe/dMh7
+	xWJMV6k2MSA9nXihSiLqWEw/iyClbSl1s9+J5fi1hZxzp3k7LPuAFLywEpMRBa0EAHyh9bzTCZX
+	gH4lqagqlsfsV2kNyZhCkuPVJX8iWMz5/m97P2azwIetjs7JXpOiUTY8/mf4E66as+aMd/HhR9F
+	JHVICWxHzgYe4WcHAvuDu11Vu9MpByk4LmxynfL6QdkXPufJWb6m7I0jmY/aJTVZdQ6XshPNAV2
+	DmtJTtOAhgdpAMsNtz0vdlWbx0/Mu8kaWhtpQOEiDj3+Co8kf7U3M/OTvPPDTlj+IpST2aLL8/g
+	4Lup+i1e7eSGt842w
+X-Received: by 2002:a17:90b:4ecd:b0:3bb:7416:20f6 with SMTP id 98e67ed59e1d1-3bb74162eb0mr3231822a91.19.1797847843254;
+        Mon, 21 Dec 2026 02:10:43 -0800 (PST)
+Return-Path: <liam.carter@twinfotech.info>
+Received: from [127.0.0.1] ([122.161.65.181])
+        by smtp.gmail.com with ESMTPSA id 98e67ed59e1d1-3b9a6afba3asm11501547a91.6.2026.12.21.02.10.40
+        for <zingerpie@kfcreview.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 21 Dec 2026 02:10:42 -0800 (PST)
+From: Liam <liam.carter@twinfotech.info>
+To: zingerpie@kfcreview.com
+Reply-To: liam.carter@twinfotech.info
+Subject: Need SEO Services?
+Message-ID: <93071c17-eafa-488a-91f0-3785cad0414e@twinfotech.info>
+Date: Mon, 21 Dec 2026 10:10:39 +0000
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hi,
+
+I wanted to ask if you=E2=80=99re currently looking to improve your =
+website=E2=80=99s visibility on Google.
+
+We help businesses strengthen =
+their SEO with practical work on keyword targeting, on-page improvements, =
+technical issues, and content opportunities.
+
+If this is something =
+you=E2=80=99re considering, I can send over our SEO packages and a quote =
+based on your website.
+
+Regards,
+
+Liam
