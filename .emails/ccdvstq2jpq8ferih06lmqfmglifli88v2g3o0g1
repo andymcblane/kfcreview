@@ -1,0 +1,364 @@
+Return-Path: <noreply-zingerpie=kfcreview.com-zingerpie=kfcreview.com@topnewsonline.info>
+Received: from kjll186.gopostbro.com ([108.175.1.186])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id ccdvstq2jpq8ferih06lmqfmglifli88v2g3o0g1
+ for zingerpie@kfcreview.com;
+ Mon, 28 Dec 2026 09:45:59 +0000 (UTC)
+Received-SPF: fail (spfCheck: domain of topnewsonline.info does not designate 108.175.1.186 as permitted sender) client-ip=108.175.1.186; envelope-from=noreply-zingerpie=kfcreview.com-zingerpie=kfcreview.com@topnewsonline.info; helo=kjll186.gopostbro.com;
+Authentication-Results: amazonses.com;
+ spf=fail (spfCheck: domain of topnewsonline.info does not designate 108.175.1.186 as permitted sender) client-ip=108.175.1.186; envelope-from=noreply-zingerpie=kfcreview.com-zingerpie=kfcreview.com@topnewsonline.info; helo=kjll186.gopostbro.com;
+ dkim=pass header.i=@topnewsonline.info;
+ dmarc=pass header.from=topnewsonline.info;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFGdCtJMG9NY2w2SnIxc2xPRU9lMEoyQTd2UjRjUklaeERuMlN6VjZxN3JObHJwdXZBZktKVzFzVmpjMmRmSXd6UW5YeXA5bDNoTWNqQ0xJdDhqL1Y5Y201NkxPb2NxQk45bTI5eU40eHYrZHBWTVAxVkpYOFl4bEQzMGVlcnZOOEc5eXNKazEvR2o5SGR1WlBUR0ZjK3ZqSHhZdStuLy80bEprZE1jNFA3SUU2QzZQY3I2UTA4TElGaGtMZFYrL05xOTJ4SlJ4aTZTazVqTWI0TXp0MXdvSHJmdGI1YlVLWFoxQTZ1bUNPVWRSWTN4RWJpQUhteGhLOW5scUZ4SnFzWnlWcnl0dGJUU0ZiV2trMklQVkNzSHV1VjR3RUJ6Y1pVVUQvNXd4ZGRMWkFIWjBRaU5hT2tDTmNGNTFJVjV1SXJ2eTdGTkFzcXV4cjRMUm0vejUwRGhPUDdkWWNKTzZLb1V4elcwY0NyTlMwYThxMklMc1BnYVlUOVY1aTRtWGRZPQ==
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=P5IQ0FFTbKYFDbSlXaLb2qiBjVcfkNS//fPsrlcruxYS8PLhdSUut70YLCJE4oYCEbrKvoXyjRTliKHKt8pYnnTGxJ/4YwtkzDP4rgv9cVVPbwP2vTCa0bzQvYWHK+P/hx574akkrbOUPc85IlOCfUdzomz3YtszKmuRAC+3tKw=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1798451159; v=1; bh=9LzZV8YJnnjHnjkQbibQQnpp76e/NLn+GKvhQJODM1I=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+DKIM-Signature: v=1; a=rsa-sha256;
+ bh=9LzZV8YJnnjHnjkQbibQQnpp76e/NLn+GKvhQJODM1I=; d=topnewsonline.info;
+ h=Message-ID: Date: Subject: From: Reply-To: To: MIME-Version: Content-Type;
+ i=@topnewsonline.info; s=pgs; t=1798451157;
+ b=HOYtaESpUwoMQc9K9tOMzNkds2C6SdrsrkMgVK+PA6PMlAIPsS5qDPwJEg6RdRcznzJ/1sB9w
+ 4QNiip35baFmHhIYa2X3GpWNedKFfoWIMV2ApXq5WFLRpCmTr0wsqvIx/Ts04seKQnU1Gicxn
+ mVVGOdg4uQT+gRUVJBNZ++9m5z39memrEapUf93zbiDO+RTepK5AUU7kH7/3KQ0exm/3mbHcY
+ Sy5t/mFhCQk05r5KeJcithd78cu4P+VzQNO8FeE8OtnkuaOPBGn8uThFYLQKLyPf7QIpxDOnK
+ DByaOHJ5RpRohBvpUg9qHbulJfPhhJXUDcM8OvmI0e6nlxHb3JJLCZ1+8C4S9P/79omnNmgZm
+ BDOPbyuLoI1i3q6pQTBgpM8rPSZ6lpiX5g615JM5QFg7xkVi7QWSi0BcL6YVBJLMFm9MI6ehE
+ Qq9/dicpbZu425hLaHVv5YdrbZxqbFBm66axz9maiKKy/7jH9+GnKInx6TgdTfECCf0cgd+s7
+ MW1hmYq+8nHZbdb3/ZMhJ/vRJQRWaRRIkw84/cpQKmsi+mj0umd9KzTeTZnigBrplKCJeScHH
+ PHB8Lp0drQTFkgFY2b5VcKQXmNI+5roXtjXajOjMd1Zmy266Gj9lZzInSS3M4kz8Yhnzhk41G
+ E3THcssobtCqNI9h7pBomkFmoA=
+Message-ID: <9-8eZ1LqkvapAd-UsU4tXixM6z8@topnewsonline.info>
+Date: Mon, 28 Dec 2026 09:45:57 +0000
+Subject: The Verdict Has a Body Count
+From: Phillip McGreer <noreply@topnewsonline.info>
+Reply-To: noreply@topnewsonline.info
+To: zingerpie@kfcreview.com
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="_=_swift_1798451157_b776ce1e19590f3081584c7fe54d1c03_=_"
+x-var: 149903412-67971159-1228-218-26-352-9-18
+x-logid: 149903412
+
+
+--_=_swift_1798451157_b776ce1e19590f3081584c7fe54d1c03_=_
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+http://dsj.topnewsonline.info/web-view/c2NoZWR1bGVfY2FtcGFpZ25faWQlM0QxMjI4=
+JTI2aWQlM0QyMTglMjZzdWJzY3JpYmVyX2lkJTN=3D
+ENjc5NzExNTklMjZmcm9tX25hbWUlM0RQaGlsbGlwK01jR3JlZXIlMjZ0byUzRHppbmdlcnBpZS=
+=3D
+U0MGtmY3Jldmlldy5jb20lMjZmcm9tX2VtYWlsJTNEbm9yZXBseSU0MHRvcG5ld3NvbmxpbmUua=
+=3D
+W5mbyUyNnJlcGx5X2VtYWlsJTNEJTI2ZG9tYWluX3VybCUzRGh0dHAlM0ElMkYlMkZkc2oudG9w=
+=3D
+bmV3c29ubGluZS5pbmZvJTI2bGlzdF9pZCUzRDM1MiUyNmxpc3RfbmFtZSUzRE1hc3RlcitMaXN=
+=3D
+0KzIwMjYtMTAtMjgrLStCYXRjaCs2MSUyNnR5cGUlM0RjYW1wYWlnbg=3D3D=3D3D
+
+--_=_swift_1798451157_b776ce1e19590f3081584c7fe54d1c03_=_
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang=3D"en" xmlns=3D=
+"http://www.w3.org/1999/xhtml"><head><meta http-equiv=3D"Content-type" cont=
+ent=3D"text/html; charset=3DUTF-8"></head>
+<head><meta charset=3D"UTF-8"><meta name=3D"viewport" content=3D"width=3Dde=
+vice-width, initial-scale=3D1.0"><meta http-equiv=3D"X-UA-Compatible" conte=
+nt=3D"IE=3Dedge">
+=09<title>Don't Shoot the Jury =E2=80=94 New Legal Thriller</title>
+=09<link href=3D"https://fonts.googleapis.com" rel=3D"preconnect">
+=09<link href=3D"https://fonts.googleapis.com/css2?family=3DLibre+Caslon+Di=
+splay&amp;family=3DInter:wght@400;600;700&amp;display=3Dswap" rel=3D"styles=
+heet">
+=09<style type=3D"text/css">body,table,td,a{-webkit-text-size-adjust:100%;-=
+ms-text-size-adjust:100%;}
+  table,td{mso-table-lspace:0pt;mso-table-rspace:0pt;}
+  img{-ms-interpolation-mode:bicubic;border:0;height:auto;line-height:100%;=
+outline:none;text-decoration:none;}
+  body{margin:0;padding:0;width:100%!important;}
+  a{color:#b0692a;}
+  @media only screen and (max-width:600px){
+    .wrap{width:100%!important;}
+    .pad{padding-left:22px!important;padding-right:22px!important;}
+    .h1{font-size:30px!important;line-height:1.15!important;}
+    .cover{width:190px!important;}
+  }
+=09</style>
+</head>
+<body>=20
+<div style=3D"display:none;max-height:0;overflow:hidden;mso-hide:all;font-s=
+ize:1px;line-height:1px;color:#f7f5f1;">A legal thriller set in Tucson =
+=E2=80=94 a jury caught between the Cartel and the Neo-Nazis. Out now in pa=
+perback &amp; eBook.</div>
+
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" style=3D"background-color:#f7f5f1;" width=3D"100%">
+=09<tbody>
+=09=09<tr>
+=09=09=09<td align=3D"center" style=3D"padding:26px 12px;">
+=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"w=
+rap" role=3D"presentation" style=3D"width:600px;max-width:600px;background-=
+color:#ffffff;border:1px solid #e3ddd2;border-radius:16px;overflow:hidden;"=
+ width=3D"600">
+=09=09=09=09<tbody>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td class=3D"pad" style=3D"padding:22px 30px;border-botto=
+m:1px solid #e3ddd2;">
+=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation">
+=09=09=09=09=09=09=09<tbody>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"vertical-align:middle;">
+=09=09=09=09=09=09=09=09=09<div style=3D"width:36px;height:36px;background-=
+color:#173257;border-radius:8px;color:#ffffff;font-family:Arial,Helvetica,s=
+ans-serif;font-weight:800;font-size:13px;line-height:36px;text-align:center=
+;">PM</div>
+=09=09=09=09=09=09=09=09=09</td>
+=09=09=09=09=09=09=09=09=09<td style=3D"vertical-align:middle;padding-left:=
+12px;font-family:'Libre Caslon Display',Georgia,'Times New Roman',serif;fon=
+t-size:20px;color:#191c21;">Phillip McGreer</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09</tbody>
+=09=09=09=09=09=09</table>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td align=3D"center" class=3D"pad" style=3D"padding:38px =
+40px 8px 40px;">
+=09=09=09=09=09=09<div style=3D"font-family:Arial,Helvetica,sans-serif;font=
+-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#b0692a;font=
+-weight:700;">A Novel =C2=B7 Legal Thriller</div>
+
+=09=09=09=09=09=09<h1 class=3D"h1" style=3D"margin:16px 0 0 0;font-family:'=
+Libre Caslon Display',Georgia,'Times New Roman',serif;font-weight:400;font-=
+size:40px;line-height:1.12;color:#191c21;letter-spacing:-.01em;">Don't Shoo=
+t<br>
+=09=09=09=09=09=09<span style=3D"font-style:italic;color:#b0692a;">the Jury=
+</span></h1>
+
+=09=09=09=09=09=09<p style=3D"margin:18px 0 0 0;font-family:'Inter',-apple-=
+system,'Segoe UI',Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6=
+;color:#3d434c;max-width:460px;">A neo-Nazi stands accused of murdering a S=
+inaloa Cartel sex-trafficker =E2=80=94 and the jurors are caught in the cro=
+sshairs.</p>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td align=3D"center" style=3D"padding:26px 40px 6px 40px;=
+"><a href=3D"http://dsj.topnewsonline.info/campaign/clicked/?log_id=3DMTQ5O=
+TAzNDEy&amp;schedule_id=3DMTIyOA%3D%3D&amp;contact_id=3DNjc5NzExNTk%3D&amp;=
+campaign_id=3DMjE4&amp;list_id=3D352&amp;link_id=3D3028&amp;user_id=3D9&amp=
+;url=3DaHR0cHMlM0ElMkYlMkZwaGlsbGlwbWNncmVlci5jb20lMkYlM0Z1dG1fc291cmNlJTNE=
+ZW1haWwlMjZ1dG1fbWVkaXVtJTNEZW1haWwlMjZ1dG1fY2FtcGFpZ24lM0Rkb250X3Nob290X2x=
+hdW5jaA=3D=3D" style=3D"text-decoration:none;" target=3D"_blank"><img alt=
+=3D"Don't Shoot the Jury by Phillip McGreer =E2=80=94 book cover" class=3D"=
+cover" src=3D"http://dsj.topnewsonline.info/storage/users/2/media/images/em=
+ail-cover-v2.jpg" style=3D"display: block; width: 230px; max-width: 230px; =
+height: 351px; border-radius: 10px; box-shadow: rgba(20, 25, 35, 0.45) 0px =
+24px 48px -22px;"> </a></td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td align=3D"center" style=3D"padding:22px 40px 6px 40px;=
+">
+=09=09=09=09=09=09<table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" role=3D"presentation">
+=09=09=09=09=09=09=09<tbody>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td align=3D"center" bgcolor=3D"#b0692a" style=
+=3D"border-radius:8px;background-color:#b0692a;"><a href=3D"http://dsj.topn=
+ewsonline.info/campaign/clicked/?log_id=3DMTQ5OTAzNDEy&amp;schedule_id=3DMT=
+IyOA%3D%3D&amp;contact_id=3DNjc5NzExNTk%3D&amp;campaign_id=3DMjE4&amp;list_=
+id=3D352&amp;link_id=3D3024&amp;user_id=3D9&amp;url=3DaHR0cHMlM0ElMkYlMkZ3d=
+3cuYW1hem9uLmNvbSUyRkRvbnQtU2hvb3QtSnVyeS1QaGlsbGlwLU1jR3JlZXIlMkZkcCUyRkIw=
+RkRSRDdLVEwlMkYlM0ZhdXRob3ItZm9sbG93JTNEQjBGRENXOTNaUQ=3D=3D" style=3D"disp=
+lay:inline-block;padding:15px 30px;font-family:Arial,Helvetica,sans-serif;f=
+ont-size:16px;font-weight:700;color:#ffffff;text-decoration:none;border-rad=
+ius:8px;" target=3D"_blank">Buy on Amazon =E2=86=92</a></td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"height:10px;line-height:10px;font-s=
+ize:0;">=C2=A0</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td align=3D"center" bgcolor=3D"#3f9b3f" style=
+=3D"border-radius:8px;background-color:#3f9b3f;"><a href=3D"http://dsj.topn=
+ewsonline.info/campaign/clicked/?log_id=3DMTQ5OTAzNDEy&amp;schedule_id=3DMT=
+IyOA%3D%3D&amp;contact_id=3DNjc5NzExNTk%3D&amp;campaign_id=3DMjE4&amp;list_=
+id=3D352&amp;link_id=3D3026&amp;user_id=3D9&amp;url=3DaHR0cHMlM0ElMkYlMkZmc=
+mFuY2llYW5kZmluY2guaW5kaWVsaXRlLm9yZyUyRmJvb2slMkY5Nzk4OTk4NjQ1OTA3" style=
+=3D"display:inline-block;padding:15px 30px;font-family:Arial,Helvetica,sans=
+-serif;font-size:16px;font-weight:700;color:#ffffff;text-decoration:none;bo=
+rder-radius:8px;" target=3D"_blank">Buy on Indie =E2=86=92</a></td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09</tbody>
+=09=09=09=09=09=09</table>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td align=3D"center" style=3D"padding:16px 40px 0 40px;">
+=09=09=09=09=09=09<p style=3D"margin:0;font-family:Arial,Helvetica,sans-ser=
+if;font-size:13px;color:#5d636d;">Legal thriller =C2=A0=C2=B7=C2=A0 Set in =
+Tucson, Arizona =C2=A0=C2=B7=C2=A0 Paperback &amp; eBook<br>
+=09=09=09=09=09=09<span style=3D"color:#8a8f98;">ISBN 979-8-9986459-0-7</sp=
+an></p>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td class=3D"pad" style=3D"padding:26px 40px 0 40px;">
+=09=09=09=09=09=09<div style=3D"height:1px;background-color:#e3ddd2;line-he=
+ight:1px;font-size:0;">=C2=A0</div>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td class=3D"pad" style=3D"padding:24px 40px 0 40px;font-=
+family:'Inter',-apple-system,'Segoe UI',Arial,Helvetica,sans-serif;font-siz=
+e:16px;line-height:1.65;color:#3d434c;">
+=09=09=09=09=09=09<p style=3D"margin:0 0 18px 0;">Experience the pulse-poun=
+ding drama of <strong style=3D"color:#191c21;">Don't Shoot the Jury</strong=
+>, a legal thriller that dives into the chaos of a high-stakes trial. A neo=
+-Nazi stands accused of murdering a Sinaloa Cartel sex-trafficker =E2=80=
+=94 and the jurors are caught in the crosshairs.</p>
+
+=09=09=09=09=09=09<p style=3D"margin:0 0 18px 0;">Join a vivid cast of char=
+acters =E2=80=94 pimps, escorts, druggies, thieves, witnesses, judges, and =
+lawyers =E2=80=94 as <strong style=3D"color:#191c21;">Tucson erupts in tens=
+ion and bullets fly</strong> in this electrifying story of survival and jus=
+tice.</p>
+
+=09=09=09=09=09=09<p style=3D"margin:0;">The newest entry in the <em>Don't =
+Shoot</em> thrillers by Phillip McGreer. Available now in paperback and eBo=
+ok.</p>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td class=3D"pad" style=3D"padding:30px 40px 4px 40px;">
+=09=09=09=09=09=09<div style=3D"font-family:Arial,Helvetica,sans-serif;font=
+-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#b0692a;font=
+-weight:700;">Praise</div>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td class=3D"pad" style=3D"padding:12px 40px 0 40px;">
+=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" r=
+ole=3D"presentation" width=3D"100%">
+=09=09=09=09=09=09=09<tbody>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"border-left:3px solid #b0692a;paddi=
+ng:2px 0 2px 16px;font-family:'Inter',-apple-system,'Segoe UI',Arial,Helvet=
+ica,sans-serif;font-size:15px;line-height:1.55;color:#3d434c;">=E2=98=85=
+=E2=98=85=E2=98=85=E2=98=85=E2=98=85<br>
+=09=09=09=09=09=09=09=09=09"No way out =E2=80=94 you're stuck between the S=
+inaloa Cartel and the Neo-Nazis."</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"height:14px;line-height:14px;font-s=
+ize:0;">=C2=A0</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"border-left:3px solid #b0692a;paddi=
+ng:2px 0 2px 16px;font-family:'Inter',-apple-system,'Segoe UI',Arial,Helvet=
+ica,sans-serif;font-size:15px;line-height:1.55;color:#3d434c;">=E2=98=85=
+=E2=98=85=E2=98=85=E2=98=85=E2=98=85<br>
+=09=09=09=09=09=09=09=09=09"Taut, cinematic, and genuinely unnerving. A thr=
+iller with teeth."</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"height:14px;line-height:14px;font-s=
+ize:0;">=C2=A0</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"border-left:3px solid #b0692a;paddi=
+ng:2px 0 2px 16px;font-family:'Inter',-apple-system,'Segoe UI',Arial,Helvet=
+ica,sans-serif;font-size:15px;line-height:1.55;color:#3d434c;">=E2=98=85=
+=E2=98=85=E2=98=85=E2=98=85=E2=98=86<br>
+=09=09=09=09=09=09=09=09=09"McGreer writes the courtroom like a war zone."<=
+/td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09</tbody>
+=09=09=09=09=09=09</table>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td align=3D"center" style=3D"padding:32px 40px 8px 40px;=
+">
+=09=09=09=09=09=09<table align=3D"center" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0" role=3D"presentation">
+=09=09=09=09=09=09=09<tbody>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td align=3D"center" bgcolor=3D"#b0692a" style=
+=3D"border-radius:8px;background-color:#b0692a;"><a href=3D"http://dsj.topn=
+ewsonline.info/campaign/clicked/?log_id=3DMTQ5OTAzNDEy&amp;schedule_id=3DMT=
+IyOA%3D%3D&amp;contact_id=3DNjc5NzExNTk%3D&amp;campaign_id=3DMjE4&amp;list_=
+id=3D352&amp;link_id=3D3024&amp;user_id=3D9&amp;url=3DaHR0cHMlM0ElMkYlMkZ3d=
+3cuYW1hem9uLmNvbSUyRkRvbnQtU2hvb3QtSnVyeS1QaGlsbGlwLU1jR3JlZXIlMkZkcCUyRkIw=
+RkRSRDdLVEwlMkYlM0ZhdXRob3ItZm9sbG93JTNEQjBGRENXOTNaUQ=3D=3D" style=3D"disp=
+lay:inline-block;padding:15px 30px;font-family:Arial,Helvetica,sans-serif;f=
+ont-size:16px;font-weight:700;color:#ffffff;text-decoration:none;border-rad=
+ius:8px;" target=3D"_blank">Buy Don't Shoot the Jury on Amazon =E2=86=92</a=
+></td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td style=3D"height:10px;line-height:10px;font-s=
+ize:0;">=C2=A0</td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09=09<tr>
+=09=09=09=09=09=09=09=09=09<td align=3D"center" bgcolor=3D"#3f9b3f" style=
+=3D"border-radius:8px;background-color:#3f9b3f;"><a href=3D"http://dsj.topn=
+ewsonline.info/campaign/clicked/?log_id=3DMTQ5OTAzNDEy&amp;schedule_id=3DMT=
+IyOA%3D%3D&amp;contact_id=3DNjc5NzExNTk%3D&amp;campaign_id=3DMjE4&amp;list_=
+id=3D352&amp;link_id=3D3026&amp;user_id=3D9&amp;url=3DaHR0cHMlM0ElMkYlMkZmc=
+mFuY2llYW5kZmluY2guaW5kaWVsaXRlLm9yZyUyRmJvb2slMkY5Nzk4OTk4NjQ1OTA3" style=
+=3D"display:inline-block;padding:15px 30px;font-family:Arial,Helvetica,sans=
+-serif;font-size:16px;font-weight:700;color:#ffffff;text-decoration:none;bo=
+rder-radius:8px;" target=3D"_blank">Buy on Indie =E2=86=92</a></td>
+=09=09=09=09=09=09=09=09</tr>
+=09=09=09=09=09=09=09</tbody>
+=09=09=09=09=09=09</table>
+
+=09=09=09=09=09=09<p style=3D"margin:16px 0 6px 0;font-family:Arial,Helveti=
+ca,sans-serif;font-size:14px;color:#5d636d;">Prefer to look first? <a href=
+=3D"http://dsj.topnewsonline.info/campaign/clicked/?log_id=3DMTQ5OTAzNDEy&a=
+mp;schedule_id=3DMTIyOA%3D%3D&amp;contact_id=3DNjc5NzExNTk%3D&amp;campaign_=
+id=3DMjE4&amp;list_id=3D352&amp;link_id=3D3028&amp;user_id=3D9&amp;url=3DaH=
+R0cHMlM0ElMkYlMkZwaGlsbGlwbWNncmVlci5jb20lMkYlM0Z1dG1fc291cmNlJTNEZW1haWwlM=
+jZ1dG1fbWVkaXVtJTNEZW1haWwlMjZ1dG1fY2FtcGFpZ24lM0Rkb250X3Nob290X2xhdW5jaA=
+=3D=3D" style=3D"color:#b0692a;text-decoration:underline;" target=3D"_blank=
+">Visit the official site</a></p>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09=09<tr>
+=09=09=09=09=09=09<td class=3D"pad" style=3D"padding:24px 40px 30px 40px;bo=
+rder-top:1px solid #e3ddd2;background-color:#f7f5f1;font-family:Arial,Helve=
+tica,sans-serif;font-size:12.5px;line-height:1.7;color:#5d636d;text-align:c=
+enter;">
+=09=09=09=09=09=09<p style=3D"margin:0 0 6px 0;">=C2=A9 2026 Phillip McGree=
+r. All rights reserved.</p>
+
+=09=09=09=09=09=09<p style=3D"margin:0;"><a href=3D"http://dsj.topnewsonlin=
+e.info/web-view/c2NoZWR1bGVfY2FtcGFpZ25faWQlM0QxMjI4JTI2aWQlM0QyMTglMjZzdWJ=
+zY3JpYmVyX2lkJTN=3D%0D%0AENjc5NzExNTklMjZmcm9tX25hbWUlM0RQaGlsbGlwK01jR3JlZ=
+XIlMjZ0byUzRHppbmdlcnBpZS=3D%0D%0AU0MGtmY3Jldmlldy5jb20lMjZmcm9tX2VtYWlsJTN=
+Ebm9yZXBseSU0MHRvcG5ld3NvbmxpbmUua=3D%0D%0AW5mbyUyNnJlcGx5X2VtYWlsJTNEJTI2Z=
+G9tYWluX3VybCUzRGh0dHAlM0ElMkYlMkZkc2oudG9w=3D%0D%0AbmV3c29ubGluZS5pbmZvJTI=
+2bGlzdF9pZCUzRDM1MiUyNmxpc3RfbmFtZSUzRE1hc3RlcitMaXN=3D%0D%0A0KzIwMjYtMTAtM=
+jgrLStCYXRjaCs2MSUyNnR5cGUlM0RjYW1wYWlnbg=3D3D=3D3D">Web Version</a> =C2=
+=A0|=C2=A0 <a href=3D"http://dsj.topnewsonline.info/campaign/unsub-email/MT=
+IyOA%3D%3D/Njc5NzExNTk%3D/MzUy__MTQ5OTAzNDEy__MjE4__9">Unsubscribe</a></p>
+=09=09=09=09=09=09</td>
+=09=09=09=09=09</tr>
+=09=09=09=09</tbody>
+=09=09=09</table>
+=09=09=09</td>
+=09=09</tr>
+=09</tbody>
+</table>
+  =20
+ <img width=3D"1" height=3D"1" alt=3D"" src=3D"http://dsj.topnewsonli=
+ne.info/campaign/track-email/?log_id=3D149903412&amp;schedule_id=3D1228&amp=
+;contact_id=3D67971159&amp;campaign_id=3D218&amp;list_id=3D352&amp;user_id=
+=3D9"></body>
+</html>
+
+
+--_=_swift_1798451157_b776ce1e19590f3081584c7fe54d1c03_=_--
+
