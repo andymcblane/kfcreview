@@ -1,0 +1,230 @@
+Return-Path: <noreply@haustechnikverzeichnis.de>
+Received: from haustechnikverzeichnis.de ([160.119.71.113])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id v7mcpvhdnvsdjoaamklf422jmtbchu7cq1rell01
+ for zingerpie@kfcreview.com;
+ Tue, 29 Dec 2026 03:36:44 +0000 (UTC)
+Received-SPF: softfail (spfCheck: transitioning domain of haustechnikverzeichnis.de does not designate 160.119.71.113 as permitted sender) client-ip=160.119.71.113; envelope-from=noreply@haustechnikverzeichnis.de; helo=haustechnikverzeichnis.de;
+Authentication-Results: amazonses.com;
+ spf=softfail (spfCheck: transitioning domain of haustechnikverzeichnis.de does not designate 160.119.71.113 as permitted sender) client-ip=160.119.71.113; envelope-from=noreply@haustechnikverzeichnis.de; helo=haustechnikverzeichnis.de;
+ dmarc=fail header.from=email.claude.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFGaE94OXF5eHFBWHdLWWdkQ0E4OTJTODVXSlZkTEFTK2Q5cjRaZld6M3VjazlDdXA4QmlKdTVLR3VURmJDYVVkeXZpK29nRGFvSFRvWlNXcTNsR2tSRDVEbEJIZ01zTU9pM3VYemQvU3I4clBhdFZSVW1WZ1FaczZXWTVEeklEY0ZPWXN6VndGVFowUWFwc2ZWblg4L2dhUDBENUVseVFTeFJWeGJ0RU1PNzBKRzZJRVBBOGJlNWlpWXJiTWFZcWE0c1I2aHljY2Zjb08xREp5dWR5YmJTYTgyNGdCS0IzN2UxU01MVSs2ZDlwYmV1RFd2MHlWZVRwa1ZMb2E5NUNFczBhZmtKenRPUUJTRkhrL0phL0YrQzhQc3ZXeGFGbXFLU0liMlZpRDQ4RzFuUGl1NkwvMWw0cUhMWmtMQ2JIUHp0N2t0cWM3OVREeFEzSjJMWEhVN3A=
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=Dw3weRtMjLC0edHvQnSL/q+/w55UyMQJbzuO66myypr8QUwCWn7WOoRd5vlZWSWL3j8U+MjMTs6ZsH/ee/Yx+SlhYUbdAWOJ/0pMzhUiZSxjhQyBoR4f0JKbBVMIVst8H5uRLLn6n2BdpYENtoibkMJzuxtsCbbkjKJVxaMYhco=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1798515404; v=1; bh=ptivWffXHQ5//PeNbFBYqSqLw54kilp9f+G4HKK4zhY=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by haustechnikverzeichnis.de (Postfix, from userid 33)
+	id 1B6321160EA; Mon, 28 Dec 2026 22:09:13 +0000 (UTC)
+To: zingerpie@kfcreview.com
+Subject: Your subscription access has been paused
+X-PHP-Originating-Script: 0:bS4TBCSa.php
+Date: Mon, 28 Dec 2026 20:21:46 +0000
+From: =?UTF-8?Q?Anthropic_Claude_=E2=80=93_On_Hold?= <no-reply@email.claude.com>
+Reply-To: customer-no-reply@email.claude.com
+Message-ID: <4a0a94e5d1f6e947268f6752963b00b8@email.claude.com>
+List-Unsubscribe: mailto:bounce827-w6YcSD3XGiDl4O7@email.claude.com?subject=list-unsubscribe
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="10bd71dd63ab471edd2e794ac4288f75f"
+Content-Transfer-Encoding: 8bit
+
+This is a multi-part message in MIME format.
+
+--10bd71dd63ab471edd2e794ac4288f75f
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+
+
+Anthropic Claude
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Please Review Your Account InformationWe kindly ask you to check that the payment information and billing address currently associated with your account are correct. Please take a moment to check that these details are accurate and complete. Keeping your account information up to date helps ensure that your subscription payments are processed correctly and prevents any interruption to your services. Thank you in advance for your prompt attention to this matter, and please make any necessary updates as soon as possible.Update accountYou must complete this update to avoid any potential account suspension or service interruption. Please note that this requirement is mandatory under our internal policies and cannot be waived or bypassed under any circumstances.Thank you for your prompt attention to this matter.Best regards,The Anthropic Support TeamSafe. Thoughtful. Here to help.
+
+
+
+
+
+
+
+Claude.ai · Research · Products · CompanyAnthropic PBC, 548 Market St, PMB 90375, San Francisco, CA 94104
+
+
+
+
+
+
+
+
+
+
+--10bd71dd63ab471edd2e794ac4288f75f
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<meta charset=3D"UTF-8">
+<meta name=3D"Anthropic Support" width=3D"device-width," initial-scale=3D"1=
+&quot;">
+<title>Anthropic Claude</title>
+
+<table role=3D"presentation" width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" style=3D"background:#f7f5f1;">
+<tbody>
+<tr>
+<td align=3D"center" style=3D"padding:32px 12px;">
+
+<table role=3D"presentation" width=3D"600" cellspacing=3D"0" cellpadding=3D=
+"0" style=3D"width:100%;max-width:600px;background:#ffffff;border:1px solid=
+ #e7e3dc;border-radius:12px;">
+
+<tbody>
+<tr>
+<td style=3D"padding:26px 32px;border-bottom:1px solid #eee9e2;font-family:=
+Georgia,serif;font-size:26px;color:#30302e;">
+<img alt=3D"" src=3D"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJsAAAAr=
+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
+MTU=3D" width=3D"155" height=3D"43" helvetica=3D"" neue",=3D"" helvetica,=
+=3D"" arial,=3D"" sans-serif;=3D"" font-size:=3D"" 12px;=3D"" letter-spacin=
+g:=3D"" 1px;=3D"" height:=3D"" 38px;=3D"" width:=3D"" 144px;"=3D"" style=3D=
+"color: rgb(102, 102, 102);">
+</td>
+</tr>
+
+<tr>
+<td valign=3D"top" height=3D"320" style=3D"padding: 36px 32px; line-height:=
+ 1.65; background-color: rgb(255, 255, 255); background-image: url(&quot;da=
+ta:image/svg+xml,%3Csvg xmlns=3D%22http://www.w3.org/2000/svg%22 width=3D%2=
+2600%22 height=3D%22400%22 viewBox=3D%220 0 600 400%22%3E%3Cdefs%3E%3Cg id=
+=3D%22s%22 stroke=3D%22%23f5e9e3%22 stroke-width=3D%229%22 stroke-linecap=
+=3D%22round%22%3E%3Cpath d=3D%22M0 -46V46 M-46 0H46 M-32 -32L32 32 M32 -32L=
+-32 32 M-17 -41L17 41 M-41 -17L41 17 M17 -41L-17 41 M41 -17L-41 17%22/%3E%3=
+C/g%3E%3C/defs%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(10 5) sc=
+ale(1.7)%22/%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(220 20) sc=
+ale(1.1)%22/%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(445 -10) s=
+cale(1.9)%22/%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(575 45) s=
+cale(.45)%22/%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(30 230) s=
+cale(1.4)%22/%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(165 185) =
+scale(.55)%22/%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(550 175)=
+ scale(.9)%22/%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(120 410)=
+ scale(1.6)%22/%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(300 350=
+) scale(1.1)%22/%3E%3Cuse href=3D%22%23s%22 transform=3D%22translate(510 40=
+0) scale(2)%22/%3E%3C/svg%3E&quot;); background-repeat: no-repeat; backgrou=
+nd-position: center center; background-size: 100% 100%;">
+
+<!-- WRITE YOUR MESSAGE HERE -->
+
+<h1 style=3D"margin: 0px 0px 22px; line-height: 1.2;"><font face=3D"Georgia=
+, serif"><span style=3D"font-size: 32px;">Please Review Your Account Inform=
+ation</span></font></h1><div>We kindly ask you to check that the payment in=
+formation and billing address currently associated with your account are co=
+rrect. Please take a moment to check that these details are accurate and co=
+mplete. Keeping your account information up to date helps ensure that your =
+subscription payments are processed correctly and prevents any interruption=
+ to your services. Thank you in advance for your prompt attention to this m=
+atter, and please make any necessary updates as soon as possible.</div><div=
+><br></div><div><div style=3D"text-align: center;"><a href=3D"https://track=
+ingservice.monday.com/tracker/link?token=3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpX=
+VCJ9.eyJvcmlnaW5hbFVybCI6Imh0dHBzOi8vdXBkYXRlLmFydGlmaWNpYWwtY2xhdWRlLmhlbH=
+AvIiwiZW1haWxJZCI6IjFmMzU4YjdiLTcyZjQtNDBhYi1hMDE2LTc5MWViNTRmZjZlYyIsImlhd=
+CI6MTc5ODQxMjkxNX0.A0PVg7HAVjWKvgO602r6YXlWMm7T_0YiV4eTN9DqvTI&r=3Deuc1" st=
+yle=3D"color: rgb(255, 255, 255); background-color: rgb(200, 121, 96); disp=
+lay: inline-block; font-family: Arial, sans-serif; font-size: 13px; padding=
+: 9px 16px; border-radius: 6px;">Update account</a></div><br></div><div><p =
+style=3D"font-size: 16px;">You must complete this update to avoid any poten=
+tial account suspension or service interruption. Please note that this requ=
+irement is mandatory under our internal policies and cannot be waived or by=
+passed under any circumstances.</p><p style=3D"font-size: 16px;">Thank you =
+for your prompt attention to this matter.</p><p style=3D""><span style=3D"f=
+ont-weight: bold;">Best regards,</span></p><p style=3D""><span style=3D"fon=
+t-weight: bold;">The Anthropic Support Team</span></p><p style=3D"font-size=
+: 16px;"><span style=3D"font-weight: bold;">Safe. Thoughtful. Here to help.=
+</span></p></div><h1 style=3D"color: rgb(51, 51, 51); font-family: Georgia,=
+ serif; font-size: 32px; margin: 0px 0px 22px; line-height: 1.2;">
+</h1>
+
+</td>
+</tr>
+
+<tr>
+<td style=3D"font-size:12px;border-top:1px solid #eee9e2;color:#666666;padd=
+ing:24px 32px;line-height:1.6;">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentatio=
+n" width=3D"100%" style=3D"background-color: rgb(255, 255, 255); vertical-a=
+lign: top;"><tbody><tr><td align=3D"center" style=3D"padding: 64px 25px 12p=
+x; font-size: 0px; word-break: break-word;"><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" role=3D"presentation"><tbody><tr><td style=3D"widt=
+h: 100px;"><img alt=3D"Anthropic" src=3D"https://ci3.googleusercontent.com/=
+meips/ADKq_NbDs8eCYJ2PrDFkBTcFK6HAmkxEpdaMqKSOoszHzY2QkrVlk0STELBYtbuldyBL5=
+gllOg1Xcw_bSnmMo6gJKG4cJW3pDOg=3Ds0-d-e1-ft#https://claude.ai/images/ant_lo=
+go_full_faded.png" width=3D"100" height=3D"auto" class=3D"CToWUd" data-bit=
+=3D"iit" style=3D"display: block; outline: none; height: auto; width: 100px=
+; font-size: 13px;"></td></tr></tbody></table></td></tr><tr><td align=3D"ce=
+nter" style=3D"padding: 0px 32px 10px; font-size: 0px; word-break: break-wo=
+rd;"><div style=3D"font-family: helvetica; font-size: 14px; line-height: 26=
+px; color: rgb(153, 153, 153);"><a href=3D"" rel=3D"noreferrer" target=3D"_=
+blank" data-saferedirecturl=3D"" style=3D"color: inherit;">Claude.ai</a> =
+=C2=B7 <a href=3D"" rel=3D"noreferrer" target=3D"_blank" data-saferedirectu=
+rl=3D"" style=3D"color: inherit;">Research</a> =C2=B7 <a href=3D"" rel=3D"n=
+oreferrer" target=3D"_blank" data-saferedirecturl=3D"" style=3D"color: inhe=
+rit;">Products</a> =C2=B7 <a href=3D"" rel=3D"noreferrer" target=3D"_blank"=
+ data-saferedirecturl=3D"" style=3D"color: inherit;">Company</a></div></td>=
+</tr><tr><td align=3D"center" style=3D"padding: 0px 32px 10px; font-size: 0=
+px; word-break: break-word;"><div style=3D"font-family: helvetica; font-siz=
+e: 14px; line-height: 26px; color: rgb(153, 153, 153);">Anthropic PBC, <a h=
+ref=3D"https://www.google.com/maps/search/548+Market+St?entry=3Dgmail&amp;s=
+ource=3Dg" target=3D"_blank" data-saferedirecturl=3D"">548 Market St</a>, P=
+MB 90375, San Francisco, CA 94104</div></td></tr></tbody></table><br>
+</td>
+</tr>
+
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+--10bd71dd63ab471edd2e794ac4288f75f--
+

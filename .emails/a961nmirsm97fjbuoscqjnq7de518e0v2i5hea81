@@ -1,0 +1,98 @@
+Return-Path: <neha.pillai@appsbuildpro.com>
+Received: from mail-pi2-f10.google.com (mail-pi2-f10.google.com [74.125.227.202])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id a961nmirsm97fjbuoscqjnq7de518e0v2i5hea81
+ for zingerpie@kfcreview.com;
+ Wed, 23 Dec 2026 17:21:29 +0000 (UTC)
+Received-SPF: none (spfCheck: 74.125.227.202 is neither permitted nor denied by domain of appsbuildpro.com) client-ip=74.125.227.202; envelope-from=neha.pillai@appsbuildpro.com; helo=mail-pi2-f10.google.com;
+Authentication-Results: amazonses.com;
+ spf=none (spfCheck: 74.125.227.202 is neither permitted nor denied by domain of appsbuildpro.com) client-ip=74.125.227.202; envelope-from=neha.pillai@appsbuildpro.com; helo=mail-pi2-f10.google.com;
+ dkim=pass header.i=@appsbuildpro-com.20260707.gappssmtp.com;
+ dmarc=none header.from=appsbuildpro.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFGUjNOREtqU2J3a1h4R3FGc3pTZU1jTElBeVhJaDZaTWw3NmF3TGMrQi9hNy9DdXRYRWRMZW9hLzJTWWNhdzM4ZUx5NzBUc3VHay84ZlhpcUZZZWJQRm5WUTZSUXcrbEdzWEtWaFlKWkpBaU16T3hsUlhEUkhoNUI5SUlVRmU0QUN4VGhheDBCMWdnclA5Qi9RYUduZkZBYmI2N0JDS1BTZW1sODBNQW16R3I2OVd2RXZ6SGhDZUhCMlIrMTdib3ZRb0lHNDNsZk9xWU5veWRlbGtTVE5paGNkTFBlQ05ZKzE5YXdJM0VKclRpalkzS1MzQm1CVGpHYXduYUhnd2wxczZSd0J6V3dJWG1XMmZ5QXJ1dWFXY0YwNnRmRkV6RTUwbUsxeXZPYytiWGlYZTdpV1EwekpXSTFBaVNxb1AvOW89
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=MG0VUSRucsGiiwamkz+eLslhzA4NbPOvvKLQc1xzRZWHKsivYfZNmuEC85+U3PH8PoeJf+6DO7rcVRbpwz5sRNutftdJ+hsB3Zf4hZKr4zmfQ2oPbQU0ow9iQ0xaVBa2wNkpA0Fmntk6NpOXu299wyWZgxqH/+vUUmfOar1+jLo=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1798046489; v=1; bh=/rloVCpce2XdGzlaXyXBIRZ2PvSv6hxZ00Pg1RzHb0k=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-pi2-f10.google.com with SMTP id 41be03b00d2f7-ce44cd9867aso601776a12.0
+        for <zingerpie@kfcreview.com>; Wed, 23 Dec 2026 09:21:29 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=appsbuildpro-com.20260707.gappssmtp.com; s=20260707; t=1798046488; x=1798651288; darn=kfcreview.com;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=/rloVCpce2XdGzlaXyXBIRZ2PvSv6hxZ00Pg1RzHb0k=;
+        b=IkOG1azFvjoMT7ZS57WixoNVdpPtclUJ92GGI8dVjBsLLMTV7xEtPvzrJKrsbhkouA
+         f4HsWmP+7Kk1lnEExocn8/eNC6d8uxfAN2TgQUhgdHihub+HfBRKEROak29pPNcFqQFD
+         f5duSBB1I+W1/FCcjqCt9P2O2ZIPUHSj9x53Nr/4w+RtUpax2/8uuGZ+8V+Yte/ThfEq
+         xAYrY3YFHB0/dmGibi5l+14jbNetEQ+ZFMiNxgbm0c8hbwW3UG6UY/vEEZbe4Caxnpus
+         PdPiDRngvhO9Lvpxiy8Ayr4cvN0o3ir/rjN7Gr5tfv4O5Cxrt92YhLvLDrQbvOOjxqwY
+         Q8dA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1798046488; x=1798651288;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=/rloVCpce2XdGzlaXyXBIRZ2PvSv6hxZ00Pg1RzHb0k=;
+        b=hwa5IQWWNhR/SGewE0x+X6wBP+4SttGt1RZeIJkrvcM0Hae0xPAk10OJHQyKzd0RMJ
+         pQNDmORa9spXPvztj0+yKwKBM1kO8+9pvFHqz1i0RE3zhELkpSHUblWIgei1WhlwW5GR
+         R+m8uPCoK/eIrwXok5y0ZznnyuM6DDPmAsaVMtiwqXiJFHMtU7GDbGoSGYwCGcWlwhb8
+         APSFUeqPNMCERoFw/+dAJaUlTJvpTlQayEAX81/jRsRxYGcuTSbwR45GfrtoimP98mc+
+         i+TMRhS/zlilDpSRF8cF6lHhrIJKyoiKCuFsDtPfWRDt8/8MijxBYoF1jprEdJO896I6
+         UojQ==
+X-Gm-Message-State: AB4q+uGiwbebGTq8DhVEY0HyldUuGTk28YIyehsexl9clMmjcGzufaih
+	g2rJrEj8ZXCkFiz/FDbfzkI0Ri6c6C+d0YlW+dM21c0TsyMOBkFiPxeGv8fEApRIoAZ7hSrK06s
+	6hBcxGHg=
+X-Gm-Gg: AZFdTZed+AT7W12dPTm2lEZlb6cAJFgyFpHbGdmoRr8gEkCV23RGFM8tVFf8gUtKPBs
+	eD9a7J02XxoZNj+NgDRmuClcJRzVfqCS59bar+rQJEMY2eobkulYRIdTzpflWskvsox+CrNAsaP
+	OcDfi+AgKLE4058QR+eUk1gjp2axPmBexWt7U5IcXgHmCC7HPhqhpRIfvh4QZ6kqHcL/ndc6c/l
+	FVP3xNfVuT+3MsMU9f896BUQpKeR54Rb8iqscVx7waCUc+YsHM9FMXgnT29T4U/om+TZVNo4yl0
+	FoFIqrx6310kKMu6bkFHsRAFHD/t8KAngVqxfJXh52iCEG9UrvmrTKlE6O7ZS070NsDZGn6CGPA
+	ctBgeRphzBXshCnUzoFVBeEjrq8Wm0WBSVbDt/gGM8E9DGr/joP20/isEmIgKsrUkM6CUgJuiMK
+	HqxdiTbX9ld8LGQy5/4vP4UQpaX1VhTtyKiwqM0oQ/T2t1S/W4fe5ugfC5LGd0l/nZJMNbm3X/r
+	gVK6JgaWVBq94joCvVAu/uYX7nzsW8OXg9YGjt3RrIHnpZtxLi/wrWQtiTr9IijN0bzpGnhs5JJ
+	O4TwNTJyZX0GXZzDhgeVERYPmsIw8r/xEpZsIkOpBBqUzCPN1JQPqIYFMcJNfVZ1SJjH1JY/
+X-Received: by 2002:a05:6a20:c885:b0:42f:cdd0:a022 with SMTP id adf61e73a8af0-430dd033cc1mr5638803637.34.1798046488316;
+        Wed, 23 Dec 2026 09:21:28 -0800 (PST)
+Return-Path: <neha.pillai@appsbuildpro.com>
+Received: from [127.0.0.1] ([122.161.52.111])
+        by smtp.gmail.com with ESMTPSA id 41be03b00d2f7-ce41d153851sm12257291a12.19.2026.12.23.09.21.23
+        for <zingerpie@kfcreview.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Wed, 23 Dec 2026 09:21:24 -0800 (PST)
+From: Neha <neha.pillai@appsbuildpro.com>
+To: zingerpie@kfcreview.com
+Reply-To: neha.pillai@appsbuildpro.com
+Subject: Any Upcoming App Projects? |  www.kfcreview.com
+Message-ID: <a869bc7f-9199-4c2d-8b5b-fb0130ff5428@appsbuildpro.com>
+Date: Wed, 23 Dec 2026 17:21:24 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--_NmP-34b70792c7956d23-Part_1"
+
+----_NmP-34b70792c7956d23-Part_1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hello www.=E2=80=8Bkfcreview=E2=80=8B.com,
+
+Are you planning any new custom=
+ software development, AI integration, or mobile app projects?
+
+Our team helps businesses build tailored software, AI-powered applications,=
+ automation solutions, and Android/iOS apps.
+
+If you have any upcoming =
+requirements, simply reply with a brief overview. We'd be happy to discuss =
+your project.
+
+Best regards,
+
+Neha
+----_NmP-34b70792c7956d23-Part_1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<p>Hello www.&#8203;kfcreview&#8203;.com,</p><p>Are you planning any new =
+custom software development, AI integration, or mobile app projects?=
+</p><p>Our team helps businesses build tailored software, AI-powered =
+applications, automation solutions, and Android/iOS apps.</p><p><strong>If =
+you have any upcoming requirements, simply reply with a brief overview. =
+We'd be happy to discuss your project.</strong></p><p><strong>Best regards,=
+</strong></p><p>Neha</p>
+----_NmP-34b70792c7956d23-Part_1--

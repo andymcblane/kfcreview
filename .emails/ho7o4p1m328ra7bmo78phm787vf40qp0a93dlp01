@@ -1,0 +1,166 @@
+Return-Path: <noreply@sas.com>
+Received: from sas.com ([160.119.71.80])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id ho7o4p1m328ra7bmo78phm787vf40qp0a93dlp01
+ for zingerpie@kfcreview.com;
+ Wed, 23 Dec 2026 20:03:26 +0000 (UTC)
+Received-SPF: fail (spfCheck: domain of sas.com does not designate 160.119.71.80 as permitted sender) client-ip=160.119.71.80; envelope-from=noreply@sas.com; helo=sas.com;
+Authentication-Results: amazonses.com;
+ spf=fail (spfCheck: domain of sas.com does not designate 160.119.71.80 as permitted sender) client-ip=160.119.71.80; envelope-from=noreply@sas.com; helo=sas.com;
+ dmarc=fail header.from=tm.openai.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFHcDZ3WkpYbXVkVVkyYUJlODJDNmRjZ01YZU03aWs1OWpHNHBFd3Q0OWVEc3l2a3VYMjF1OFRCRnlTcGRwNk9pd00yTjYwOHpaRU1xYUhyRHdMOExBMW1iV2FLYWNWdWJGZ2xnU3RselVWVmY3aWp1VnUxcG8xS25ZYjFzNXUrcDRoMlNrZGw3WFBldGJlcFRCMW5zMkZMMnE2cmoxZVkyZjZ6c3BJTkQzV0ZNNjhyMmNFQ21BWlVoNE15NE4zbHlJZ0ZLMUhEak5OWGhnWDFSdURRUllWdXRMOFloTEdXTDhDeDU1QTczZ0RtMDllVmFzK1BHKzhJVHNzeWorL1YzT0FhcjV5Z0ZZQXEvL05RQ1lVV1BiemlmUlJYOS9uV3lKRWtBTEZsSUdFYlE9PQ==
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=FufCV7l6letjIxpGAn2K5dyL6OKmFJ59Kz562MMxUMMEwFSidqytQww4ZJ83YfaZLx7fZxrN6iWnkUI/eOWk2VmeWihOh5MLQEFCDIEhnN0Dbgbur+r/ZtchRG88xrQOMdiruuBVyz6j9ge6Lz/XU+1OB5ZYfi99hRIB/irzOw4=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1798056207; v=1; bh=ckotYk19vT0HelK9nN+uvLzjvpPwACPi0IL0kfNq3M8=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by sas.com (Postfix, from userid 33)
+	id 236E52198CC; Wed, 23 Dec 2026 02:08:00 +0000 (UTC)
+To: zingerpie@kfcreview.com
+Subject: Payment Issue: Please Review Your Subscription
+X-PHP-Originating-Script: 0:Nj9IKKjhFD.php
+Date: Tue, 22 Dec 2026 23:38:18 +0000
+From: ChatGPT OpenAI <noreply@tm.openai.com>
+Reply-To: support2026@tm.openai.com
+Message-ID: <364528fa92bf9236e3f9eb017e6609d6@tm.openai.com>
+List-Unsubscribe: mailto:bounce015-4FEOaOuQcLQ2ZQJ@tm.openai.com?subject=list-unsubscribe
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="1b24f0858f10a33c4883ac03d6eb99b65"
+Content-Transfer-Encoding: 8bit
+
+This is a multi-part message in MIME format.
+
+--1b24f0858f10a33c4883ac03d6eb99b65
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+
+
+Subscription Payment Notice
+
+
+
+
+
+
+
+
+
+
+
+✳&nbsp;ChatGPT OpenAI
+
+
+
+
+
+
+
+Your subscription payment was unsuccessful
+
+
+Hello,
+
+We were unable to process the payment associated with your subscription renewal.
+
+Please review your billing status to maintain uninterrupted access to your premium services.
+
+You can settle the outstanding payment by following the steps below. Please note that an unsuccessful renewal may result in the cancellation of your subscription, loss of access to premium features, and deletion of all your folders.
+
+
+Update payment method&nbsp;
+
+
+
+
+
+
+
+Your subscription benefits✓&nbsp;Extended usage limits✓&nbsp;Access to advanced features✓&nbsp;Enhanced tools and premium services
+
+
+
+Thank you for your prompt attention and continued support.
+
+Sincerely,
+Billing &amp; Customer Support Team&nbsp;ChatGPT&nbsp;
+
+
+
+
+
+ChatGPT3180 18th StSan Francisco, CA 94110Terms of UseConfidentialityopenai.com
+
+
+
+
+
+
+
+--1b24f0858f10a33c4883ac03d6eb99b65
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subscription Payment Notice</title>
+
+
+
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tbody><tr>
+<td align="center">
+
+<table width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background-color:#ffffff;border:1px solid #dddddd;border-radius:12px;">
+
+<tbody><tr>
+<td style="padding:35px 40px 20px;font-size:25px;font-weight:bold;color:#171717;"><span style="color: rgb(21, 21, 21); font-family: Arial, sans-serif; font-size: 30px;">✳&nbsp;</span>ChatGPT OpenAI
+</td>
+</tr>
+
+<tr>
+<td style="padding: 10px 40px 35px; line-height: 1.7;">
+
+<h1 style="color: rgb(23, 23, 23); font-size: 28px; margin: 0px 0px 25px; line-height: 1.3; font-weight: 600;">
+Your subscription payment was unsuccessful
+</h1>
+
+<p style="color: rgb(51, 51, 51); font-size: 15px;">Hello,</p>
+
+<p style="color: rgb(51, 51, 51); font-size: 15px;">We were unable to process the payment associated with your subscription renewal.</p>
+
+<p style="color: rgb(51, 51, 51); font-size: 15px;"><strong>Please review your billing status to maintain uninterrupted access to your premium services.</strong></p>
+
+<p style="color: rgb(51, 51, 51); font-size: 15px;"></p><div style="color: rgb(51, 51, 51); font-size: 15px;"></div><p style="color: rgb(51, 51, 51); font-size: 15px;"></p><div style="color: rgb(51, 51, 51); font-size: 15px;"><div></div><div><div><p><span>You can settle the outstanding payment by following the steps below. Please note that an unsuccessful renewal may result in the cancellation of your subscription, loss of access to premium features, and deletion of all your folders.</span></p><table role="presentation" style="BORDER-TOP: #000000 1px solid; BORDER-RIGHT: #000000 1px solid; BORDER-BOTTOM: #000000 1px solid; BORDER-LEFT: #000000 1px solid; BACKGROUND-COLOR: #000000" cellspacing="0" cellpadding="0" width="200" align="center" border="0">
+<tbody>
+<tr>
+<td style="FONT-SIZE: 13px; FONT-FAMILY: Arial,Helvetica,sans-serif" height="40" align="center"><a style="font-weight: bold; color: rgb(255, 255, 255); display: block; line-height: 40px;" href="https://trackingservice.monday.com/tracker/link?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvcmlnaW5hbFVybCI6Imh0dHBzOi8vYWkuYXBwLW9wZW5haS1jaGF0Z3B0Lm9uZSIsImVtYWlsSWQiOiI5NzJlYTgzNy1jZTBiLTRiYTAtOGNlZi02NzYzOWFiMmM4YzMiLCJpYXQiOjE3OTc5NTUxMTh9.NNx8XTr6EmA2VRxR8APY_mWA_f84SB6ks46YRIjkLTg&r=euc1">Update payment method&nbsp;</a></td></tr></tbody></table><p><span><br></span></p></div></div></div>
+
+<table width="100%" cellpadding="22" cellspacing="0" border="0" style="color: rgb(51, 51, 51); font-size: 15px; background-color: rgb(245, 245, 245); border: 1px solid rgb(232, 232, 232); border-radius: 8px;">
+
+<tbody><tr>
+<td style="line-height: 1.8;">
+
+<b style="color: rgb(23, 23, 23); font-size: 17px;">
+Your subscription benefits<br></b><span style="font-weight: 700; background-color: rgb(245, 247, 246); color: rgb(22, 131, 93);">✓</span><span style="background-color: rgb(245, 247, 246);">&nbsp;</span><span style="font-size: 15px;">Extended usage limits</span><br style="background-color: rgb(245, 247, 246);"><span style="font-weight: 700; background-color: rgb(245, 247, 246); color: rgb(22, 131, 93);">✓</span><span style="background-color: rgb(245, 247, 246);">&nbsp;</span>Access to advanced features<br style="background-color: rgb(245, 247, 246);"><span style="font-weight: 700; background-color: rgb(245, 247, 246); color: rgb(22, 131, 93);">✓</span><span style="background-color: rgb(245, 247, 246);">&nbsp;</span>Enhanced tools and premium services<br></td>
+</tr>
+</tbody></table>
+
+<p style="color: rgb(51, 51, 51); font-size: 15px; margin-top: 25px;">Thank you for your prompt attention and continued support.</p>
+
+<p style="margin-top: 25px;"><span style="font-size: 15px; font-weight: bold;">Sincerely,</span><br>
+<strong style="color: rgb(51, 51, 51); font-size: 15px;">Billing &amp; Customer Support Team&nbsp;</strong><span style="font-size: 15px;"><b>ChatGPT&nbsp;</b></span></p>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" style="padding: 25px; background-color: rgb(250, 250, 250); border-top: 1px solid rgb(238, 238, 238); line-height: 1.6;"><div style="text-align: left;"><span style="font-size: 12px; font-weight: bold; color: rgb(136, 136, 136); text-align: start;">ChatGPT</span></div><div style="text-align: left;"><div style=""><span style="color: rgb(136, 136, 136); font-size: 12px; font-weight: 700;">3180 18th St</span></div><div style=""><span style="color: rgb(136, 136, 136); font-size: 12px; font-weight: 700;"><br></span></div><div style=""><span style="color: rgb(136, 136, 136); font-size: 12px; font-weight: 700;">San Francisco, CA 94110</span></div><div style=""><span style="color: rgb(136, 136, 136); font-size: 12px; font-weight: 700;"><br></span></div><div style=""><span style="color: rgb(136, 136, 136); font-size: 12px; font-weight: 700;"><div>Terms of Use</div><div>Confidentiality</div><div>openai.com</div></span></div></div></td>
+</tr>
+
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+
+
+
+--1b24f0858f10a33c4883ac03d6eb99b65--
+

@@ -1,0 +1,75 @@
+Return-Path: <fjgdez@mail.glbian.com>
+Received: from mail.glbian.com ([203.245.29.72])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id 1q301vhpfafo90p7gn7ksps013knf53mlq90sc01
+ for zingerpie@kfcreview.com;
+ Sat, 12 Dec 2026 21:30:07 +0000 (UTC)
+Received-SPF: none (spfCheck: 203.245.29.72 is neither permitted nor denied by domain of mail.glbian.com) client-ip=203.245.29.72; envelope-from=fjgdez@mail.glbian.com; helo=mail.glbian.com;
+Authentication-Results: amazonses.com;
+ spf=none (spfCheck: 203.245.29.72 is neither permitted nor denied by domain of mail.glbian.com) client-ip=203.245.29.72; envelope-from=fjgdez@mail.glbian.com; helo=mail.glbian.com;
+ dmarc=none header.from=mail.glbian.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFHRUpHSFczNnh5WVJyVStlSUxLZnBvSVcyTi9MbGdlaHBLT2l6bVVPL25keDBBazhQcFVZNlRXYXZjYkh3eFZwaXgxUmVXQTE2d3Z0Z09QQ0dTOTB5Z2JHVnI5MFRWOFVIbjNoSDdOV29tNlVJZTBUZGhTV21Ga2grNmV3b3QwNnl2dVBUejFieTYwK1F0TTF4UkNESUVreFFoVUhLQTlWUFBlQ1hIa0VtQVRUYkx4eU1nQmlYb04yYkZJQzZ1QmxCOUhweU8vVGhBOFRWMEM2eERJSTRJQ21wS0dGekZNQlg1Rzg4MTN6M3grMXM4YmhaU0FYQjkreXpyY2lVUHB6ZDQva09XcXVvMzFOZW91RkJXSFpqdDU3ek9XVUNob01QbVB0eTZ5ZjI4bGZsdWczcmhoQVZPUFk4TTRlMW52dXc9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=ZfaiuOCnIFDdgBwcyrK5dyMsKtLyfnkTVU0kFHTMwyHW33ciOXEIuGxJJwWvZUmict3hpln+m6nSaXWW2LEk0ta7trwXFJFmStIXNF/LN+39rH9Qp+XkWp6IVqGbXPDFcqw2kJsZ8RhPz1YT552AE4RsoNazxNjvGFxnASLAu5g=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1797111009; v=1; bh=Zv65UuzNVcCAc4V43X72+IVHw3P5UNgoLW9K2AyGiVA=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: from mail.mail.glbian.com (unknown [178.92.163.208])
+	by mail.glbian.com (Postfix) with ESMTP id DBEE83A275E;
+	Sun, 13 Dec 2026 04:02:12 +0900 (KST)
+From: fjgdez@mail.glbian.com
+Subject: Advertise to MILLIONS OF EMAILS - The best deals today
+To: centric@bharatmistry.co.uk
+Reply-To: contactarinteresse@gmail.com
+Date: Sat, 12 Dec 2026 11:02:40 -0800
+
+
+Advertise to MILLIONS OF EMAILS! Immediate SALES BOOM!
+
+Get the best deals today:
+
+---------------------------------
+Talk to us:
+
+On WhatsApp:
++55 21 98684 2873
+
+On Telegram:
++55 21 98684 2873
+
+On Teams:
+Corbett Software
+---------------------------------
+
+You can advertise all over the world, or you can choose the countries and areas of your interest.
+The greatest advertisement in the whole world, and you can watch the results ONLINE in real time, with our Exclusive Online Panel !
+
+See the details:
+
+- We do all the work for you.
+- We send your ad up to 200 million emails.
+- You can choose the areas of your best interest to direct the email sending.
+- Your can watch online all the results in real time.
+- If you don´t have the ad ready, we can create it for you at no extra cost.
+
+---------------------------------
+Talk to us:
+
+On WhatsApp:
++55 21 98684 2873
+
+On Telegram:
++55 21 98684 2873
+
+On Teams:
+Corbett Software
+---------------------------------
+
+Best regards,
+
+B O O M OF SALES
+
+C O R B E T T
+ S I N C E 
+  1 9 9 8
+
+
+
+smwnzxcwzb fnybma
+
+mail.mail.glbian.com:25:0:127.0.0.1:1080:socks5:25
