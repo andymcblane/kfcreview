@@ -1,0 +1,84 @@
+Return-Path: <milclxtjh@keyan.net.cn>
+Received: from mail.keyan.net.cn ([140.207.154.98])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id 3gb1o8qckld7b7outbf3jgr2q4oasuuur9cc9ug1
+ for zingerpie@kfcreview.com;
+ Wed, 09 Dec 2026 10:51:33 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of keyan.net.cn designates 140.207.154.98 as permitted sender) client-ip=140.207.154.98; envelope-from=milclxtjh@keyan.net.cn; helo=mail.keyan.net.cn;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of keyan.net.cn designates 140.207.154.98 as permitted sender) client-ip=140.207.154.98; envelope-from=milclxtjh@keyan.net.cn; helo=mail.keyan.net.cn;
+ dmarc=none header.from=keyan.net.cn;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFIRFp5T3I4VVFIanZzcTRsMUtpd3J0cjd0NVUyQUxNMTc4bnNpcis2ZEE4ZVZSTTZ6b0tmUis4ODN1dEN3cnZTM2R0UkErUk5UTmdqaUk4d05rVWFVR29saGN1a2Q2SnlhQnEwNTAza0l3Q2MyUkJaUWNodWlRWTFqUS8rdFo1UnU4d0JOSTFNWGJTUHpYYmtWT0syNU01V2lOWWxaZVk5dHVFRUZXMjN2WG1PZ0Q3Vk5vdE9tLzZzc3JDUVp2bXJuN1RXVDA5b3ljUktwcXl3dDltV0lFZWEzVnNoQ2Noenp2bHFiOFF3bHM4VDVvZk4wWndCaVdjaUR5YXUwOVU0L3lEc2FKWUd2VElNUkFYcGhHRE52dHlPRmZlWlhxcFh0YjREMmtzOXZsYXNYS281Rld1bmdJOE1iTG11Kzl1UUU9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=Z7t9ocH1ciJbo73FpSzn2c17SlnO6ZIFHMQJ79NxytEDoh0bakwOkTBrGOzY4Wf/M4iYiouOZhh2v0XIXe7l/lBXEZgImRuzdhpG24BXw/9vPqzcRqUlSCZ1w+ol99f71OxUzfSdV35bFxeOKrWeVzrEdEs+FlVFVncrCt03yjA=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1796813494; v=1; bh=CUjwXkf/00IsB8TRTIRSRUg0CBiN9mHmIt1pWb9aFFI=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: from mail.keyan.net.cn (unknown [178.92.163.208])
+	by mail.keyan.net.cn (Postfix) with ESMTP id C524BE6158E;
+	Tue, 08 Dec 2026 23:54:34 +0000 (UTC)
+From: milclxtjh@keyan.net.cn
+Subject: EMAIL SENDER - Fastest UNLIMITED email blasting
+To: webmaster@carlylesearchgroup.com
+Reply-To: boomofsales@gmailhotmail.com.br
+Date: Tue, 8 Dec 2026 15:54:46 -0800
+
+
+Magic Seven is the best and fastest program in the world for sending emails and email marketing.
+
+With the new Magic Seven version 22, you can send emails with maximum efficiency and speed, completely UNLIMITED.
+
+Contact us now on:
+
+WhatsApp: 
++55 32 98509 4054
+
+Telegram:
+@boomofsales
+
+Teams: 
+corbettsoftware
+
+Check out some of the advantages of Magic Seven version 22 below:
+
+- UNLIMITED email sending, with speed and efficiency.
+- 100% delivery and more than 85% inbox.
+- 10.000 SMTP servers updated every minute
+- The fastest sending speed in the market, up to 5 million emails per day.
+- Sending emails in text or HTML, with images and any other multimedia resources.
+- Sending emails with total security and privacy.
+- Reports and full control over the sends.
+- Full use of your email lists in the sends.
+- Universal list import, meaning any email list you already have can be used with Magic Seven.
+- Sending personalized emails.
+- Various other features.
+
+Contact us now on:
+
+WhatsApp: 
++55 32 98509 4054
+
+Telegram:
+@boomofsales
+
+Teams: 
+corbettsoftware
+
+
+Best regards,
+
+Magic Seven Team
+Since 1998
+
+Contact us now on:
+
+WhatsApp: 
++55 32 98509 4054
+
+Telegram:
+@boomofsales
+
+Teams: 
+corbettsoftware
+
+
+
+
+bmowjcx aphar
+
+mail.keyan.net.cn:25:0:127.0.0.1:1080:socks5:25
