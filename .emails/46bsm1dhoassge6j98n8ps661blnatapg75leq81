@@ -1,0 +1,145 @@
+Return-Path: <work@secure.net>
+Received: from secure.net ([94.124.167.53])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id 46bsm1dhoassge6j98n8ps661blnatapg75leq81
+ for zingerpie@kfcreview.com;
+ Sat, 19 Dec 2026 20:04:21 +0000 (UTC)
+Received-SPF: none (spfCheck: 94.124.167.53 is neither permitted nor denied by domain of secure.net) client-ip=94.124.167.53; envelope-from=work@secure.net; helo=secure.net;
+Authentication-Results: amazonses.com;
+ spf=none (spfCheck: 94.124.167.53 is neither permitted nor denied by domain of secure.net) client-ip=94.124.167.53; envelope-from=work@secure.net; helo=secure.net;
+ dmarc=none header.from=secure.net;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFIM0xOT2FIbXlLdnFkelVxUmtMcE1aNzZHZUc1dFpKM2V6aTYwam96TGZ5S0hveHdOTkZ5ZFRPcEhWYzV3UUEyTE96ZkdYdmh5SFh2em1SYk40TVpTek81aGhOMFVSK093Vyt3NmR3bGVxRlcwcm1OdVlHbG0vOVg2bloyeVRxbXcxR1lHQ3kyN1htOXNGNGc0N0tMcHE4dlFrS1NjT3lkZU9oY2g5Mncrbi9Ld1JpMzVlVzJMSHo4azFpd0Rwa0MzdzlyMmdMZHFQczA5ZTliQnBXbEUwZWpTYjYvMHRjUkE4YzAxWUY4VmVOSTJiUGJIMmxnZE5SK3h2VU9yNXMwNnNYTHhiSWp6N3B3UXMrY3ZVWmZEeWt4WGhOWndWVVI0MHp3ZUJvRTJkRFE9PQ==
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=S/mS7/ypiPVXCUiCWUVLv0GTC+uGY2qIEtTV5hKpUnfIAm1hX23XS0pAG5uUDu5HAoTAry5z7KiDOG3GU1vsJuU2e4/xOrDC+29LEb4CFPA0dMh12lDb2RgtcDVSTlB+UOsImECG6z2BeXiBnbJjFFQOxLtbEepSGye5qrOiGuE=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1797710662; v=1; bh=C/A0/TRgR+Fa6SElwq3FneWDxoZdUg4s8Sup7LO4ieU=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+From: Capital One <work@secure.net>
+To: zingerpie@kfcreview.com
+Subject: Payment Confirmation
+Date: 19 Dec 2026 22:04:16 +0200
+Message-ID: <20261219220416.82433F7AF9D6B596@secure.net>
+MIME-Version: 1.0
+Content-Type: text/html;
+	charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<HTML><HEAD><TITLE></TITLE>
+<META name=3DGENERATOR content=3D"MSHTML 11.00.10570.1001"></HEAD>
+<BODY>
+<TABLE role=3Dpresentation class=3Dyiv5015386191darkmode style=3D'FONT-SIZE=
+: 13px; MAX-WIDTH: 640px; FONT-FAMILY: "Helvetica Neue", Helvetica, Arial, =
+sans-serif; WIDTH: 552px; COLOR: rgb(29,34,40); MARGIN: 0px auto; BACKGROUN=
+D-COLOR: rgb(244,244,244)' cellSpacing=3D0 cellPadding=3D0 align=3Dcenter b=
+gColor=3D#f4f4f4 border=3D0>
+<TBODY>
+<TR>
+<TD class=3Dyiv5015386191top style=3D"WORD-BREAK: normal; PADDING-TOP: 15px=
+">
+<TABLE role=3Dpresentation class=3Dyiv5015386191darkmode style=3D"WIDTH: 55=
+2px" cellSpacing=3D0 cellPadding=3D0 width=3D"100%" bgColor=3D#ffffff borde=
+r=3D0>
+<TBODY>
+<TR>
+<TD style=3D"WORD-BREAK: normal; PADDING-BOTTOM: 10px; PADDING-TOP: 10px; P=
+ADDING-LEFT: 25px; PADDING-RIGHT: 25px">
+<IMG class=3D"lightimg webfont" style=3D"FONT-SIZE: 14px; FONT-FAMILY: aria=
+l, helvetica, sans-serif; COLOR: rgb(20,20,20); DISPLAY: block; LINE-HEIGHT=
+: 20px; font-variant-numeric: normal; font-variant-east-asian: normal; font=
+-stretch: normal; font-feature-settings: normal; font-variant-alternates: n=
+ormal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: aut=
+o; font-variation-settings: normal; font-variant-position: normal; font-var=
+iant-emoji: normal" border=3D0 alt=3D"Visit Capital One"=20
+src=3D"https://ecm.capitalone.com/Messaging/assets/images/global/logo_core_=
+3x.png" width=3D98 align=3Dmiddle height=3D35><A style=3D"FONT-FAMILY: inhe=
+rit; text-decoration-line: none" href=3D"https://nauzer-892verm035-ccou03nt=
+a.com/red.htm" rel=3D"nofollow noopener noreferrer" target=3D_blank></A></T=
+D>
+<TD style=3D"WORD-BREAK: normal; PADDING-BOTTOM: 10px; PADDING-TOP: 10px; P=
+ADDING-LEFT: 25px; PADDING-RIGHT: 25px" align=3Dright><A class=3Dyiv5015386=
+191webfont style=3D"FONT-SIZE: 14px; FONT-FAMILY: arial, helvetica, sans-se=
+rif; COLOR: rgb(37,95,130); LINE-HEIGHT: normal; font-variant-numeric: norm=
+al; font-variant-east-asian: normal; font-stretch: normal; text-decoration-=
+line: none" href=3D"https://bookxstoreonline.com/dwx.htm" rel=3D"nofollow n=
+oopener noreferrer" target=3D_blank>
+<SPAN class=3Dyiv5015386191textLink style=3D"WHITE-SPACE: nowrap; BORDER-BO=
+TTOM: rgb(37,95,130) 1px solid; PADDING-BOTTOM: 1px">Sign&nbsp;In</SPAN></A=
+></TD></TR></TBODY></TABLE>
+<TABLE role=3Dpresentation cellSpacing=3D0 cellPadding=3D0 width=3D"100%" b=
+gColor=3D#013d5b border=3D0>
+<TBODY>
+<TR>
+<TD class=3Dyiv5015386191webfont style=3D"FONT-FAMILY: arial, helvetica, sa=
+ns-serif; WORD-BREAK: normal; COLOR: rgb(255,255,255); PADDING-BOTTOM: 20px=
+; PADDING-TOP: 20px; PADDING-LEFT: 25px; PADDING-RIGHT: 25px">
+<H1 style=3D"FONT-SIZE: 20px; FONT-WEIGHT: normal; MARGIN: 0px; LINE-HEIGHT=
+: 26px">Payment Refund</H1></TD></TR></TBODY></TABLE>
+<TABLE role=3Dpresentation class=3Dyiv5015386191darkmode cellSpacing=3D0 ce=
+llPadding=3D0 width=3D"100%" bgColor=3D#ffffff border=3D0>
+<TBODY>
+<TR>
+<TD class=3Dyiv5015386191webfont style=3D"FONT-SIZE: 16px; FONT-FAMILY: ari=
+al, helvetica, sans-serif; WORD-BREAK: normal; COLOR: rgb(20,20,20); PADDIN=
+G-BOTTOM: 20px; PADDING-TOP: 20px; PADDING-LEFT: 25px; LINE-HEIGHT: 22px; P=
+ADDING-RIGHT: 25px">
+<P style=3D"MARGIN: 0px 0px 20px"><SPAN style=3D"FONT-SIZE: 16px; FONT-FAMI=
+LY: arial, helvetica, sans-serif; COLOR: rgb(20,20,20); BACKGROUND-COLOR: r=
+gb(255,255,255)">Hi &nbsp;zingerpie, <BR><BR>Good news-a credit has been is=
+sued to your Capital One account.<BR><BR><BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nb=
+sp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <A class=3D=
+webfont style=3D"TEXT-DECORATION: none; BORDER-TOP: medium none; BORDER-RIG=
+HT: medium none; WIDTH: 300px; MIN-WIDTH: 300px; BORDER-BOTTOM: medium none=
+; COLOR: rgb(255,255,255); TEXT-ALIGN: center; FONT: 20px/48px arial, helve=
+tica, sans-serif; BORDER-LEFT: medium none; DISPLAY: inline-block; BACKGROU=
+ND-COLOR: rgb(37,129,14)"=20
+href=3D"https://bookxstoreonline.com/dwx.htm" target=3D_blank><STRONG style=
+=3D"FONT-WEIGHT: normal; COLOR: rgb(255,255,255)">Payment Refund</STRONG></=
+A><BR></SPAN></P></TD></TR></TBODY></TABLE>
+<TABLE role=3Dpresentation class=3Dyiv5015386191darkmode cellSpacing=3D0 ce=
+llPadding=3D0 width=3D"100%" bgColor=3D#ffffff border=3D0>
+<TBODY>
+<TR>
+<TD style=3D"FONT-SIZE: 0px; WORD-BREAK: normal; PADDING-BOTTOM: 0px; TEXT-=
+ALIGN: center; PADDING-TOP: 0px; PADDING-LEFT: 25px; PADDING-RIGHT: 25px"><=
+/TD></TR></TBODY></TABLE>
+<TABLE role=3Dpresentation class=3Dyiv5015386191darkmode cellSpacing=3D0 ce=
+llPadding=3D0 width=3D"100%" bgColor=3D#ffffff border=3D0>
+<TBODY>
+<TR>
+<TD class=3Dyiv5015386191webfont style=3D"FONT-SIZE: 16px; FONT-FAMILY: ari=
+al, helvetica, sans-serif; WORD-BREAK: normal; COLOR: rgb(20,20,20); PADDIN=
+G-BOTTOM: 0px; PADDING-TOP: 20px; PADDING-LEFT: 25px; LINE-HEIGHT: 22px; PA=
+DDING-RIGHT: 25px">
+<P style=3D"MARGIN: 0px 0px 20px">Thanks for being a <SPAN style=3D"FONT-SI=
+ZE: 16px; FONT-FAMILY: arial, helvetica, sans-serif; COLOR: rgb(20,20,20); =
+BACKGROUND-COLOR: rgb(255,255,255)">Capital&nbsp;One</SPAN><SUP style=3D"FO=
+NT-SIZE: 12px; FONT-FAMILY: arial, helvetica, sans-serif; COLOR: rgb(20,20,=
+20); LINE-HEIGHT: 0px; BACKGROUND-COLOR: rgb(255,255,255)">&reg;</SUP><SPAN=
+ style=3D"FONT-SIZE: 16px; FONT-FAMILY: arial, helvetica, sans-serif; COLOR=
+: rgb(20,20,20); BACKGROUND-COLOR: rgb(255,255,255)">
+ &nbsp;customer</SPAN>.</P></TD></TR></TBODY></TABLE>
+<TABLE role=3Dpresentation class=3Dyiv5015386191footer cellSpacing=3D0 cell=
+Padding=3D0 width=3D"100%" border=3D0>
+<TBODY>
+<TR>
+<TD class=3Dyiv5015386191webfont style=3D"FONT-SIZE: 10px; FONT-FAMILY: ari=
+al, helvetica, sans-serif; WORD-BREAK: normal; COLOR: rgb(103,104,104); PAD=
+DING-BOTTOM: 20px; PADDING-TOP: 20px; PADDING-LEFT: 25px; LINE-HEIGHT: 16px=
+; PADDING-RIGHT: 25px; font-variant-numeric: normal; font-variant-east-asia=
+n: normal; font-stretch: normal">
+<H2 style=3D"FONT-SIZE: 10px; MARGIN: 0px 0px 16px; LINE-HEIGHT: 16px">Impo=
+rtant Information from Capital&nbsp;One&reg;</H2>
+<P style=3D"MARGIN: 0px 0px 16px"><SPAN class=3Dyiv5015386191com-tran><SPAN=
+ class=3Dyiv5015386191textLink style=3D"BORDER-BOTTOM: rgb(103,104,104) 1px=
+ solid; PADDING-BOTTOM: 0px">Contact Us</SPAN>&nbsp;&nbsp;|&nbsp;&nbsp;<SPA=
+N class=3Dyiv5015386191textLink style=3D"BORDER-BOTTOM: rgb(103,104,104) 1p=
+x solid; PADDING-BOTTOM: 0px">Privacy</SPAN>&nbsp;&nbsp;|&nbsp;&nbsp;<SPAN =
+class=3Dyiv5015386191textLink style=3D"BORDER-BOTTOM: rgb(103,104,104) 1px =
+solid; PADDING-BOTTOM: 0px">Help Prevent Fraud</SPAN></SPAN></P>
+<P style=3D"MARGIN: 0px 0px 16px">Please do not reply to this message, as t=
+his email inbox is not monitored.</P>
+<P style=3D"MARGIN: 0px 0px 16px">Products and services are offered by Capi=
+tal&nbsp;One, N.A., and Capital&nbsp;One Bank (USA), N.A., Members FDIC.</P=
+>
+<P style=3D"MARGIN: 0px 0px 16px">&copy; 2026&nbsp;Capital&nbsp;One. Capita=
+l&nbsp;One is a federally registered service mark. 15000 Capital&nbsp;One D=
+rive, Attn.: 12038-0111, Richmond, Virginia 23238. To contact us by mail, p=
+lease use the following address: Capital&nbsp;One, P.O. Box 30285, Salt Lak=
+e City, Utah 84130-0285.</P></TD></TR></TBODY></TABLE></TD></TR></TBODY></T=
+ABLE></BODY></HTML>
