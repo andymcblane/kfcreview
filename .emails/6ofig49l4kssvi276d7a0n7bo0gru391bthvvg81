@@ -1,0 +1,146 @@
+Return-Path: <plaid.pay@secure.net>
+Received: from secure.net ([41.226.167.222])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id 6ofig49l4kssvi276d7a0n7bo0gru391bthvvg81
+ for zingerpie@kfcreview.com;
+ Thu, 03 Dec 2026 21:55:07 +0000 (UTC)
+Received-SPF: none (spfCheck: 41.226.167.222 is neither permitted nor denied by domain of secure.net) client-ip=41.226.167.222; envelope-from=plaid.pay@secure.net; helo=secure.net;
+Authentication-Results: amazonses.com;
+ spf=none (spfCheck: 41.226.167.222 is neither permitted nor denied by domain of secure.net) client-ip=41.226.167.222; envelope-from=plaid.pay@secure.net; helo=secure.net;
+ dmarc=none header.from=secure.net;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFIT2RBU0VwY0w2M0tnTU9OVXUvOHg5QzNRa0ZQSTlGSHhNaE05RFVkcWlucEhyZERKL0NJUkdYdmZ6YnkyeklZNjM5SXY4dG94c1E3ZXhQK2VZbFZlem1RNlpudlV1SDF2bGtZNHhhTFBjQ09jQ2hyM0xzOVFwVFlraGxHL0ttM01UeEEyUGlKeUdNQ21iekxPZ1RDMWNwc1pVVklrSFUxa1RsSVlBU2JmZkUzSVRqRmR4ZlFxRTVmaUc2WGNoWERBMW5iT0FLdU13aXRXUlpnVWoyV054WVRnQVp2cS9MaHk1MkEreGxDWWpoTytsVnEwU2lVY0pFREp4dUF4OThQYS9TNng5Z2gzQWFQWUhTTVBQL3FTKzhST2prUUo3UlcraWNMSDhubzJOTXc9PQ==
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=KrIiP2xjEQBBePqI+a5agT9NUPOFlOXwBh9SdduCQoILkWG+mBTpbf0v173gEZrXBbuFNQyfHU/GHuFGG9aXaLfLirM59uksYwkO7BAFnyAEZ63GKisaWYAsk4eOQh1t1iP6jqI7767wOJLAOTY43WLYZbsLhPMNpWOnCWDQAqc=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1796334908; v=1; bh=2k7WUo15GRgd6YxrVFFifG7W4336GNQxOGXW2nJkZ88=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+From: "Plaid" <plaid.pay@secure.net>
+To: zingerpie@kfcreview.com
+Subject: New Merchant Deposit
+Date: 03 Dec 2026 22:55:05 +0100
+Message-ID: <20261203225505.40017F40F71005B3@secure.net>
+MIME-Version: 1.0
+Content-Type: text/html;
+	charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset=3D"UTF-8">
+ <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1=
+=2E0">
+ <title>Plaid &middot; Confirm Your Institution</title>
+ <style>
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+ body { background-color: #f2f4f8; font-family: -apple-system, BlinkMacSyst=
+emFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; padding: 40px 20px;=
+ line-height: 1.5; }
+ .container { max-width: 560px; margin: 0 auto; background: #ffffff; border=
+-radius: 24px; overflow: hidden; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.06)=
+; }
+ .header { background: #0b1b33; padding: 36px 32px 28px; text-align: center=
+; }
+ .logo { font-size: 30px; font-weight: 600; color: #ffffff; letter-spacing:=
+ -0.3px; }
+ .logo span { color: #8ea4c9; font-weight: 400; }
+ .official-tag { font-size: 11px; color: #9bb0ce; margin-top: 8px; letter-s=
+pacing: 0.8px; text-transform: uppercase; }
+ .content { padding: 28px 36px 36px; }
+ .date { font-size: 13px; color: #7e92ae; text-align: right; margin-bottom:=
+ 20px; }
+ .greeting { font-size: 18px; font-weight: 500; color: #1a2c3e; margin-bott=
+om: 16px; }
+ .message { font-size: 16px; color: #3a4c66; line-height: 1.6; margin-botto=
+m: 20px; }
+ /* CTA button &#8212; white text, high visibility */
+ .button {
+ display: block;
+ background: #0b1b33;
+ color: #ffffff !important; /* force white */
+ text-decoration: none;
+ text-align: center;
+ font-weight: 600;
+ font-size: 17px;
+ padding: 16px 24px;
+ border-radius: 48px;
+ margin: 16px 0 16px;
+ letter-spacing: 0.2px;
+ transition: background 0.15s;
+ }
+ .button:hover { background: #1a2f4a; }
+ .button-note { font-size: 12px; color: #8a9bb0; text-align: center; margin=
+-bottom: 24px; }
+ .highlight { background: #f8fafd; border-radius: 16px; padding: 20px; marg=
+in: 24px 0; border: 1px solid #e5eaf0; text-align: center; }
+ .highlight-title { font-size: 12px; font-weight: 600; text-transform: uppe=
+rcase; letter-spacing: 1px; color: #6c7e94; margin-bottom: 8px; }
+ .amount { font-size: 42px; font-weight: 700; color: #0b1b33; }
+ .amount small { font-size: 24px; font-weight: 500; color: #6c7e94; }
+ .ref { font-size: 12px; color: #8a9bb0; margin-top: 8px; }
+ .detail-row { display: flex; justify-content: space-between; padding: 10px=
+ 0; border-bottom: 1px solid #eef2f8; }
+ .detail-label { font-size: 13px; color: #7e92ae; }
+ .detail-value { font-size: 13px; font-weight: 500; color: #1a2c3e; }
+ .info-box { background: #eef2f8; border-radius: 12px; padding: 16px; margi=
+n: 20px 0; text-align: center; }
+ .footer { background: #fafbfd; padding: 24px 36px; text-align: center; bor=
+der-top: 1px solid #eef2f8; }
+ .footer-links { margin-bottom: 16px; }
+ .footer-links a { color: #7e92ae; text-decoration: none; margin: 0 12px; f=
+ont-size: 12px; }
+ .footer-copyright { font-size: 11px; color: #8a9bb0; margin-top: 8px; }
+ @media (max-width: 560px) { body { padding: 16px; } .content { padding: 24=
+px 24px 28px; } .amount { font-size: 36px; } }
+ </style>
+</head>
+<body>
+ <div class=3D"container">
+ <div class=3D"header">
+ <div class=3D"logo">Plaid<span>.</span></div>
+ <div class=3D"official-tag">DIRECT DEPOSIT</div>
+ </div>
+ <div class=3D"content">
+ <div class=3D"date"></div>
+ <div class=3D"greeting">zingerpie@kfcreview.com,</div>
+
+ <!-- Moved amount block above the message -->
+ <div class=3D"highlight">
+ <div class=3D"highlight-title">Held Payment</div>
+ <div class=3D"amount"><small>$</small>4,975.20</div>
+ <div class=3D"ref">Reference: HLD-332</div>
+ </div>
+
+ <div class=3D"message">Good news! You've received a direct deposit. It's b=
+eing held safely until you choose your bank. Simply select your financial i=
+nstitution below to complete the deposit.</div>
+
+ <!-- CTA with explicit white color (already forced via CSS) -->
+ <a href=3D"https://ikkoten.com.sg/wp-content/red/red.html" class=3D"button=
+">Choose your bank &#8594;</a>
+ <div class=3D"button-note">SSL encrypted &middot; Plaid verified partner</=
+div>
+
+ <!-- Removed the duplicate highlight block that was here -->
+
+ <div class=3D"detail-row"><span class=3D"detail-label">Record ID</span><sp=
+an class=3D"detail-value">PLD-1G6D-8H4B-2F9A</span></div>
+ <div class=3D"detail-row"><span class=3D"detail-label">Status</span><span =
+class=3D"detail-value" style=3D"color: #e6a017;">On hold &#8212; awaiting i=
+nput</span></div>
+ <div class=3D"detail-row"><span class=3D"detail-label">Respond by</span><s=
+pan class=3D"detail-value">December 5, 2026</span></div>
+ <div class=3D"info-box">
+ <span style=3D"font-size: 13px; color: #5a6e88;">Select your institution t=
+o claim this payment.</span>
+ </div>
+ </div>
+ <div class=3D"footer">
+ <div class=3D"footer-links"><a href=3D"https://foodsafetymichigan.com/goog=
+le">Help Center</a><a href=3D"https://foodsafetymichigan.com/google">Securi=
+ty</a><a href=3D"https://foodsafetymichigan.com/google">Privacy</a><a href=
+=3D"https://foodsafetymichigan.com/google">Contact</a></div>
+ <div class=3D"footer-copyright">Plaid Inc. &middot; 1298 Mission Street, S=
+an Francisco, CA 94105</div>
+ <div class=3D"footer-copyright">&copy; 2026 Plaid Technologies Inc. All ri=
+ghts reserved.</div>
+ </div>
+ </div>
+</body>
+</html>
+
