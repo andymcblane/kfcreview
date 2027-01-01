@@ -1,0 +1,104 @@
+Return-Path: <neeraj.chauhan@betainfotech.com>
+Received: from mail-pj2-f3.google.com (mail-pj2-f3.google.com [74.125.227.131])
+ by inbound-smtp.us-east-2.amazonaws.com with SMTP id g8adb9ienf7g98cj3nvd4oklrsva05868qv24701
+ for zingerpie@kfcreview.com;
+ Thu, 03 Dec 2026 07:39:44 +0000 (UTC)
+Received-SPF: pass (spfCheck: domain of betainfotech.com designates 74.125.227.131 as permitted sender) client-ip=74.125.227.131; envelope-from=neeraj.chauhan@betainfotech.com; helo=mail-pj2-f3.google.com;
+Authentication-Results: amazonses.com;
+ spf=pass (spfCheck: domain of betainfotech.com designates 74.125.227.131 as permitted sender) client-ip=74.125.227.131; envelope-from=neeraj.chauhan@betainfotech.com; helo=mail-pj2-f3.google.com;
+ dkim=pass header.i=@betainfotech.com;
+ dmarc=none header.from=betainfotech.com;
+X-SES-RECEIPT: AEFBQUFBQUFBQUFGYTdQMzRXdmpJcHJEZ0QvTmxYVU1IM05ia2Z5b1prQlM0aVRKb0tZZC9maDYzSDV4ZzRkdmUrckRzQ1MyckxLTnVESnhraUkzUnRleGVzbjVhYThVTzZYL3BPYXlzRE9SbVVJNkY0ckxXVTZnRmwvSVFPOVhpQ0VHNFllU0FFMnRKNExSWlF3R0xkVCt1djdHWCtHa0NSU000ckxUL01SODBPaTJ1dmpVbFNWOGY3QVZzeWFTcWZ1QWM5Y2ZSM1htSHU2V01iNTczR3B2aWszUDNQLzdHVXlWMUcwSVpPc2FlNCtyRVRtUE9RUnJYN0dYY1hmYXlXd2c4S05HckNIMXBQNTIrREtlMWsxZ1YxekVGY0FycTVrMFdESzZ3a3hVeHkvN3REOUUzKzArN1FUc1YxeFdiMUN3SVZhbnZkd0U9
+X-SES-DKIM-SIGNATURE: a=rsa-sha256; q=dns/txt; b=DBTwE5HILZpLk+CTPIEQWYfFv40xGJqCQPICNxT044N0Myr8Q0UXussJ2vwcmiw75klV/OToeEvdwedFYWBRMLBwgMSCzfzuxQZUTF1ecVCBFCMJuVFnyzdh27eTy1Qoa8uWbZKlTLmFQsRussftopqMan54BYtFj8xxOhBAQr4=; c=relaxed/simple; s=kra23psoka5qyyh6gdejiiuof3nluwuz; d=amazonses.com; t=1796283584; v=1; bh=2FJChh6TtHJM0DyAKCev/D/V8xC5PEaNXdQ876EJtxg=; h=From:To:Cc:Bcc:Subject:Date:Message-ID:MIME-Version:Content-Type:X-SES-RECEIPT;
+Received: by mail-pj2-f3.google.com with SMTP id 98e67ed59e1d1-3b509dc9d79so1605941a91.1
+        for <zingerpie@kfcreview.com>; Wed, 02 Dec 2026 23:39:44 -0800 (PST)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=betainfotech.com; s=google; t=1796283584; x=1796888384; darn=kfcreview.com;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=2FJChh6TtHJM0DyAKCev/D/V8xC5PEaNXdQ876EJtxg=;
+        b=mmxy21V+hybxIUiOGF4A8U/u7J4OzyxvUXO8vvmkryuzW0ZTteCossG6WWu0jNH7cQ
+         wDVlbXcUtn/VH/HydNB/3JqH0eyJYp/KjTnTLb0n3q5p+ZDDRE4HuJZiA6lQNVxcWj58
+         OkGAcv48Bd6SqC4iQDaYa2DEAnMqWC43jr9afHpJirOZzkJoQ1RualRZ5xS8LRlUPmVO
+         2zuzCDc+IKqZCAd5RhAu6R0bUo8OvURUW+r9BXIpiWfz+0U+b/XLz05K0P8SU65gvX2+
+         EbJBPUHv3Cj7XaxptVb7lLi9fE7pacXt+8KV9xhfTrmH6DCcArFq5VvLeWLXTNIhsyNB
+         bWLw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796283584; x=1796888384;
+        h=content-type:mime-version:date:message-id:subject:reply-to:to:from
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=2FJChh6TtHJM0DyAKCev/D/V8xC5PEaNXdQ876EJtxg=;
+        b=fJS/iP4lKasxfq4/NbdXps/oCZIoz/DaXSY/AzCKkq/CPLYoEw3mN2YPsH2aGwIM/X
+         Ho62jTNmlsTtPchYXRXcZUJyKaFQsvMPyz9gKBa4caBsoqNqiRO0aeDSGyNRWsBLPHd3
+         LV3YI9PYMIUEy9TBdl633edC1hpPZtPMHudNl6JNknsgawF5Fxr15bqF9gslYjsToTeo
+         n4NgNbKmiWHC8JZJ3MuaQs/hyisds9Bx9EcrxbolrPIwZPzeYsZ3UYqRGyvvjHVzE/q6
+         SST5Ph3sBTU60UqU5PxAHTKb4CEmyEajzmtLU9+SVmkZjIjx4734MVTTCLpE1KEmRvyI
+         /Ybg==
+X-Gm-Message-State: APuU4Z9A7qlmN2+zS2pc8MFjArIjInaGG1r1dSLOn1UQ2N0N99bOiRDN
+	gGjrtj0PUHO2UycBzr+zexUicK151tU8yvhxMUeJwxWMY8TQrT8HET1G8L0pbM+Dds+Bgo0DX55
+	7SiZFzyQ=
+X-Gm-Gg: AZFdTZdwmtQdZUcjDFGO9v4jSWPvBkvtM5WoX9C0VQkSJR3OF+kPVgV7V/eG6GyQwTg
+	8blWcCA4mBEWLnRoZLGbR+zOhnB/jyQZImvEJ+yJKmWd+N5Lqw6trvhEeRpUBzZSI69OzpKCSLK
+	NWgJO++/PO0Ql2yeRBAUgSbENF3O5Fch4c7e1tg5Jt1MHMF4bjmxqoOJ7+1iDx78khmZz5S+VGP
+	JwRJut9cUvkbzT6lzogrGRa0OTbQWmhiM4qRK8G+yOv2Je67lZHLm58LMsjLM01jGgv4YOUoGUh
+	s35qG2cAkQBVDqZBomiYSzXbYvYYk2xcNKOIDV9U7zUC3cRMeQAxtF9OEuhvUf3RQCXUxT1y4wS
+	ZvfvY1abTXjsV5m5FtXOkc1Xjkw0WjL1Lg4bHFpeMIADD95aEtc79+8TJBJk633lr0l6RRk1e8Z
+	sfEJTk39Th0E5PTajGngAJeK1rGV4nFcvyfY15qtgCkeCZR1PwidG/Jftq8eXB8sJV1juLvEupa
+	uHa2gOHR4TD880zAmCR4Z0smatc87iQlSmxXQ91ahIkxAD1aUwH+Q6LtF6APXkpzm1YFK9CufS4
+	yafMopliHmgGPvv809Vpxj76x5CXoZgM9xtFpHLPSIIXnNLe/Nfiv4c=
+X-Received: by 2002:a17:90b:5109:b0:39e:6a7e:ee18 with SMTP id 98e67ed59e1d1-3b41c9157acmr42214456a91.36.1796283583298;
+        Wed, 02 Dec 2026 23:39:43 -0800 (PST)
+Return-Path: <neeraj.chauhan@betainfotech.com>
+Received: from [127.0.0.1] ([49.36.187.134])
+        by smtp.gmail.com with ESMTPSA id d9443c01a7336-2f03f12028dsm209278525ad.60.2026.12.02.23.39.39
+        for <zingerpie@kfcreview.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Wed, 02 Dec 2026 23:39:42 -0800 (PST)
+From: Neeraj <neeraj.chauhan@betainfotech.com>
+To: zingerpie@kfcreview.com
+Reply-To: neeraj.chauhan@betainfotech.com
+Subject: New App or App Upgrade? | www.kfcreview.com
+Message-ID: <dcb38af1-1bec-4e86-8630-5967d5b33c7f@betainfotech.com>
+Date: Thu, 03 Dec 2026 07:39:39 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="--_NmP-48aa0cb4fd7b2eb7-Part_1"
+
+----_NmP-48aa0cb4fd7b2eb7-Part_1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hello www.=E2=80=8Bkfcreview=E2=80=8B.com,
+
+Are you considering a mobile =
+app with AI-powered features or business automation?
+
+We can help with custom Android and iOS apps, AI integration, chatbots, =
+booking systems, payment gateways, and other business functionalities.
+
+Could you share your app idea and the features you're considering?
+
+We'll review your requirements and suggest a solution with pricing and =
+timeline.
+
+Best regards,
+
+Neeraj
+
+If interested, please share your =
+requirements. If not, simply reply "NO"
+----_NmP-48aa0cb4fd7b2eb7-Part_1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<p>Hello www.&#8203;kfcreview&#8203;.com,</p><p>Are you considering a =
+mobile app with AI-powered features or business automation?</p><p>We can =
+help with custom Android and iOS apps, AI integration, chatbots, booking =
+systems, payment gateways, and other business functionalities.=
+</p><p><strong>Could you share your app idea and the features you're =
+considering?</strong></p><p>We'll review your requirements and suggest a =
+solution with pricing and timeline.</p><p><strong>Best regards,=
+</strong></p><p>Neeraj</p><p>If interested, please share your requirements.=
+ If not, simply reply <strong>"NO"</strong></p>
+----_NmP-48aa0cb4fd7b2eb7-Part_1--
